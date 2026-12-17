@@ -1,0 +1,415 @@
+{
+ "schema": 1,
+ "date": "2026-12-07",
+ "intro": "本期 6 个产品 · 图片均为来源页面截图，点击图片打开来源",
+ "highlights": [
+  {
+   "label": "宠物益智冲榜",
+   "text": "内置滚球的 Yipetor 慢食碗 TikTok Shop 7 天约 9.6K 件，宠物类第 1，环比 +174%。"
+  },
+  {
+   "label": "收纳自带电泵",
+   "text": "Govac 无线真空压缩袋套装 7 天约 5.6K 件，环比 +177%，袋+泵套装成主流。"
+  },
+  {
+   "label": "磁铁代替打孔和电池",
+   "text": "MagnetPAL 钥匙扣强磁找龙骨、MagBoard 磁吸夹板，结构简单、易做差异化。"
+  }
+ ],
+ "trends": [
+  {
+   "title": "磁铁当固定和工具",
+   "text": "MagnetPAL 找龙骨、MagBoard 夹纸，磁力取代打孔、螺丝和电池，结构简单、成本低。"
+  },
+  {
+   "title": "配件自带功能",
+   "text": "线就是支架（Statik），收纳袋自带电泵（Govac），买一件解决两件事，套装价更好卖。"
+  },
+  {
+   "title": "宠物益智从“碗”开始",
+   "text": "慢食碗加滚球、爪印投影玩具（7 天约 7.0K 件）、自动会动的毛绒松鼠（约 8.9K 件）同时上榜，宠物“自己玩”是 TikTok 热点。"
+  },
+  {
+   "title": "干衣机风管清洁套装",
+   "text": "Sealegend 风管清洁刷 7 天约 4.7K 件、环比 +138%，家务防火类小工具持续走量。"
+  }
+ ],
+ "groups": [
+  {
+   "key": "A",
+   "cards": [
+    {
+     "name": "Yipetor 内置滚球慢食狗碗",
+     "type": "pets",
+     "category": "宠物用品",
+     "price": "约 $12",
+     "images": [
+      {
+       "href": "https://www.fastmoss.com/e-commerce/detail/1732025694346645984",
+       "caption": "Yipetor 内置滚球慢食狗碗 · FastMoss",
+       "screenshot": true,
+       "file": "img/dde3d8b2e70e.jpg"
+      }
+     ],
+     "highlight": "碗中央嵌一颗会滚动的球，狗要推开球才能吃到粮，慢食碗和益智玩具合成一件；同类慢食碗多是固定迷宫纹路，没有活动部件。",
+     "heat": {
+      "type": "电商热卖",
+      "text": "FastMoss 统计 TikTok Shop 美国近 7 天售 9.6K 件、GMV $120.3K，环比 +174%，宠物类 7 天榜第 1；累计 11.4 万件，6.2K 条评价 4.2 分"
+     },
+     "why": "单价低、视频里狗推球的画面有趣，1.7K 达人带货，冲榜明显。",
+     "judgement": "供应链难度低（PP/硅胶注塑+滚球）；差异化可做尺寸、防滑底、可拆洗结构、配色；注意食品接触材料合规（FDA/LFGB）及外观专利排查。",
+     "sources": [
+      {
+       "name": "FastMoss",
+       "url": "https://www.fastmoss.com/e-commerce/detail/1732025694346645984"
+      }
+     ],
+     "brand": {
+      "name": "Yipetor",
+      "intro": "（格式示例）哪国品牌、何时创立、定位和风格、主要销售渠道，1–2 句，以品牌官网 About 页或可靠报道为准",
+      "lines": "（格式示例）品牌主要产品线或代表产品，用顿号隔开"
+     }
+    },
+    {
+     "name": "Govac 无线真空压缩袋套装",
+     "type": "storage",
+     "category": "家居收纳",
+     "price": "约 $21（标价 $49.99）",
+     "images": [
+      {
+       "href": "https://www.fastmoss.com/e-commerce/detail/1732408927117349869",
+       "caption": "Govac 无线真空压缩袋套装 · FastMoss",
+       "screenshot": true,
+       "file": "img/16a4e2868483.jpg"
+      }
+     ],
+     "highlight": "24 只三种尺寸压缩袋配一个 USB 充电手持泵，不用吸尘器也不用手卷，收纳袋自带动力。",
+     "heat": {
+      "type": "电商热卖",
+      "text": "FastMoss：近 7 天售 5.6K 件、GMV $114.1K，环比 +177%，家居类第 19；累计 2 万件，1.1K 评价 4.7 分"
+     },
+     "why": "换季整理和搬家刚需，套装价比单买袋+泵划算，视频演示压缩前后对比冲击强。",
+     "judgement": "袋子和小气泵都成熟；差异化在泵的吸力/续航、袋阀耐用度、尺寸组合；泵需 FCC、锂电池运输认证（UN38.3）。",
+     "sources": [
+      {
+       "name": "FastMoss",
+       "url": "https://www.fastmoss.com/e-commerce/detail/1732408927117349869"
+      }
+     ],
+     "brand": {
+      "name": "Govac",
+      "intro": "（格式示例）哪国品牌、何时创立、定位和风格、主要销售渠道，1–2 句，以品牌官网 About 页或可靠报道为准",
+      "lines": "（格式示例）品牌主要产品线或代表产品，用顿号隔开"
+     }
+    }
+   ]
+  },
+  {
+   "key": "B",
+   "cards": [
+    {
+     "name": "MagnetPAL 钥匙扣强磁 / 找龙骨磁铁",
+     "type": "tools",
+     "category": "五金小工具",
+     "price": "$12.99；3 只装 $24.99",
+     "images": [
+      {
+       "href": "https://www.tractorsupply.com/tsc/product/magnetpal-stud-finder-black-mpm-studhd-1676564",
+       "caption": "MagnetPAL 钥匙扣强磁 / 找龙骨磁铁 · Tractor Supply",
+       "screenshot": true,
+       "file": "img/bffc235d14b2.jpg"
+      }
+     ],
+     "highlight": "指头大小的钕磁铁挂在钥匙圈上，可吸 12 磅：贴墙一扫就吸住钉子找到龙骨，平时捡螺丝、临时挂东西；比电子找龙骨器便宜、不用电池。",
+     "heat": {
+      "type": "买家口碑",
+      "text": "Cool Tools Recomendo 12 月 6 日推荐；Tractor Supply 21 条评价 4.9 分"
+     },
+     "why": "EDC 小工具化，单价低、常买来送人或多只装。",
+     "judgement": "钕磁铁+外壳极易生产；差异化在外壳材质、挂扣、颜色和多件装；注意强磁需儿童误吞警示（CPSC 对小强磁有规定），空运需磁性检测。",
+     "sources": [
+      {
+       "name": "Tractor Supply",
+       "url": "https://www.tractorsupply.com/tsc/product/magnetpal-stud-finder-black-mpm-studhd-1676564"
+      }
+     ],
+     "brand": {
+      "name": "MagnetPAL",
+      "intro": "（格式示例）哪国品牌、何时创立、定位和风格、主要销售渠道，1–2 句，以品牌官网 About 页或可靠报道为准",
+      "lines": "（格式示例）品牌主要产品线或代表产品，用顿号隔开"
+     }
+    },
+    {
+     "name": "Statik PowerStand 支架线",
+     "type": "tech",
+     "category": "数码配件",
+     "price": "$19.99",
+     "images": [
+      {
+       "href": "https://www.yankodesign.com/2026/10/26/statik-powerstand-turns-a-usb-c-cable-into-a-folding-phone-stand/",
+       "caption": "Statik PowerStand 支架线 · Yanko Design",
+       "screenshot": true,
+       "file": "img/5245f98938e7.jpg"
+      }
+     ],
+     "highlight": "USB-C 线的接头自带可折叠支脚，插上就把手机横着立起来，边充边看；音孔朝后设计不挡声。同类支架线少见，多是线和支架分开。",
+     "heat": {
+      "type": "买家口碑",
+      "text": "9to5Google 10 月上手评测称其“在我的旅行包里有了固定位置”；Gear Diary 11 月 12 日评测；240W、2 米"
+     },
+     "why": "旅行和桌面一物两用，评测反复提到“带一根线就够”。",
+     "judgement": "线材+转轴结构可做，但接头小型化铰链要开模；差异化在角度、材质、长度；USB-C 240W 需 E-Marker 和 USB-IF 认证，注意外观与结构专利。",
+     "sources": [
+      {
+       "name": "Yanko Design",
+       "url": "https://www.yankodesign.com/2026/10/26/statik-powerstand-turns-a-usb-c-cable-into-a-folding-phone-stand/"
+      }
+     ],
+     "brand": {
+      "name": "Statik",
+      "intro": "（格式示例）哪国品牌、何时创立、定位和风格、主要销售渠道，1–2 句，以品牌官网 About 页或可靠报道为准",
+      "lines": "（格式示例）品牌主要产品线或代表产品，用顿号隔开"
+     }
+    }
+   ]
+  },
+  {
+   "key": "C",
+   "none": "今日无。查了 Kickstarter、Indiegogo 新品与 TrendHunter，合格的不多：Wakuya 多功能工具靠生物乙醇燃料（化学品，排除），其余已在前几期报过或过于普通。",
+   "cards": []
+  },
+  {
+   "key": "D",
+   "cards": [
+    {
+     "name": "Rolling World Clock 滚动世界时钟",
+     "type": "desk",
+     "category": "桌面摆件",
+     "price": "$60（现缺货，可登记补货）",
+     "classic": true,
+     "images": [
+      {
+       "href": "https://shop.yankodesign.com/products/rolling-world-clock",
+       "caption": "Rolling World Clock 滚动世界时钟 · YD Select",
+       "screenshot": true,
+       "file": "img/472f9f9ccc3e.jpg"
+      }
+     ],
+     "highlight": "十二面体时钟只有一根指针，把哪个城市滚到顶面，读到的就是那里的时间；把时区切换变成一个动作。",
+     "heat": {
+      "type": "设计媒体",
+      "text": "设计师 Masafumi Ishikawa 作品，Yanko Design 12 月 6 日桌面小物合集再次收录；店铺显示售罄候补"
+     },
+     "why": "经典仍亮眼：约 2019–2023 年面世，跨时区远程办公让它重新有用。",
+     "judgement": "机芯简单但多面体精度和配重要求高；差异化可换城市组合、材质（木/铝）；原设计有版权，只能借鉴“滚动选时区”思路，不能仿形。",
+     "sources": [
+      {
+       "name": "YD Select",
+       "url": "https://shop.yankodesign.com/products/rolling-world-clock"
+      }
+     ],
+     "brand": {
+      "name": "Rolling",
+      "intro": "（格式示例）哪国品牌、何时创立、定位和风格、主要销售渠道，1–2 句，以品牌官网 About 页或可靠报道为准",
+      "lines": "（格式示例）品牌主要产品线或代表产品，用顿号隔开"
+     }
+    },
+    {
+     "name": "MagBoard 磁吸夹板",
+     "type": "desk",
+     "category": "文具办公",
+     "price": "$45",
+     "images": [
+      {
+       "href": "https://shop.yankodesign.com/collections/office/products/magboard-clipboard",
+       "caption": "MagBoard 磁吸夹板 · YD Select",
+       "screenshot": true,
+       "file": "img/a58aec9a4cec.jpg"
+      }
+     ],
+     "highlight": "磁铁加杠杆夹，最多夹 30 张散页，不用打孔，页序随时调；普通夹板只能夹住一叠，不能分页整理。",
+     "heat": {
+      "type": "设计媒体",
+      "text": "Yanko Design 12 月 4 日“12 月 5 佳文具设计”入选；日本制造，A5/A4，防泼水"
+     },
+     "why": "纸质笔记和打印资料仍常用，“不打孔的活页”切中整理痛点。",
+     "judgement": "板材+磁铁+夹具，亚洲供应链可做；售价 $45 偏高，有低价空间；注意结构专利。",
+     "sources": [
+      {
+       "name": "YD Select",
+       "url": "https://shop.yankodesign.com/collections/office/products/magboard-clipboard"
+      }
+     ],
+     "brand": {
+      "name": "MagBoard",
+      "intro": "（格式示例）哪国品牌、何时创立、定位和风格、主要销售渠道，1–2 句，以品牌官网 About 页或可靠报道为准",
+      "lines": "（格式示例）品牌主要产品线或代表产品，用顿号隔开"
+     }
+    }
+   ]
+  },
+  {
+   "key": "P",
+   "cards": [
+    {
+     "name": "Leatherman Skeletool 一体登山扣多功能钳",
+     "type": "tools",
+     "category": "五金工具 / EDC 多功能钳",
+     "price": "$89.95（Leatherman 官网，12 月 13 日）",
+     "classic": true,
+     "images": [
+      {
+       "href": "https://www.leatherman.com/products/skeletool",
+       "caption": "Leatherman Skeletool · Leatherman 官网",
+       "via": "官网商品主图，浏览器打开后截图",
+       "screenshot": true,
+       "file": "img/c00453802f96.jpg"
+      }
+     ],
+     "highlight": "一只手柄的末端直接做成带弹簧门的登山扣，合起来时另一只手柄上的批头座正好收进登山扣的两片钢板之间，所以 7 合 1 的钳子只有约 5 盎司、能直接挂在背包或腰带上；另一只手柄中间还藏着备用批头。常见多功能钳要么没有挂扣，要么挂扣是外加的，合起来更厚。",
+     "patent": {
+      "numbers": [
+       {
+        "no": "US7913591B2",
+        "kind": "发明",
+        "url": "https://patents.google.com/patent/US7913591B2/en"
+       }
+      ],
+      "owner": "Leatherman Tool Group, Inc.",
+      "expiry": "2027-01-10",
+      "status": "将到期",
+      "expiry_note": "2007-01-10 申请，没有期限调整；第 4、8、12 年年费都已缴，会维持到期满。",
+      "covers": "手柄一端做成登山扣，登山扣由两片相隔的侧壁构成，合起来时另一只手柄上的工具（批头座）夹进两片侧壁之间并靠凸点卡住；以及在手柄中段开槽存放备用批头。",
+      "remaining": "US8528451B2（Leatherman 2009 年申请，登山扣弹簧门靠手柄上的凸片限位）在 Google Patents 显示有效，推定约到 2030 年底，做同类产品时弹簧门要换一种结构。「Skeletool」是 Leatherman 的商标，不能用。欧洲、加拿大、澳洲有同族申请，状态没有核对，卖这些市场前要另查。",
+      "checked": "12 月 14 日在 Google Patents 核对：状态 Active，预计到期 2027-01-10，年费记录完整。"
+     },
+     "heat": {
+      "type": "买家口碑",
+      "text": "Leatherman 官网 1,023 条评价、平均 4.73 分（12 月 13 日）；Men's Journal 2026 年 3 月的多功能钳评测把它评为最佳户外款，理由是约 5 盎司轻、钳子和刀够日常用。"
+     },
+     "why": "2007 年上市，至今仍是 Leatherman 的主力款，靠“轻、能直接挂”这个结构卖了快 20 年。这个结构的核心美国专利 2027 年 1 月 10 日到期，之后在美国可以做一体登山扣、批头座收进扣里的同类结构。",
+     "judgement": "不锈钢冲压折弯加铆接，国内多功能钳产区工艺成熟。差异化可以做铝或钛手柄更轻、把刀换成剪刀或更多批头的版本，定价 $30–45。建议现在打样，2027 年 1 月 10 日之后再上架。",
+     "risk": "带刀刃：美国部分州和平台对刀刃长度、锁定方式有限制，亚马逊刀具类目要审核；登山扣不能宣传攀登承重；弹簧门避开 US8528451B2 的结构；外观别照抄 Skeletool 的镂空孔型。专利信息只是选品线索，正式开发前请专利律师做侵权排查。",
+     "sources": [
+      {
+       "name": "Leatherman 官网",
+       "url": "https://www.leatherman.com/products/skeletool"
+      },
+      {
+       "name": "Google Patents US7913591B2",
+       "url": "https://patents.google.com/patent/US7913591B2/en"
+      },
+      {
+       "name": "Google Patents US8528451B2",
+       "url": "https://patents.google.com/patent/US20110119834A1/en"
+      },
+      {
+       "name": "Men's Journal 评测（AOL 转载）",
+       "url": "https://www.aol.com/articles/tested-dozens-multitools-5-ounce-211645524.html"
+      }
+     ],
+     "brand": {
+      "name": "Leatherman",
+      "intro": "美国俄勒冈州波特兰的多功能钳品牌，1983 年由 Tim Leatherman 创立，多功能钳品类的代表品牌，Skeletool 官网标 25 年保修。",
+      "lines": "Wave+、Charge+、Surge、Rebar、Skeletool、Free 系列等多功能钳，折刀，以及 Micra 等钥匙扣小工具。",
+      "url": "https://www.leatherman.com/products/skeletool"
+     }
+    }
+   ]
+  }
+ ],
+ "design_trends": [
+  {
+   "title": "滚动/翻转即操作",
+   "text": "把功能切换做成一个物理动作：滚时钟换时区、推球才出粮。",
+   "images": [
+    {
+     "href": "https://shop.yankodesign.com/products/rolling-world-clock",
+     "caption": "Rolling World Clock 滚动世界时钟",
+     "screenshot": true,
+     "file": "img/472f9f9ccc3e.jpg"
+    },
+    {
+     "href": "https://www.fastmoss.com/e-commerce/detail/1732025694346645984",
+     "caption": "Yipetor 内置滚球慢食狗碗",
+     "screenshot": true,
+     "file": "img/dde3d8b2e70e.jpg"
+    }
+   ]
+  },
+  {
+   "title": "隐藏式磁吸结构",
+   "text": "磁铁藏在壳里或夹具里，外观极简，功能靠吸合。",
+   "images": [
+    {
+     "href": "https://shop.yankodesign.com/collections/office/products/magboard-clipboard",
+     "caption": "MagBoard 磁吸夹板",
+     "screenshot": true,
+     "file": "img/a58aec9a4cec.jpg"
+    },
+    {
+     "href": "https://www.tractorsupply.com/tsc/product/magnetpal-stud-finder-black-mpm-studhd-1676564",
+     "caption": "MagnetPAL 钥匙扣强磁 / 找龙骨磁铁",
+     "screenshot": true,
+     "file": "img/bffc235d14b2.jpg"
+    }
+   ]
+  },
+  {
+   "title": "线材变形",
+   "text": "接头处加铰链或支脚，让线缆兼任支架。",
+   "images": [
+    {
+     "href": "https://www.yankodesign.com/2026/10/26/statik-powerstand-turns-a-usb-c-cable-into-a-folding-phone-stand/",
+     "caption": "Statik PowerStand 支架线",
+     "screenshot": true,
+     "file": "img/5245f98938e7.jpg"
+    }
+   ]
+  }
+ ],
+ "follow_up": [
+  {
+   "label": "宠物益智慢食碗",
+   "text": "Yipetor 刚上架一年仍在加速，可看能否做“滚球+可拆迷宫”的组合款。"
+  },
+  {
+   "label": "无线压缩袋套装",
+   "text": "泵的续航和吸力是评价焦点，可找能做更小更强泵的供应商。"
+  },
+  {
+   "label": "支架线",
+   "text": "Statik 只有一款，品类还空，值得打样看铰链成本。"
+  }
+ ],
+ "sources": {
+  "distribution": [
+   {
+    "text": "FastMoss（TikTok Shop 美国 7 天榜，宠物/家居/工具分类）2 个"
+   },
+   {
+    "text": "Cool Tools Recomendo + Tractor Supply 1 个"
+   },
+   {
+    "text": "9to5Google / Gear Diary / Yanko Design 评测 1 个"
+   },
+   {
+    "text": "Yanko Design 及 YD Select 2 个。"
+   },
+   {
+    "text": "另参考 TrendHunter（Woof Pupsicle 补充装是零食，排除）。"
+   }
+  ],
+  "unavailable": [
+   "Amazon（不使用）",
+   "Strategist（站点拒绝访问）",
+   "Kicktraq（暂停）",
+   "BackerKit（无数据）",
+   "图片直链下载被网络代理拒绝，全部改用页面截图",
+   "9to5Google 页面无法截图，Statik 图改用 Yanko Design。"
+  ],
+  "notes": [
+   "前几期已报的产品本期未重复。JADENS 迷你标签机 7 天 +550%，但为 2024 年老款且主打节日送礼，未入选。"
+  ]
+ }
+}
