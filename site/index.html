@@ -378,7 +378,7 @@ async function renderHome(){
     homeShell=true;
     const li=index.issues[0];
     $('#main').innerHTML=`<div class="w"><section class="hero"><div class="kick">Overview · 选品总览</div>
-      <h1>所有日报里的产品，<br>一页看完。</h1>
+      <h1>往期产品汇总</h1>
       <ul class="stats"><li><b class="lat">${index.issues.length}</b><span>期日报</span></li><li><b class="lat">${index.issues.reduce((a,i)=>a+(+i.products||0),0)}</b><span>个产品</span></li><li><b class="lat">${TYPES.length}</b><span>个产品类型</span></li><li><b class="lat">${esc(li.date.slice(5).replace('-','.'))}</b><span>最近更新</span></li></ul>
       <div class="lead" id="lead"></div></section>
       <section id="hp"><div class="sh"><span class="no">01</span><h2>按维度浏览</h2><p>日期、产品类型、选品分组可以叠加筛选；点产品名看完整卡片，点图片打开来源。</p></div>
