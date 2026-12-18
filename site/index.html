@@ -555,22 +555,39 @@ function syncNav(){
   if(view==='issue'&&cur){const k=ds.indexOf(cur.date);$('#pick').value=cur.date;$('#prev').disabled=k>=ds.length-1;$('#next').disabled=k<=0;}
   else {$('#pick').value='';$('#prev').disabled=false;$('#next').disabled=true;}
 }
+// 浏览记录：站内每次切换页面都记一条，浏览器「返回」能回到上一个页面和当时的位置
+if('scrollRestoration' in history) history.scrollRestoration='manual';
+let saveT=0,hold=false;
+function saveY(){clearTimeout(saveT);try{history.replaceState({...(history.state||{}),y:Math.round(scrollY)},'')}catch(e){}}
+addEventListener('scroll',()=>{clearTimeout(saveT);if(!hold)saveT=setTimeout(saveY,250)},{passive:true});
+function leave(){saveY();hold=true}
+function enter(hash,st,how){
+  hold=false;clearTimeout(saveT);
+  if(how==='pop') return;
+  if(how==='replace'||location.hash===hash){try{history.replaceState({...(how==='replace'?{}:history.state||{}),...st},'',hash)}catch(e){}return}
+  history.pushState(st,'',hash);
+}
+function restoreY(y){const go=()=>window.scrollTo(0,y);go();requestAnimationFrame(go);setTimeout(go,150);setTimeout(go,600);}
 async function open(date,opts={}){
   const ds=index.issues.map(i=>i.date);
   if(!ds.includes(date)) date=ds[0];
+  if(!opts.how) leave();
   if(!(view==='issue'&&cur&&cur.date===date)){
     view='issue';homeShell=false;
     $('#main').innerHTML='<div class="w"><p class="state">正在读取 '+esc(md(date))+' 的日报…</p></div>';
     try{ renderIssue(await load(date)); }
-    catch(e){ $('#main').innerHTML='<div class="w"><p class="state">这一期没能读出来（'+esc(String(e.message||e))+'），请换一期或稍后再试。</p></div>'; return; }
+    catch(e){ hold=false; $('#main').innerHTML='<div class="w"><p class="state">这一期没能读出来（'+esc(String(e.message||e))+'），请换一期或稍后再试。</p></div>'; return; }
   }
-  if(location.hash!=='#'+date) history.replaceState(null,'','#'+date);
+  enter('#'+date,opts.card?{card:opts.card}:{},opts.how);
+  if(opts.how==='pop'&&typeof opts.y==='number') return restoreY(opts.y);
   if(opts.card){const el=document.getElementById(opts.card);if(el){el.hidden=false;el.scrollIntoView({behavior:'smooth',block:'start'});el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash');}}
   else if(opts.top) window.scrollTo({top:0,behavior:'smooth'});
 }
-function goHome(top){
-  if(location.hash!=='#home') history.replaceState(null,'','#home');
+function goHome(top,opts={}){
+  if(!opts.how) leave();
   if(view!=='home'){homeShell=false;renderHome();}
+  enter('#home',{},opts.how);
+  if(opts.how==='pop'){restoreY(typeof opts.y==='number'?opts.y:0);return}
   if(top) window.scrollTo({top:0,behavior:'smooth'});
 }
 async function boot(){
@@ -580,7 +597,7 @@ async function boot(){
   if(!index.issues.length){ $('#state').textContent='还没有日报。'; return; }
   $('#pick').innerHTML='<option value="" disabled>选择日期</option>'+index.issues.map(i=>`<option value="${esc(i.date)}">${esc(i.date)}</option>`).join('');
   const h=decodeURIComponent(location.hash.slice(1));
-  if(DATE.test(h)) await open(h); else goHome(false);
+  if(DATE.test(h)) await open(h,{how:'replace'}); else goHome(false,{how:'replace'});
 }
 $('#pick').addEventListener('change',e=>{if(e.target.value)open(e.target.value,{top:true})});
 $('#prev').addEventListener('click',()=>{const ds=index.issues.map(i=>i.date);open(view==='issue'&&cur?ds[ds.indexOf(cur.date)+1]:ds[0],{top:true})});
@@ -604,8 +621,9 @@ $('#main').addEventListener('click',e=>{
   const g=t.closest('[data-go]'); if(g){const el=document.getElementById(g.dataset.go);if(el){el.scrollIntoView({behavior:'smooth',block:'start'});if(el.classList.contains('entry')){el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash')}}}
 });
 $('#main').addEventListener('change',e=>{if(e.target.id==='fdate'){F.range=e.target.value?'d:'+e.target.value:'30';pendingFocus=null;renderHome()}});
-window.addEventListener('hashchange',()=>{if(!index)return;const h=decodeURIComponent(location.hash.slice(1));
-  if(DATE.test(h)){if(!(view==='issue'&&cur&&cur.date===h))open(h,{top:true})} else if(view!=='home') goHome(true);});
+window.addEventListener('popstate',e=>{if(!index)return;clearTimeout(saveT);hold=true;const h=decodeURIComponent(location.hash.slice(1));
+  const st=e.state||{},y=typeof st.y==='number'?st.y:null;
+  if(DATE.test(h)) open(h,{how:'pop',y,card:y==null?st.card:undefined,top:y==null&&!st.card}); else goHome(false,{how:'pop',y});});
 document.addEventListener('keydown',e=>{if(!index||view!=='issue'||/input|select|textarea|button/i.test(e.target.tagName))return;
   if(e.key==='ArrowLeft'&&!$('#prev').disabled)$('#prev').click(); if(e.key==='ArrowRight'&&!$('#next').disabled)$('#next').click();});
 boot();
