@@ -96,7 +96,8 @@ button,select{font:inherit;color:inherit}
 
 /* hero panels (home hero + issue cover) */
 .hero,.cover{position:relative;isolation:isolate;margin-top:clamp(14px,2vw,28px);border-radius:var(--r-xl);overflow:hidden;
- background:var(--lav)}
+ background:radial-gradient(60% 80% at 100% 0%,color-mix(in srgb,var(--acc2) 55%,transparent) 0,transparent 70%),radial-gradient(50% 70% at 0% 100%,color-mix(in srgb,var(--acc) 22%,transparent) 0,transparent 70%),var(--lav)}
+.hero::before,.cover::before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(color-mix(in srgb,var(--acc) 10%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--acc) 10%,transparent) 1px,transparent 1px);background-size:48px 48px;-webkit-mask-image:linear-gradient(180deg,#000 0,transparent 85%);mask-image:linear-gradient(180deg,#000 0,transparent 85%)}
 .hero{padding:clamp(28px,5vw,72px) clamp(20px,4.5vw,72px) clamp(20px,3vw,40px)}
 .hero h1{font:800 clamp(44px,7vw,104px)/1.02 var(--sans);margin:18px 0 clamp(24px,3vw,40px);letter-spacing:-.02em}
 .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1.2vw,16px);margin:0;padding:0;list-style:none;max-width:1100px}
