@@ -112,9 +112,10 @@ button,select{font:inherit;color:inherit}
 .lead li::before{content:counter(l,decimal-leading-zero);font:500 13px/1.9 var(--mono);color:var(--acc)}
 .lead li b{font-weight:650;margin-right:.4em}
 .mosaic{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:560px;width:100%;justify-self:end}
-.mosaic a{aspect-ratio:4/3;display:block;overflow:hidden;background:var(--well);border-radius:var(--r-m)}
+.mosaic button{aspect-ratio:4/3;display:block;overflow:hidden;background:var(--well);border-radius:var(--r-m);border:0;padding:0;cursor:pointer;width:100%}
+.mosaic button:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
 .mosaic img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
-.mosaic a:hover img{transform:scale(1.05)}
+.mosaic button:hover img{transform:scale(1.05)}
 .btn{display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 24px;border-radius:999px;border:1px solid var(--dark);background:var(--dark);color:var(--on-dark);cursor:pointer;font:500 15px var(--sans);text-decoration:none;transition:transform .15s,background .15s,box-shadow .15s}
 .btn:hover{background:var(--acc);border-color:var(--acc);transform:translateY(-1px)}
 .btn.ghost{background:var(--surface);color:var(--ink);border-color:var(--line)}
@@ -129,6 +130,8 @@ button,select{font:inherit;color:inherit}
 .tile:hover{transform:translateY(-4px);box-shadow:var(--shadow-h);border-color:color-mix(in srgb,var(--acc) 45%,var(--line))}
 .tile>:not(.tp){margin-inline:10px}
 .tp{display:block;aspect-ratio:4/3;background:var(--well);overflow:hidden;border-radius:calc(var(--r-l) - 7px)}
+button.tp{border:0;padding:0;width:100%;cursor:pointer}
+button.tp:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
 .tp img{width:100%;height:100%;object-fit:contain;display:block;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
 .tile:hover .tp img{transform:scale(1.04)}
 .tmeta{display:flex;align-items:center;gap:6px;margin:14px 0 6px;font-size:12px;color:var(--mute);flex-wrap:wrap}
@@ -143,7 +146,12 @@ button,select{font:inherit;color:inherit}
 .tile h3 button:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
 .tprice{font:600 14px/1.5 var(--lat);color:var(--ink);margin:6px 0 0}
 .tx{margin:6px 0 0;font-size:13.5px;line-height:1.65;color:var(--mute);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
-.tdate{font:500 11.5px/1 var(--mono);color:var(--faint);margin-top:auto;padding-top:14px}
+.tdate{font:500 11.5px/1 var(--mono);color:var(--faint);margin-top:auto;padding-top:14px;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.sb{display:inline-flex;align-items:center;gap:4px;font:500 12px/1 var(--sans);color:var(--mute);text-decoration:none;padding:6px 10px;border:1px solid var(--line);border-radius:999px;background:var(--surface);white-space:nowrap;transition:color .2s,border-color .2s}
+.sb:hover,.sb:focus-visible{color:var(--acc);border-color:var(--acc)}
+.sb:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.capr{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;margin-top:8px}
+.capr .cap{margin:0;padding-top:5px}
 .empty{padding:36px 0;color:var(--mute)}
 .issues{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:12px}
 .ii{display:grid;grid-template-columns:72px minmax(0,1fr);gap:16px;align-items:center;padding:10px 16px 10px 10px;border:1px solid var(--line);border-radius:var(--r-m);background:var(--surface);text-align:left;cursor:pointer;color:inherit;text-decoration:none;transition:border-color .2s,box-shadow .2s,transform .2s}
@@ -203,13 +211,17 @@ button,select{font:inherit;color:inherit}
 .entry.flash{animation:fl 2.2s ease}
 @keyframes fl{0%,40%{box-shadow:0 0 0 3px var(--acc),var(--shadow-h)}100%{box-shadow:var(--shadow)}}
 .pic{display:block;background:var(--well);aspect-ratio:4/3;overflow:hidden;border-radius:var(--r-m)}
+button.pic{border:0;padding:0;width:100%;cursor:pointer}
+button.pic:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+div.pic:hover img{transform:none}
 .pic img{width:100%;height:100%;object-fit:contain;display:block;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
 .pic:hover img{transform:scale(1.03)}
 .miss{display:grid;place-items:center;aspect-ratio:4/3;background:var(--well);color:var(--mute);text-align:center;padding:16px;font-size:14px;border-radius:var(--r-m)}
 .cap{font-size:12px;color:var(--faint);margin:8px 2px 0;line-height:1.5}
 .more{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
-.more a{width:64px;aspect-ratio:1;background:var(--panel);display:block;border-radius:var(--r-s);overflow:hidden;border:1px solid var(--line)}
-.more a:hover{border-color:var(--acc)}
+.more button{width:64px;aspect-ratio:1;background:var(--panel);display:block;border-radius:var(--r-s);overflow:hidden;border:1px solid var(--line);padding:0;cursor:pointer}
+.more button:hover,.more button[aria-pressed="true"]{border-color:var(--acc)}
+.more button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 .more img{width:100%;height:100%;object-fit:cover;display:block}
 .eb{padding:4px 4px 2px}
 .eb .tmeta{margin-top:0}
@@ -305,11 +317,12 @@ function imgTag(im,date,cls){
   return `<img src="${esc(p)}" alt="${esc(im.caption||'')}" loading="lazy" decoding="async" data-f="${esc(p)}">`;
 }
 const capOf=im=>esc(im.caption||'')+(im.screenshot?' · 页面截图':'');
-function figure(im,date){
+const srcBtn=(u,t='来源 ↗')=>{const h=safeUrl(u);return h?`<a class="sb" href="${esc(h)}" target="_blank" rel="noopener noreferrer" title="在新窗口打开来源页面">${t}</a>`:''};
+function figure(im,date,go){
   if(!im) return '';
-  if(im.missing||!im.file) return `<div class="miss">${ext(im.href,'图片未能获取 · 打开来源')}</div><p class="cap">${capOf(im)}</p>`;
-  const h=safeUrl(im.href);
-  return `${h?`<a class="pic" href="${esc(h)}" target="_blank" rel="noopener noreferrer" title="打开来源">`:'<div class="pic">'}${imgTag(im,date)}${h?'</a>':'</div>'}<p class="cap">${capOf(im)}</p>`;
+  const capRow=`<div class="capr"><p class="cap">${capOf(im)}</p>${srcBtn(im.href)}</div>`;
+  if(im.missing||!im.file) return `<div class="miss">图片未能获取</div>${capRow}`;
+  return `${go?`<button type="button" class="pic" data-go="${esc(go)}" title="看这个产品的卡片">`:'<div class="pic">'}${imgTag(im,date)}${go?'</button>':'</div>'}${capRow}`;
 }
 const INL=new Map();
 function regInline(d){
@@ -325,7 +338,7 @@ function fixImages(root){
       const f=im.dataset.f,n=+(im.dataset.n||0);im.dataset.n=n+1;
       if(n===0&&INL.has(f)){im.src=INL.get(f);return}
       if(n<4){setTimeout(()=>fetch(f,{cache:'reload'}).then(r=>r.ok?r.blob():Promise.reject()).then(b=>{im.src=URL.createObjectURL(b)}).catch(fail),[300,1200,3000,6000][n]);return}
-      const box=document.createElement('span');box.className='miss';box.textContent='图片暂时没加载出来 · 点击打开来源';im.replaceWith(box);
+      const box=document.createElement('span');box.className='miss';box.textContent='图片暂时没加载出来';im.replaceWith(box);
     };
     im.addEventListener('error',fail);
     if(im.complete&&im.getAttribute('src')&&im.naturalWidth===0) fail();
@@ -392,14 +405,14 @@ function restoreFocus(){ if(pendingFocus){const el=[...document.querySelectorAll
 /* home */
 function tile(p){
   const im=(p.c.images||[]).find(i=>i.file&&!i.missing);
-  const h=im&&safeUrl(im.href);
-  const pic=im?(h?`<a class="tp" href="${esc(h)}" target="_blank" rel="noopener noreferrer" title="打开来源">${imgTag(im,p.date)}</a>`:`<div class="tp">${imgTag(im,p.date)}</div>`):'<div class="tp"></div>';
+  const src=(im&&safeUrl(im.href))||((p.c.sources||[]).map(x=>safeUrl(x.url)).find(Boolean))||'';
+  const pic=`<button type="button" class="tp" data-open="${esc(p.date)}|${p.n}" title="看这个产品的卡片">${im?imgTag(im,p.date):''}</button>`;
   return `<article class="tile">${pic}
    <div class="tmeta"><span class="ty">${esc(TN[p.c.type]||'未分类')}</span><span class="gb" title="${esc(GN[p.g]||'')}">${esc(p.g)}</span>${p.c.classic?'<span class="cl">经典仍亮眼</span>':''}${ptag(p.c)}</div>
    <h3><button type="button" data-open="${esc(p.date)}|${p.n}">${esc(p.c.name)}</button></h3>
    ${has(p.c.price)?`<p class="tprice">${esc(p.c.price)}</p>`:''}
    ${has(p.c.highlight)?`<p class="tx">${esc(plain(p.c.highlight))}</p>`:''}
-   <div class="tdate">${esc(p.date.slice(5).replace('-','.'))} · ${wk(p.date)}</div></article>`;
+   <div class="tdate"><span>${esc(p.date.slice(5).replace('-','.'))} · ${wk(p.date)}</span>${srcBtn(src)}</div></article>`;
 }
 let homeShell=false;
 async function renderHome(){
@@ -411,7 +424,7 @@ async function renderHome(){
       <h1>往期产品汇总</h1>
       <ul class="stats"><li><b class="lat">${index.issues.length}</b><span>期日报</span></li><li><b class="lat">${index.issues.reduce((a,i)=>a+(+i.products||0),0)}</b><span>个产品</span></li><li><b class="lat">${TYPES.length}</b><span>个产品类型</span></li><li><b class="lat">${esc(li.date.slice(5).replace('-','.'))}</b><span>最近更新</span></li></ul>
       <div class="lead" id="lead"></div></section>
-      <section id="hp"><div class="sh"><span class="no">01</span><h2>按维度浏览</h2><p>日期、产品类型、选品分组可以叠加筛选；点产品名看完整卡片，点图片打开来源。</p></div>
+      <section id="hp"><div class="sh"><span class="no">01</span><h2>按维度浏览</h2><p>日期、产品类型、选品分组可以叠加筛选；点产品名或图片看这个产品的完整卡片，点「来源」打开产品所在的网页。</p></div>
       <div id="hf"></div><div id="hg"><p class="state">正在汇总各期产品…</p></div></section>
       <section class="sec"><div class="sh"><span class="no">02</span><h2>往期日报</h2></div><div class="issues" id="arc">${index.issues.map(i=>`<button class="ii" type="button" data-d="${esc(i.date)}">${i.thumb?`<img src="${esc(i.thumb)}" alt="" loading="lazy" data-f="${esc(i.thumb)}">`:'<span class="ph"></span>'}<span><b>${esc(i.date)} <span style="font-family:var(--sans);font-size:13px;color:var(--faint)">${wk(i.date)}</span></b><small>${esc((i.labels||[]).join(' · '))}${i.products?` · ${i.products} 个产品`:''}</small></span></button>`).join('')
       +(index.archives||[]).filter(a=>safeUrl(a.url)).map(a=>`<a class="ii" href="${esc(a.url)}" target="_blank" rel="noopener noreferrer"><span class="ph"></span><span><b>${esc(a.label)}</b><small>更早的日报</small></span></a>`).join('')}</div></section></div>`;
@@ -421,7 +434,7 @@ async function renderHome(){
       $('#lead').innerHTML=`<div><div class="kick">最新一期 · ${esc(md(d.date))} ${wk(d.date)}</div><h2>${esc(has(d.headline)?d.headline:(d.highlights||[]).map(h=>h.label).join('、'))}</h2>
         <ol>${(d.highlights||[]).map(h=>`<li><span><b>${esc(h.label)}</b>${esc(plain(h.text))}</span></li>`).join('')}</ol>
         <button class="btn" type="button" data-d="${esc(d.date)}">读这一期 →</button></div>
-        <div class="mosaic">${ims.map(x=>ext(x.im.href,imgTag(x.im,d.date))).join('')}</div>`;
+        <div class="mosaic">${ims.map(x=>`<button type="button" data-open="${esc(d.date)}|${x.p.n}" title="${esc(x.p.c.name)}">${imgTag(x.im,d.date)}</button>`).join('')}</div>`;
       fixImages($('#lead'));
     }).catch(()=>{});
   }
@@ -448,7 +461,8 @@ async function renderHome(){
 /* issue */
 function entry(p){
   const c=p.c,ims=c.images||[];
-  const more=ims.slice(1).filter(i=>i.file&&!i.missing).map(i=>ext(i.href,imgTag(i,p.date))).join('');
+  const shown=ims.filter(i=>i.file&&!i.missing);
+  const more=shown.length>1&&ims[0]===shown[0]?shown.map((i,k)=>`<button type="button" data-swap="${esc(`issues/${p.date}/${i.file}`)}" data-href="${esc(safeUrl(i.href))}" data-cap="${esc(capOf(i))}" aria-pressed="${k===0}" title="换成这张图">${imgTag(i,p.date)}</button>`).join(''):'';
   const row=(t,v,sub='')=>has(v)?`<dt>${t}${sub?`<small>${esc(sub)}</small>`:''}</dt><dd>${rich(v)}</dd>`:'';
   const heat=c.heat||{};
   const br=c.brand||{};
@@ -458,7 +472,7 @@ function entry(p){
    ${row('保护的结构',pt.covers)}${row('仍挡着的专利',pt.remaining)}${row('核对',pt.checked)}`:'';
   const brand=(has(br.intro)||has(br.lines))?`<dt>品牌${has(br.name)?`<small>${esc(br.name)}</small>`:''}</dt><dd>${has(br.intro)?rich(br.intro):''}${has(br.lines)?`<br><b>在卖</b>　${rich(br.lines)}`:''}${has(br.url)?` ${ext(br.url,'品牌官网 ↗')}`:''}</dd>`:'';
   return `<article class="entry" id="${p.id}" data-type="${esc(c.type||'')}" data-g="${esc(p.g)}" data-cl="${c.classic?1:0}">
-   <div>${figure(ims[0],p.date)}${more?`<div class="more">${more}</div>`:''}</div>
+   <div class="fig">${figure(ims[0],p.date)}${more?`<div class="more">${more}</div>`:''}</div>
    <div class="eb"><div class="tmeta"><span class="ty">${esc(TN[c.type]||'未分类')}</span>${has(c.category)?`<span>${esc(c.category)}</span>`:''}${c.classic?'<span class="cl">经典仍亮眼</span>':''}${ptag(c)}${has(c.retail)?`<span class="gb" style="font-family:var(--sans);font-weight:500">${esc(c.retail)}</span>`:''}</div>
    <h4>${esc(c.name)}</h4>${has(c.price)?`<p class="eprice">${esc(c.price)}</p>`:''}
    ${has(c.highlight)?`<div class="hlt">${rich(c.highlight)}</div>`:''}
@@ -466,6 +480,13 @@ function entry(p){
    ${row(c.classic?'为什么仍值得看':'为什么在火',c.why)}${row('选品判断',c.judgement)}${row('补充',c.note)}</dl>
    ${has(c.risk)?`<div class="risk-b"><b>风险</b>　${inline(c.risk)}</div>`:''}
    <div class="src">来源 ${(c.sources||[]).map(s=>ext(s.url,esc(s.name)+' ↗')).join('')}</div></div></article>`;
+}
+function cardFor(ps,im){
+  const nm=x=>String(x||'').replace(/\s*·.*$/,'').trim();
+  return (ps.find(p=>(p.c.images||[]).some(j=>j.file&&j.file===im.file))
+    ||ps.find(p=>(p.c.images||[]).some(j=>safeUrl(j.href)&&j.href===im.href))
+    ||ps.find(p=>nm(im.caption)&&(nm(im.caption)===p.c.name||(p.c.images||[]).some(j=>nm(j.caption)===nm(im.caption))))
+    ||{}).id||'';
 }
 function renderIssue(d){
   cur=d; view='issue'; homeShell=false;
@@ -499,7 +520,7 @@ function renderIssue(d){
     ${mg.map(grpHtml).join('')}</section>
   ${pg?`<section class="sec" id="s-patents"><div class="sh"><span class="no">${no('patents')}</span><h2>专利到期</h2><p>美国专利已到期不超过 12 个月、或 3 个月内到期的在售产品；专利状态在 Google Patents 上逐条核对过，仅作选品线索，不是法律意见。</p></div>${grpHtml(pg)}</section>`:''}
   <section class="sec" id="s-design"><div class="sh"><span class="no">${no('design')}</span><h2>设计趋势</h2></div><div class="dts">${(d.design_trends||[]).map(t=>`<div class="dt"><div><h3>${esc(t.title)}</h3>${rich(t.text)}</div>
-    <div class="th">${(t.images||[]).map(i=>`<figure>${figure(i,d.date)}</figure>`).join('')}</div></div>`).join('')}</div></section>
+    <div class="th">${(t.images||[]).map(i=>`<figure>${figure(i,d.date,cardFor(ps,i))}</figure>`).join('')}</div></div>`).join('')}</div></section>
   <section class="sec" id="s-follow"><div class="sh"><span class="no">${no('follow')}</span><h2>值得跟进</h2></div><ol class="fu">${(d.follow_up||[]).map(f=>`<li><div>${has(f.label)?`<b>${esc(f.label)}：</b>`:''}${inline(f.text)}</div></li>`).join('')}</ol></section>
   <section class="sec" id="s-sources"><div class="sh"><span class="no">${no('sources')}</span><h2>本期来源</h2></div>
     <table><thead><tr><th>来源类别</th><th style="text-align:right;padding-right:16px">条数</th><th>说明</th></tr></thead><tbody>${(s.distribution||[]).map(r=>`<tr><td>${esc(r.label||'')}</td><td class="n">${r.count!=null?esc(r.count):''}</td><td>${inline(r.text||'')}</td></tr>`).join('')}</tbody></table>
@@ -575,6 +596,11 @@ $('#main').addEventListener('click',e=>{
   const o=t.closest('[data-open]'); if(o){const [d,n]=o.dataset.open.split('|');open(d,{card:`p-${d}-${n}`});return}
   const hb=t.closest('[data-home]'); if(hb){goHome(true);return}
   const db=t.closest('[data-d]'); if(db){open(db.dataset.d,{top:true});return}
+  const sw=t.closest('[data-swap]'); if(sw){const f=sw.closest('.fig'),img=f&&f.querySelector('.pic img');
+    if(img){img.dataset.f=sw.dataset.swap;img.removeAttribute('data-n');img.src=sw.dataset.swap;img.alt=sw.querySelector('img')?.alt||'';}
+    const cap=f&&f.querySelector('.capr .cap');if(cap)cap.innerHTML=sw.dataset.cap;
+    const r=f&&f.querySelector('.capr');if(r){const old=r.querySelector('.sb');if(old)old.remove();if(sw.dataset.href)r.insertAdjacentHTML('beforeend',srcBtn(sw.dataset.href));}
+    for(const b of f.querySelectorAll('[data-swap]'))b.setAttribute('aria-pressed',b===sw);return}
   const g=t.closest('[data-go]'); if(g){const el=document.getElementById(g.dataset.go);if(el){el.scrollIntoView({behavior:'smooth',block:'start'});if(el.classList.contains('entry')){el.classList.remove('flash');void el.offsetWidth;el.classList.add('flash')}}}
 });
 $('#main').addEventListener('change',e=>{if(e.target.id==='fdate'){F.range=e.target.value?'d:'+e.target.value:'30';pendingFocus=null;renderHome()}});
