@@ -20,8 +20,8 @@
 --line:light-dark(#e6e1ee,#262030);--rule:light-dark(#16121d,#efebf6);--panel:light-dark(#efeaf7,#1d1727);
 --acc:light-dark(#9046ff,#a978ff);--acc2:var(--acc);--accbg:light-dark(#f0e8ff,#2a2040);--lav:light-dark(#e9defe,#241b36);--well:light-dark(#f6f5f9,#1b1622);
 --dark:light-dark(#2b2631,#efedf2);--on-dark:light-dark(#f3f1f6,#1c1920);--warn:light-dark(#c0362c,#ff9c8f);--warnbg:light-dark(#fdeeec,#2a1615);
---shadow:0 1px 2px rgb(40 20 80/.05),0 8px 24px -14px rgb(30 20 50/.14);
---shadow-h:0 2px 4px rgb(40 20 80/.06),0 18px 36px -18px rgb(30 20 50/.28);
+--shadow:0 1px 2px rgb(40 20 80/.05),0 8px 24px -12px rgb(90 40 180/.16);
+--shadow-h:0 2px 4px rgb(40 20 80/.06),0 22px 44px -18px rgb(144 70 255/.38);
 --r-xl:clamp(22px,2.6vw,36px);--r-l:22px;--r-m:16px;--r-s:10px;
 --serif:"Space Grotesk","PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei",system-ui,sans-serif;
 --sans:"PingFang SC","Hiragino Sans GB","Noto Sans SC","Microsoft YaHei",system-ui,sans-serif;
@@ -51,7 +51,7 @@ button,select{font:inherit;color:inherit}
 .tabs{display:flex;background:var(--panel);border-radius:999px;padding:4px}
 .tabs button{border:0;background:none;border-radius:999px;padding:0 18px;height:36px;cursor:pointer;font-size:14px;color:var(--mute);transition:color .15s}
 .tabs button:hover{color:var(--ink)}
-.tabs button[aria-current=page]{background:var(--dark);color:var(--on-dark)}
+.tabs button[aria-current=page]{background:var(--dark);color:var(--on-dark);box-shadow:0 4px 12px -4px rgb(22 18 29/.5)}
 .sw{display:flex;align-items:center;gap:6px}
 .sw button,.sw select{height:40px;border:1px solid var(--line);background:var(--surface);border-radius:999px;cursor:pointer;font-size:14px;transition:border-color .15s}
 .sw button:hover:not(:disabled),.sw select:hover{border-color:var(--acc)}
@@ -79,7 +79,7 @@ button,select{font:inherit;color:inherit}
 .chip:hover{border-color:var(--acc);color:var(--acc)}
 .chip i{font:500 12px/1 var(--mono);font-style:normal;color:var(--faint)}
 .chip .gk{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:6px;background:var(--accbg);font:700 11px/1 var(--mono);color:var(--acc)}
-.chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+.chip[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff;box-shadow:0 6px 16px -8px var(--acc)}
 .chip[aria-pressed=true] i{color:inherit;opacity:.8}
 .chip[aria-pressed=true] .gk{background:rgb(255 255 255/.22);color:#fff}
 .chip:disabled{opacity:.35;cursor:default}
@@ -92,7 +92,7 @@ button,select{font:inherit;color:inherit}
 .lnk:hover{text-decoration-color:var(--acc)}
 .seg{display:inline-flex;background:var(--panel);border-radius:999px;padding:4px}
 .seg button{border:0;background:none;border-radius:999px;height:32px;padding:0 14px;font-size:13.5px;color:var(--mute);cursor:pointer}
-.seg button[aria-pressed=true]{background:var(--surface);color:var(--acc);font-weight:600;box-shadow:0 1px 3px rgb(30 20 50/.18)}
+.seg button[aria-pressed=true]{background:var(--surface);color:var(--acc);font-weight:600;box-shadow:0 2px 8px -3px rgb(144 70 255/.3)}
 
 /* hero panels (home hero + issue cover) */
 .hero,.cover{position:relative;isolation:isolate;margin-top:clamp(14px,2vw,28px);border-radius:var(--r-xl);overflow:hidden;
@@ -118,7 +118,7 @@ button,select{font:inherit;color:inherit}
 .mosaic img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
 .mosaic button:hover img{transform:scale(1.05)}
 .btn{display:inline-flex;align-items:center;gap:10px;height:48px;padding:0 24px;border-radius:999px;border:1px solid var(--dark);background:var(--dark);color:var(--on-dark);cursor:pointer;font:500 15px var(--sans);text-decoration:none;transition:transform .15s,background .15s,box-shadow .15s}
-.btn:hover{background:var(--acc);border-color:var(--acc);transform:translateY(-1px)}
+.btn:hover{background:var(--acc);border-color:var(--acc);box-shadow:0 10px 24px -10px var(--acc);transform:translateY(-1px)}
 .btn.ghost{background:var(--surface);color:var(--ink);border-color:var(--line)}
 .btn.ghost:hover{border-color:var(--acc);color:var(--acc);background:var(--surface)}
 .bucket{margin:0 0 clamp(40px,5vw,64px)}
