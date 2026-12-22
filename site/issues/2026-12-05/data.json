@@ -76,7 +76,25 @@
        "name": "品牌页",
        "url": "https://barsys.com/us/product/barsys-shaker-pro"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 5,
+       "why": "TikTok Shop 近 7 天约 1.31 万件"
+      },
+      "make": {
+       "n": 2,
+       "why": "要做蓝牙、App 和灯光模组"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可做不用 App 的纯灯光引导版"
+      },
+      "risk": {
+       "n": 3,
+       "why": "外观和软件专利要查；带无线要认证"
+      }
+     }
     },
     {
      "name": "TXchigoo 磁吸可拆柄保温高脚杯",
@@ -110,7 +128,25 @@
        "name": "FastMoss",
        "url": "https://www.fastmoss.com/e-commerce/detail/1732852178952556607"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 5,
+       "why": "TikTok Shop 近 7 天约 1.05 万件"
+      },
+      "make": {
+       "n": 4,
+       "why": "双层不锈钢杯加磁吸件，供应链成熟"
+      },
+      "diff": {
+       "n": 2,
+       "why": "改法只有颜色、礼盒和刻字"
+      },
+      "risk": {
+       "n": 4,
+       "why": "磁吸杯柄的外观专利要查"
+      }
+     }
     },
     {
      "name": "pingoda 发光变形飞盘球",
@@ -144,7 +180,25 @@
        "name": "FastMoss",
        "url": "https://www.fastmoss.com/e-commerce/detail/1732893648292057525"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 5,
+       "why": "TikTok Shop 近 7 天约 1.75 万件"
+      },
+      "make": {
+       "n": 3,
+       "why": "塑料件加 LED，供应链简单"
+      },
+      "diff": {
+       "n": 1,
+       "why": "没有写改法，卡片预计跟卖会很快涌入"
+      },
+      "risk": {
+       "n": 3,
+       "why": "形态接近已有产品，专利要先查；带电池"
+      }
+     }
     },
     {
      "name": "Snofrid 360° 三合一旋转地刷",
@@ -178,7 +232,25 @@
        "name": "FastMoss",
        "url": "https://www.fastmoss.com/e-commerce/detail/1732435617992642929"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 5,
+       "why": "TikTok Shop 近 7 天约 1.16 万件"
+      },
+      "make": {
+       "n": 4,
+       "why": "注塑加刷毛门槛低，有转头和伸缩杆"
+      },
+      "diff": {
+       "n": 2,
+       "why": "可做带喷水瓶版；竞争激烈"
+      },
+      "risk": {
+       "n": null,
+       "why": "卡片和来源页都没写专利、认证或使用上的风险"
+      }
+     }
     }
    ]
   },
@@ -222,7 +294,25 @@
        "name": "Dreamfarm 官网商品页",
        "url": "https://us.dreamfarm.com/ograte"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "Cool Tools 读者推荐，没有销量"
+      },
+      "make": {
+       "n": 5,
+       "why": "蚀刻刀面加塑料框"
+      },
+      "diff": {
+       "n": 3,
+       "why": "“平放加架碗”至今少有人做好；没有写具体改法"
+      },
+      "risk": {
+       "n": 3,
+       "why": "品牌有专利布局，要换结构"
+      }
+     }
     },
     {
      "name": "JOGO 冲泡吸管",
@@ -261,7 +351,25 @@
        "name": "Garage Grown Gear 商品页",
        "url": "https://garagegrowngear.com/en-jp/products/jogo-brew-straw-for-coffee-and-tea-by-jogo"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "Cool Tools 读者推荐，没有销量"
+      },
+      "make": {
+       "n": 5,
+       "why": "吸管、滤网加硅胶件，简单"
+      },
+      "diff": {
+       "n": 3,
+       "why": "品类仍很小众，改法主要是做套装"
+      },
+      "risk": {
+       "n": 4,
+       "why": "没写专利查没查；食品接触是常规检测"
+      }
+     }
     }
    ]
   },
@@ -303,7 +411,25 @@
        "name": "Core77",
        "url": "https://www.core77.com/posts/146083"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 1,
+       "why": "只有 Core77 一篇报道"
+      },
+      "make": {
+       "n": 4,
+       "why": "钣金、弹簧夹加磁铁球，不难"
+      },
+      "diff": {
+       "n": 4,
+       "why": "少见的结构升级，$30 到 40 平价款有空间"
+      },
+      "risk": {
+       "n": 3,
+       "why": "夹具结构的专利正在申请"
+      }
+     }
     }
    ]
   },
@@ -343,7 +469,25 @@
        "name": "Core77",
        "url": "https://www.core77.com/posts/146077"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "G-Mark 设计奖，加上 Core77 报道"
+      },
+      "make": {
+       "n": 4,
+       "why": "国内供应链，拧转出芯结构"
+      },
+      "diff": {
+       "n": 2,
+       "why": "差异在手感材料和配色"
+      },
+      "risk": {
+       "n": 4,
+       "why": "可能已申请外观设计，要查"
+      }
+     }
     }
    ]
   }

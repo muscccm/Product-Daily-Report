@@ -77,7 +77,25 @@
        "name": "TikTok Shop",
        "url": "https://shop.tiktok.com/us/pdp/1732938221387682645"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 4,
+       "why": "TikTok Shop 近 7 天 8.9 千件"
+      },
+      "make": {
+       "n": 5,
+       "why": "不锈钢卷圆冲切，开模简单"
+      },
+      "diff": {
+       "n": 2,
+       "why": "可改开口形状、尺寸和防滑底；跟卖会很快"
+      },
+      "risk": {
+       "n": 3,
+       "why": "没写专利查没查；开口毛刺会划手"
+      }
+     }
     },
     {
      "name": "Swift Birch 变形飞碟球（宠物抛接玩具）",
@@ -117,7 +135,25 @@
        "name": "TikTok Shop",
        "url": "https://shop.tiktok.com/us/pdp/dog-toy-flying-saucer-ball-5-in-1-transforming-disc-bright-colors/1732899237776757142"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 5,
+       "why": "TikTok Shop 近 7 天 1.87 万件"
+      },
+      "make": {
+       "n": 4,
+       "why": "塑料弹开结构"
+      },
+      "diff": {
+       "n": 2,
+       "why": "要换成耐咬或加厚材质；已有跟卖款"
+      },
+      "risk": {
+       "n": 2,
+       "why": "没写专利查没查；6 条评价全是 1 星"
+      }
+     }
     }
    ]
   },
@@ -163,7 +199,25 @@
        "name": "Goulet Pens",
        "url": "https://www.gouletpens.com/products/pilot-kakuno-fountain-pen-clear"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "Cool Tools 推荐，128 条评价"
+      },
+      "make": {
+       "n": 3,
+       "why": "笔尖品质是门槛"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可做握姿提示、防滚笔杆、透明看墨"
+      },
+      "risk": {
+       "n": 3,
+       "why": "笑脸笔尖是品牌设计，不能仿"
+      }
+     }
     }
    ]
   },
@@ -213,7 +267,25 @@
        "name": "Keychron",
        "url": "https://www.keychron.com/products/keychron-b0-max-ultra-slim-wireless-number-pad-with-knob"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 1,
+       "why": "只有 Yanko 报道"
+      },
+      "make": {
+       "n": 3,
+       "why": "剪刀脚模组和无线方案成熟"
+      },
+      "diff": {
+       "n": 2,
+       "why": "可改宏键数量、旋钮和续航；价格战明显"
+      },
+      "risk": {
+       "n": 2,
+       "why": "没写专利查没查；要 FCC；没有背光常被差评"
+      }
+     }
     },
     {
      "name": "22STUDIO Polygon 混凝土宝珠笔",
@@ -253,7 +325,25 @@
        "name": "Kohezi",
        "url": "https://www.kohezi.com/products/22studio-polygon-rollerball-pen-grey"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 1,
+       "why": "只有 Yanko 报道"
+      },
+      "make": {
+       "n": 3,
+       "why": "混凝土注浆要稳定配方和脱模工艺"
+      },
+      "diff": {
+       "n": 4,
+       "why": "“建材做小物”可延伸，价格做到 $30 到 50"
+      },
+      "risk": {
+       "n": 2,
+       "why": "菱格外观不能照抄；混凝土易磕碰"
+      }
+     }
     }
    ]
   }

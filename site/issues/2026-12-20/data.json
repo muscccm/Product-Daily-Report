@@ -99,7 +99,25 @@
        "name": "Justia 权利人页",
        "url": "https://patents.justia.com/assignee/frost-buddy-llc"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 4,
+       "why": "TikTok Shop 近 7 天约 8.6 千件"
+      },
+      "make": {
+       "n": 4,
+       "why": "双层真空杯供应链成熟，要配盖子和密封圈"
+      },
+      "diff": {
+       "n": 3,
+       "why": "能改的地方在适配更多外带杯型、盖子和可拆底"
+      },
+      "risk": {
+       "n": 3,
+       "why": "品牌名下有多项专利，联名图案也不能用"
+      }
+     }
     }
    ]
   },
@@ -153,7 +171,25 @@
        "name": "Yanko Design 报道",
        "url": "https://www.yankodesign.com/2026/08/05/a-150-portable-espresso-machine-that-heats-its-own-water-in-135-seconds/"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 3,
+       "why": "Slickdeals 258 票"
+      },
+      "make": {
+       "n": 2,
+       "why": "电池加热加高压泵，难度中等偏高"
+      },
+      "diff": {
+       "n": 4,
+       "why": "可改水箱和加热速度，$100 到 160 有空间"
+      },
+      "risk": {
+       "n": 3,
+       "why": "可能有专利，要排查；加热和电池要认证"
+      }
+     }
     },
     {
      "name": "Lexon Flip 翻转闹钟",
@@ -197,7 +233,25 @@
        "name": "CB Insights（Lexon 公司资料）",
        "url": "https://www.cbinsights.com/company/lexon-1"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "Cool Tools 读者推荐，没有销量"
+      },
+      "make": {
+       "n": 3,
+       "why": "重力感应、液晶屏、锂电都是现成方案"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可以把“翻面”用到时区、夜灯、计时等功能上"
+      },
+      "risk": {
+       "n": 3,
+       "why": "外观和商标要查；带电池要做 FCC、CE"
+      }
+     }
     }
    ]
   },
@@ -243,7 +297,25 @@
        "name": "Kickstarter 页",
        "url": "https://www.kickstarter.com/projects/m-seeker/eck-hammer-one-hammer-to-rule-them-all"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "众筹达到目标的 6.2 倍，没有人数和金额"
+      },
+      "make": {
+       "n": 3,
+       "why": "钛柄精加工，锤头接口要配合准"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可做铝或不锈钢柄平价版，$30 到 50"
+      },
+      "risk": {
+       "n": 3,
+       "why": "快拆接口可能有专利；尖头划线针有运输限制"
+      }
+     }
     },
     {
      "name": "Aureld 四合一露营灯",
@@ -284,7 +356,25 @@
        "name": "Kickstarter 页",
        "url": "https://www.kickstarter.com/projects/aureld/aureld-bring-less-enjoy-more"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "众筹达到目标的 2.5 倍，没有人数和金额"
+      },
+      "make": {
+       "n": 2,
+       "why": "灯、气泵、充电宝、音箱四合一，难在散热防水"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可做去掉音箱的简化版降价"
+      },
+      "risk": {
+       "n": 2,
+       "why": "没写专利查没查；锂电和蓝牙要认证；气泵有噪音"
+      }
+     }
     }
    ]
   },
@@ -330,7 +420,25 @@
        "name": "Edge Concepts 官网",
        "url": "https://www.edgeconcepts.work/home"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "New Atlas 报道，Ace、Lowe’s 等连锁在售"
+      },
+      "make": {
+       "n": 5,
+       "why": "单件注塑，模具一次投入"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可做配套盖子、内衬、工具托盘和小号"
+      },
+      "risk": {
+       "n": 3,
+       "why": "簸箕边和导流嘴可能有专利；体积大，海运占舱"
+      }
+     }
     },
     {
      "name": "Painless Key Ring 波浪钥匙圈",
@@ -371,7 +479,25 @@
        "name": "YD Select 商品页",
        "url": "https://shop.yankodesign.com/products/painless-key-ring"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 1,
+       "why": "只有 Yanko 收录"
+      },
+      "make": {
+       "n": 4,
+       "why": "弹簧钢冲压便宜，难在热处理和回弹一致"
+      },
+      "diff": {
+       "n": 4,
+       "why": "平价版有明显空间，还能配快拆扣"
+      },
+      "risk": {
+       "n": 4,
+       "why": "波浪结构可能有专利，要查"
+      }
+     }
     },
     {
      "name": "MagBoard 磁吸活页夹板",
@@ -411,7 +537,25 @@
        "name": "YD Select 商品页",
        "url": "https://shop.yankodesign.com/products/magboard-clipboard"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "Yanko 收录，加上 Good Design 奖"
+      },
+      "make": {
+       "n": 4,
+       "why": "板材、磁铁加杠杆夹，结构简单"
+      },
+      "diff": {
+       "n": 4,
+       "why": "$45 偏高，有低价空间；可做美国信纸尺寸和 iPad 款"
+      },
+      "risk": {
+       "n": 4,
+       "why": "磁铁夹结构可能有专利，要查"
+      }
+     }
     },
     {
      "name": "Playful Palm Grater 掌心擦板",
@@ -451,7 +595,25 @@
        "name": "YD Select 商品页",
        "url": "https://shop.yankodesign.com/products/playful-palm-grater"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 1,
+       "why": "只有 Yanko 收录"
+      },
+      "make": {
+       "n": 5,
+       "why": "单片铝冲压加表面处理，工艺简单"
+      },
+      "diff": {
+       "n": 4,
+       "why": "掌心大小的擦板仍少见，可做多孔径或带收集盒"
+      },
+      "risk": {
+       "n": 4,
+       "why": "外观可能有专利，不能照搬卷角造型"
+      }
+     }
     }
    ]
   },
@@ -522,7 +684,25 @@
        "name": "REI Nite Ize 帐篷配件列表",
        "url": "https://www.rei.com/b/nite-ize/c/general-tent-accessories"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "REI 上两款共 64 条评价"
+      },
+      "make": {
+       "n": 5,
+       "why": "一体注塑或铝件，成本极低"
+      },
+      "diff": {
+       "n": 2,
+       "why": "改法是反光绳、多尺寸和套装"
+      },
+      "risk": {
+       "n": 3,
+       "why": "带登山扣的专利要到 2027 年 7 月"
+      }
+     }
     },
     {
      "name": "Joseph Joseph Elevate 悬空锅铲",
@@ -583,7 +763,25 @@
        "name": "Justia 2013-03-12 授权外观专利列表",
        "url": "https://patents.justia.com/patents-by-issue-date/2013/03/12?page=2"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "官网两款共 105 条评价"
+      },
+      "make": {
+       "n": 5,
+       "why": "硅胶或尼龙包不锈钢，工厂好找"
+      },
+      "diff": {
+       "n": 2,
+       "why": "到期后能做同类，但造型要和现款拉开，没有写功能改法"
+      },
+      "risk": {
+       "n": 3,
+       "why": "2019 年的后续外观专利和欧盟外观登记仍可能挡着"
+      }
+     }
     }
    ]
   }

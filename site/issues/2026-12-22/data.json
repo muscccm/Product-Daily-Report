@@ -100,7 +100,25 @@
        "name": "Kitsch 官网商品页",
        "url": "https://www.mykitsch.com/products/hair-catcher"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 4,
+       "why": "TikTok Shop 近 7 天约 7.8 千件"
+      },
+      "make": {
+       "n": 5,
+       "why": "硅胶一体注塑，难度低"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可改罩体高度、开孔排布，加可抓取的提手"
+      },
+      "risk": {
+       "n": 4,
+       "why": "外观可能有专利，开模前要查"
+      }
+     }
     },
     {
      "name": "Joseph Joseph Flume 折叠沥水垫",
@@ -149,7 +167,25 @@
        "name": "John Lewis",
        "url": "https://www.johnlewis.com/joseph-joseph-flume-draining-mat-large/p4237187"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 3,
+       "why": "Galaxus 德国沥水架热卖榜第 3"
+      },
+      "make": {
+       "n": 5,
+       "why": "单件模压，难度低"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可做能进洗碗机的材质，或和小碗架组合"
+      },
+      "risk": {
+       "n": 4,
+       "why": "外观和折叠排水结构的专利没有查"
+      }
+     }
     }
    ]
   },
@@ -213,7 +249,25 @@
        "name": "9to5Google",
        "url": "https://9to5google.com/2026/12/09/kodak-slidetag-android-iphone-e-ink-tracker/"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 3,
+       "why": "媒体报道是 Amazon 美国定位器类热卖第 1"
+      },
+      "make": {
+       "n": 2,
+       "why": "要拿苹果和谷歌的查找网络认证"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可以改成宠物牌、行李牌，用自己的造型"
+      },
+      "risk": {
+       "n": 1,
+       "why": "柯达商标和造型不能仿；要认证；纽扣电池和盲盒有销售规定"
+      }
+     }
     },
     {
      "name": "Insta360 Snap Inspo 手机背面自拍屏（遥控套装）",
@@ -263,7 +317,25 @@
        "name": "DroneDJ",
        "url": "https://dronedj.com/2026/12/08/insta360-snap-remote-selfie-screen/"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "三家媒体报道，官方商城只有 18 条评价"
+      },
+      "make": {
+       "n": 2,
+       "why": "屏幕、转接板、补光加遥控，中高门槛"
+      },
+      "diff": {
+       "n": 3,
+       "why": "同款不划算，可先做支架手柄、卡片遥控、补光灯"
+      },
+      "risk": {
+       "n": 1,
+       "why": "很可能有专利；要 FCC、CE；只兼容部分手机"
+      }
+     }
     }
    ]
   },
@@ -312,7 +384,25 @@
        "name": "新闻稿（Barchart）",
        "url": "https://www.barchart.com/story/news/22506863/stirmate-launches-automatic-pot-stirrer-gen-3-a-culinary-marvel-transforming-kitchen-experiences"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "Odditymall 等几家媒体收录，没有销量"
+      },
+      "make": {
+       "n": 3,
+       "why": "电机、电池加夹持机构，难度中等"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可改锅径适配、可拆洗密封和耐高温桨叶"
+      },
+      "risk": {
+       "n": 3,
+       "why": "夹持机构可能有专利；带电池要认证"
+      }
+     }
     },
     {
      "name": "Seeding Square 色码播种模板",
@@ -356,7 +446,25 @@
        "name": "Lee Valley",
        "url": "https://www.leevalley.com/en-us/shop/garden/planting/seed-starting/73865-seeding-square"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "Odditymall 和 The Green Head 两家报道"
+      },
+      "make": {
+       "n": 5,
+       "why": "单件注塑加小配件，难度低"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可做米制版、可拼接款"
+      },
+      "risk": {
+       "n": 4,
+       "why": "模板外观可能有专利，要查"
+      }
+     }
     },
     {
      "name": "Aqua Notes 淋浴防水便签本",
@@ -396,7 +504,25 @@
        "name": "Vat19",
        "url": "https://vat19.com/item/aquanotes-waterproof-notepad"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "Odditymall 和 The Daily Beast 两家推荐"
+      },
+      "make": {
+       "n": 5,
+       "why": "合成纸、吸盘加铅笔，难度低"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可做磁吸款、可擦写款"
+      },
+      "risk": {
+       "n": 4,
+       "why": "吸盘固定结构可能有专利，要查"
+      }
+     }
     },
     {
      "name": "Olight Arkfeld Pro 扁平多光源 EDC 手电",
@@ -433,7 +559,25 @@
        "name": "The Gadgeteer",
        "url": "https://the-gadgeteer.com/2026/12/20/olight-arkfeld-pro-vs-acebeam-uc25-flat-edc-flashlight/"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 1,
+       "why": "只有 The Gadgeteer 一家评测"
+      },
+      "make": {
+       "n": 2,
+       "why": "白光、紫外和激光三光源，激光有专门要求"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可去掉激光，做侧面泛光或更薄机身"
+      },
+      "risk": {
+       "n": 1,
+       "why": "机身和磁吸充电有专利；电池要认证；激光有专门法规"
+      }
+     }
     },
     {
      "name": "Planora Room Planner 磁吸木质户型规划板",
@@ -479,7 +623,25 @@
        "name": "Wallpaper* 报道",
        "url": "https://www.wallpaper.com/architecture/room-planner-kit-planora"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "官网 78 条评价，Design Milk 等推荐"
+      },
+      "make": {
+       "n": 4,
+       "why": "切割木片、磁片加印刷格板，难度低"
+      },
+      "diff": {
+       "n": 4,
+       "why": "可做 $30 到 50 的小户型版，加手机扫描存档"
+      },
+      "risk": {
+       "n": 3,
+       "why": "可能有版权和外观专利；小磁件有吞咽风险"
+      }
+     }
     },
     {
      "name": "PocketPress 按压式口袋胡椒磨",
@@ -527,7 +689,25 @@
        "name": "YD Select 商品页",
        "url": "https://shop.yankodesign.com/products/pocketpress-pepper-mill"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 1,
+       "why": "只有 Yanko 收录"
+      },
+      "make": {
+       "n": 3,
+       "why": "铝件精加工，成本高"
+      },
+      "diff": {
+       "n": 5,
+       "why": "“按一下出一份”少见，换材质能做到 $20 到 30，还可做双头"
+      },
+      "risk": {
+       "n": 4,
+       "why": "按压研磨机构可能有专利，要查"
+      }
+     }
     }
    ]
   },
@@ -606,7 +786,25 @@
        "name": "Core77 报道",
        "url": "https://core77.com/posts/120288"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 3,
+       "why": "包揽 Galaxus 德国储物罐热卖榜前三"
+      },
+      "make": {
+       "n": 4,
+       "why": "不锈钢罐加内盖、阀门和硅胶圈，难度低"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可做透明罐身、方形和大容量粮桶"
+      },
+      "risk": {
+       "n": 3,
+       "why": "后续三件专利仍有效，只能做直壁罐"
+      }
+     }
     }
    ]
   }

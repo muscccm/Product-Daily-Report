@@ -101,7 +101,25 @@
        "name": "Apartment Therapy",
        "url": "https://www.apartmenttherapy.com/shark-everymess-3-in-1-portable-vacuum-review-37535317"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 5,
+       "why": "TikTok Shop 近 7 天成交额约 $140 万"
+      },
+      "make": {
+       "n": 2,
+       "why": "马达、水泵、双液仓集成"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可做不依赖专用耗材的版本"
+      },
+      "risk": {
+       "n": 3,
+       "why": "喷头和垃圾袋结构可能有专利；市电要认证"
+      }
+     }
     },
     {
      "name": "感应音箱手机支架",
@@ -135,7 +153,25 @@
        "name": "FastMoss 黑五榜",
        "url": "https://www.fastmoss.com/blog/tiktok-shop-black-friday-best-sellers-2026/"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 5,
+       "why": "TikTok Shop 近 7 天 26,476 件"
+      },
+      "make": {
+       "n": 3,
+       "why": "感应线圈、蓝牙、电池都是现成方案"
+      },
+      "diff": {
+       "n": 1,
+       "why": "已有 10 多个品牌做同类，只能靠外观和音质拉开"
+      },
+      "risk": {
+       "n": 2,
+       "why": "外观专利要查；带蓝牙和电池要做 FCC 等认证；音质有限，退货率要盯"
+      }
+     }
     },
     {
      "name": "可折叠硅藻土浴室垫",
@@ -172,7 +208,25 @@
        "name": "Home Depot",
        "url": "https://www.homedepot.com/p/ilemong-Foldable-Stone-Bath-Mat-Diatomaceous-Earth-Bathroom-Stone-Mat-15-35-in-x-23-6-in-Non-Slip-Mat-for-Bathroom-White-LM-DM009-GW/334998112"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 3,
+       "why": "进过 TODAY 的 Amazon 热卖清单，没有件数"
+      },
+      "make": {
+       "n": 4,
+       "why": "条板用底布铰接，结构简单"
+      },
+      "diff": {
+       "n": 1,
+       "why": "卡片写明同质化快，没有写改法"
+      },
+      "risk": {
+       "n": 2,
+       "why": "没写专利查没查；同类曾因石棉被召回，接缝易藏污"
+      }
+     }
     }
    ]
   },
@@ -211,7 +265,25 @@
        "name": "NBC Select",
        "url": "https://nbcnews.com/select/shopping/black-friday-bestsellers-2026-rcna611287"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 3,
+       "why": "NBC 读者购买清单入选，官网 6,136 条评价"
+      },
+      "make": {
+       "n": 3,
+       "why": "蜂鸣器、LED 加锂电，结构简单"
+      },
+      "diff": {
+       "n": 2,
+       "why": "差异在外形、挂件方式和配色"
+      },
+      "risk": {
+       "n": 3,
+       "why": "品牌已注册，外观要避开；带锂电要认证"
+      }
+     }
     },
     {
      "name": "Owala FreeSip",
@@ -246,7 +318,25 @@
        "name": "NBC Select",
        "url": "https://nbcnews.com/select/shopping/black-friday-bestsellers-2026-rcna611287"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 4,
+       "why": "Walmart 15.5 万条评价，NBC 读者购买第 3 名"
+      },
+      "make": {
+       "n": 4,
+       "why": "杯身成熟，难点在盖子"
+      },
+      "diff": {
+       "n": 2,
+       "why": "盖子结构还能做文章；后来者都在做盖子"
+      },
+      "risk": {
+       "n": 3,
+       "why": "盖子有发明和外观专利"
+      }
+     }
     },
     {
      "name": "Cuisinart ClearView 玻璃篮空气炸锅",
@@ -284,7 +374,25 @@
        "name": "NBC Select",
        "url": "https://nbcnews.com/select/shopping/black-friday-bestsellers-2026-rcna611287"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 3,
+       "why": "NBC 读者购买清单入选"
+      },
+      "make": {
+       "n": 2,
+       "why": "市电加热整机，耐热玻璃件是门槛"
+      },
+      "diff": {
+       "n": 2,
+       "why": "已和 Ninja Crispi 正面竞争，没有写还能怎么改"
+      },
+      "risk": {
+       "n": 3,
+       "why": "玻璃锅体结构可能有专利；市电要认证"
+      }
+     }
     }
    ]
   },
@@ -326,7 +434,25 @@
        "name": "BackerRock",
        "url": "https://backerrock.com/blogs/crowdfunding-top-lists/q3-2026-top-10-design-picks-best-kickstarter-product-design-projects"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 5,
+       "why": "众筹 6,061 人支持"
+      },
+      "make": {
+       "n": 3,
+       "why": "电机、锂电加机械离合"
+      },
+      "diff": {
+       "n": 2,
+       "why": "差异在机械离合扭矩档；已有 Wowstick、Fanttik 等"
+      },
+      "risk": {
+       "n": 3,
+       "why": "离合结构可能有专利；带锂电要认证"
+      }
+     }
     },
     {
      "name": "MEZMODROP 桌面解压摆件",
@@ -360,7 +486,25 @@
        "name": "BackerRock",
        "url": "https://backerrock.com/blogs/crowdfunding-top-lists/q3-2026-top-10-design-picks-best-kickstarter-product-design-projects"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 5,
+       "why": "众筹 9,050 人支持"
+      },
+      "make": {
+       "n": 3,
+       "why": "金属精加工加内部机构"
+      },
+      "diff": {
+       "n": 2,
+       "why": "只适合借鉴“一个动作就是卖点”，没有写还能怎么改"
+      },
+      "risk": {
+       "n": 2,
+       "why": "机构专利风险高；归为儿童玩具就要做 CPC"
+      }
+     }
     },
     {
      "name": "FansDreams Folio 书形折叠桌",
@@ -394,7 +538,25 @@
        "name": "EIN Presswire",
        "url": "https://www.einpresswire.com/article/947520135/fansdreams-launches-folio-on-kickstarter-the-world-s-first-book-sized-folding-desk"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 1,
+       "why": "刚上众筹，金额和人数没读到"
+      },
+      "make": {
+       "n": 4,
+       "why": "板材加铰链，供应链简单"
+      },
+      "diff": {
+       "n": 2,
+       "why": "品牌自称首款书形折叠桌，没有写还能怎么改"
+      },
+      "risk": {
+       "n": 3,
+       "why": "结构专利要查；铰链耐久和承重是退货主因"
+      }
+     }
     }
    ]
   },
@@ -433,7 +595,25 @@
        "name": "T3",
        "url": "https://www.t3.com/tech/bluetooth-speakers/ikea-kulturell-redefines-what-to-expect-from-a-bluetooth-speaker-and-the-price-is-a-massive-surprise-too"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "T3 报道，加上 IKEA 全球上架"
+      },
+      "make": {
+       "n": 3,
+       "why": "蓝牙音箱是现成方案"
+      },
+      "diff": {
+       "n": 2,
+       "why": "只能借鉴“电子产品做成摆件”的方向"
+      },
+      "risk": {
+       "n": 2,
+       "why": "IKEA 外观受保护，不可仿；蓝牙要认证"
+      }
+     }
     },
     {
      "name": "Ute Home Yōso 无柄搪瓷杯",
@@ -471,7 +651,25 @@
        "name": "Ute Home",
        "url": "https://www.utehome.uk/products/classic-white-yoso-cup-pair"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 1,
+       "why": "只有 Core77 一篇报道"
+      },
+      "make": {
+       "n": 4,
+       "why": "搪瓷钢冲压成熟，有双层夹层"
+      },
+      "diff": {
+       "n": 3,
+       "why": "用结构代替把手，是杯具里少见的思路；没有写改法"
+      },
+      "risk": {
+       "n": 3,
+       "why": "没写专利查没查；夹层难清洁，已有人质疑"
+      }
+     }
     },
     {
      "name": "Ever Vessel The Multi",
@@ -505,7 +703,25 @@
        "name": "Core77",
        "url": "https://www.core77.com/posts/145989/A-Water-Bottle-with-a-Retractable-Stainless-Steel-Straw"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 1,
+       "why": "只有 Core77 一篇报道"
+      },
+      "make": {
+       "n": 4,
+       "why": "伸缩吸管结构不复杂"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可做 $25 到 35 的大众版"
+      },
+      "risk": {
+       "n": 3,
+       "why": "结构可能有专利；吸管够不到瓶底"
+      }
+     }
     }
    ]
   }

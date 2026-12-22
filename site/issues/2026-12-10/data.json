@@ -77,7 +77,25 @@
        "name": "FastMoss",
        "url": "https://www.fastmoss.com/e-commerce/detail/1731293382884168104"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 4,
+       "why": "TikTok Shop 近 7 天约 5.3 千件"
+      },
+      "make": {
+       "n": 4,
+       "why": "木条铆接加底座，难度低"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可加防滑脚垫，换其他造型立架"
+      },
+      "risk": {
+       "n": 3,
+       "why": "没写专利查没查；不压东西时放不平，还像圣诞树"
+      }
+     }
     }
    ]
   },
@@ -123,7 +141,25 @@
        "name": "BuzzFeed 2026 Buzzy Awards",
        "url": "https://www.buzzfeed.com/buzzfeedshopping/buzzfeed-shoppings-2026-buzzy-awards-home"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "BuzzFeed 年度评选，Target 等连锁在售"
+      },
+      "make": {
+       "n": 5,
+       "why": "硅胶包钢框，供应链成熟"
+      },
+      "diff": {
+       "n": 4,
+       "why": "同类很难替代，可做更小份和带标签位的盖子"
+      },
+      "risk": {
+       "n": 4,
+       "why": "可能有外观和结构专利，要查"
+      }
+     }
     }
    ]
   },
@@ -165,7 +201,25 @@
        "name": "BackerKit",
        "url": "https://www.backerkit.com/projects/244868553/metrati-titanium-folding-ruler-40cm-extended-11cm-carry"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 3,
+       "why": "众筹 303 人支持"
+      },
+      "make": {
+       "n": 3,
+       "why": "钛加工成本高，铰链公差和刻度要准"
+      },
+      "diff": {
+       "n": 4,
+       "why": "可做不锈钢低价版，或只留折叠结构加磁吸"
+      },
+      "risk": {
+       "n": 4,
+       "why": "结构专利要查"
+      }
+     }
     }
    ]
   },
@@ -210,7 +264,25 @@
        "name": "设计师官网",
        "url": "https://hsinhungchou.com/"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 1,
+       "why": "只有 Yanko 一篇报道"
+      },
+      "make": {
+       "n": 5,
+       "why": "管材激光切割加去毛刺"
+      },
+      "diff": {
+       "n": 1,
+       "why": "改法只有管径、颜色和刻字，开瓶器同质化高"
+      },
+      "risk": {
+       "n": 4,
+       "why": "照抄外形有侵权风险"
+      }
+     }
     },
     {
      "name": "IKEA GREJSIMOJS 猫形带盖收纳罐",
@@ -250,7 +322,25 @@
        "name": "TrendHunter",
        "url": "https://www.trendhunter.com/trends/cat-shaped-countertop-organizers"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "TrendHunter 报道，IKEA 美国在售"
+      },
+      "make": {
+       "n": 5,
+       "why": "注塑件，门槛低"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可做隔层、磁吸盖和线缆收纳款"
+      },
+      "risk": {
+       "n": 3,
+       "why": "IKEA 外观受保护，不能做相似猫形"
+      }
+     }
     }
    ]
   }

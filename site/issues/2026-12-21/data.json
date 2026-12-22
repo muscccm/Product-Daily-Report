@@ -123,7 +123,25 @@
        "name": "Fanttik 官网 A10 Apex",
        "url": "https://fanttik.com/products/fanttik-a10-apex-3-in-1-laser-distance-meter"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 4,
+       "why": "TikTok Shop 11 月 11,319 件，折合每周成交额约 $21 万"
+      },
+      "make": {
+       "n": 2,
+       "why": "激光测距模组要校准精度"
+      },
+      "diff": {
+       "n": 2,
+       "why": "可改屏幕交互和测量模式；同类二合一已出现"
+      },
+      "risk": {
+       "n": 2,
+       "why": "专利没查；带锂电要认证；激光产品有专门法规"
+      }
+     }
     },
     {
      "name": "Syitren R300 便携蓝牙 CD 机",
@@ -163,7 +181,25 @@
        "name": "Design Milk",
        "url": "https://design-milk.com/the-syitren-r300-is-a-modern-cd-player-with-a-retro-feel/"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 3,
+       "why": "零售店写明是同价位最畅销款，正在补货"
+      },
+      "make": {
+       "n": 2,
+       "why": "CD 机芯供应有限，还要做蓝牙和电池"
+      },
+      "diff": {
+       "n": 2,
+       "why": "差异主要在外观、配色和材质"
+      },
+      "risk": {
+       "n": 3,
+       "why": "外观专利没查；带电池和蓝牙要认证"
+      }
+     }
     }
    ]
   },
@@ -216,7 +252,25 @@
        "name": "CB Insights",
        "url": "https://www.cbinsights.com/company/lexon-1"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "Cool Tools 读者推荐，没有销量"
+      },
+      "make": {
+       "n": 3,
+       "why": "重力感应、液晶屏、锂电都是现成方案"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可以把“翻面”用到时区、夜灯、计时等功能上"
+      },
+      "risk": {
+       "n": 3,
+       "why": "外观和商标要查；带电池要做 FCC、CE"
+      }
+     }
     },
     {
      "name": "PGYTECH CreateMate 读卡器收纳盒",
@@ -264,7 +318,25 @@
        "name": "IFA Berlin 展商页",
        "url": "https://www.ifa-berlin.com/exhibitors/pgytech"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "Cool Tools 读者推荐，没有销量"
+      },
+      "make": {
+       "n": 3,
+       "why": "读卡芯片和外壳都是成熟方案"
+      },
+      "diff": {
+       "n": 2,
+       "why": "可做挂绳一体和防水结构；容易被跟款"
+      },
+      "risk": {
+       "n": 3,
+       "why": "外观专利没查；要 FCC、CE"
+      }
+     }
     },
     {
      "name": "Discommon Tracker Puck 藏 AirTag 的单表旅行盒",
@@ -305,7 +377,25 @@
        "name": "Discommon Goods",
        "url": "https://discommongoods.com/products/tracker-puck"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 1,
+       "why": "只有 The Gadgeteer 一家评测"
+      },
+      "make": {
+       "n": 4,
+       "why": "皮具加泡棉，亚洲好做"
+      },
+      "diff": {
+       "n": 3,
+       "why": "“收纳盒里藏追踪器”可用到钥匙包、首饰盒、护照夹"
+      },
+      "risk": {
+       "n": 4,
+       "why": "外观专利没查；只能写兼容 AirTag"
+      }
+     }
     }
    ]
   },
@@ -355,7 +445,25 @@
        "name": "New Atlas",
        "url": "https://newatlas.com/good-thinking/bowio-3-bendable-book-light/"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 4,
+       "why": "众筹 1,691 人支持"
+      },
+      "make": {
+       "n": 3,
+       "why": "软壳、LED 灯条加磁扣，好做"
+      },
+      "diff": {
+       "n": 2,
+       "why": "只适合借鉴“灯贴合书本”，没有写具体改法"
+      },
+      "risk": {
+       "n": 4,
+       "why": "卡片写明没查到外观专利；带电池要认证"
+      }
+     }
     },
     {
      "name": "Cyclami AM9 尾灯加打气泵二合一",
@@ -401,7 +509,25 @@
        "name": "Bicycling Australia 评测",
        "url": "https://bicyclingaustralia.com.au/gear/tested-cyclami-lights-tubes-and-pump-how-cheap-is-too-cheap/"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "众筹刚过目标，没有人数和金额"
+      },
+      "make": {
+       "n": 3,
+       "why": "小气泵和尾灯都是现成方案"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可改一体化外形和座管快拆"
+      },
+      "risk": {
+       "n": 3,
+       "why": "卡片写明没查到专利；要认证；德国车灯法规没核实"
+      }
+     }
     },
     {
      "name": "NanoDock 05 无线自动备份插座",
@@ -443,7 +569,25 @@
        "name": "Odditymall",
        "url": "https://odditymall.com/automatic-phone-backup/"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "众筹达到目标的 31 倍，没有人数和金额"
+      },
+      "make": {
+       "n": 2,
+       "why": "难在 App 和苹果后台备份"
+      },
+      "diff": {
+       "n": 2,
+       "why": "没有写还能怎么改"
+      },
+      "risk": {
+       "n": 3,
+       "why": "卡片写明没查到专利；要无线认证；要担数据安全责任"
+      }
+     }
     }
    ]
   },
@@ -489,7 +633,25 @@
        "name": "Misen 官网",
        "url": "https://misen.com/products/misenware-6-piece-mixed"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 3,
+       "why": "官网 562 条评价，Core77 两次收录"
+      },
+      "make": {
+       "n": 3,
+       "why": "冲压和玻璃盖都成熟，难在微波防打火要验证"
+      },
+      "diff": {
+       "n": 3,
+       "why": "不锈钢盒能进微波炉，补上了空白；没有写还能怎么改"
+      },
+      "risk": {
+       "n": 4,
+       "why": "12-21 那期写明没查到专利；用错微波功率会有客诉"
+      }
+     }
     },
     {
      "name": "dancemoon JustHang 带挂钩刮水器",
@@ -529,7 +691,25 @@
        "name": "iF Design",
        "url": "https://ifdesign.com/en/winner-ranking/project/dancemoon-justhang-squeegee/759605"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "Yanko 报道，加上 iF 设计奖"
+      },
+      "make": {
+       "n": 5,
+       "why": "金属芯包硅胶，工艺简单"
+      },
+      "diff": {
+       "n": 2,
+       "why": "“工具自带挂钩”可用到别的清洁工具；跟款会多"
+      },
+      "risk": {
+       "n": 3,
+       "why": "外观和实用新型很可能已布局"
+      }
+     }
     }
    ]
   },
@@ -599,7 +779,25 @@
        "name": "KeepCup 欧盟官网",
        "url": "https://eu.keepcup.com/original-08oz"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "官网 49 条评价"
+      },
+      "make": {
+       "n": 4,
+       "why": "注塑杯身、夹带和盖子，难度低"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可做双层、控温、可折叠或新的盖子开合"
+      },
+      "risk": {
+       "n": 3,
+       "why": "主专利已到期，后续外观专利约到 2029 年"
+      }
+     }
     }
    ]
   }

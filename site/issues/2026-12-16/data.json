@@ -106,7 +106,25 @@
        "name": "BackerKit 众筹页",
        "url": "https://www.backerkit.com/projects/1042964145/acepick-air-titanium-quick-release-toothpickmore-than-ever"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 3,
+       "why": "众筹 716 人支持"
+      },
+      "make": {
+       "n": 3,
+       "why": "钛加工，快拆和锁定公差是难点"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可做不锈钢版降价"
+      },
+      "risk": {
+       "n": 3,
+       "why": "快拆结构专利要查；带刀片有携带限制"
+      }
+     }
     },
     {
      "name": "TWEZ 钛镊子胶囊",
@@ -143,7 +161,25 @@
        "name": "BackerKit 众筹页",
        "url": "https://www.backerkit.com/projects/pleistudio/twez-your-secret-titanium-tweezer-capsule"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 3,
+       "why": "众筹 891 人支持"
+      },
+      "make": {
+       "n": 3,
+       "why": "钛件加工加弹珠卡扣，加工中等"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可以出不锈钢版降价，独特处在胶囊反转变长"
+      },
+      "risk": {
+       "n": 4,
+       "why": "胶囊反转结构可能有专利，要查；没有强制认证"
+      }
+     }
     }
    ]
   },
@@ -189,7 +225,25 @@
        "name": "PolarPro 商品页",
        "url": "https://www.polarpro.com/products/slate-2-memory-card-case"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 1,
+       "why": "只有 Yanko 一篇报道"
+      },
+      "make": {
+       "n": 4,
+       "why": "铝挤压加推出机构，不难"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可改推出机构和可换内衬"
+      },
+      "risk": {
+       "n": 4,
+       "why": "可能有外观或结构专利，要查"
+      }
+     }
     },
     {
      "name": "Statik SmartCard Incognito 卡片定位器",
@@ -230,7 +284,25 @@
        "name": "Tom's Guide",
        "url": "https://tomsguide.com/phones/i-ditched-my-other-tracking-cards-for-this-one-that-looks-incognito-in-my-wallet-heres-why"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "Yanko 和 Tom’s Guide 两家报道"
+      },
+      "make": {
+       "n": 2,
+       "why": "要拿苹果和谷歌的查找网络认证"
+      },
+      "diff": {
+       "n": 1,
+       "why": "卡片定位器已经很多，能学的只有伪装外观的思路"
+      },
+      "risk": {
+       "n": 3,
+       "why": "没写专利查没查；要 FCC 和电池认证"
+      }
+     }
     },
     {
      "name": "Playful Palm Grater 掌心擦板",
@@ -267,7 +339,25 @@
        "name": "YD Select 商品页",
        "url": "https://shop.yankodesign.com/products/playful-palm-grater"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 1,
+       "why": "只有 Yanko 收录"
+      },
+      "make": {
+       "n": 5,
+       "why": "单片铝冲压加表面处理，工艺简单"
+      },
+      "diff": {
+       "n": 4,
+       "why": "掌心大小的擦板仍少见，可做多孔径或带收集盒"
+      },
+      "risk": {
+       "n": 4,
+       "why": "外观可能有专利，不能照搬卷角造型"
+      }
+     }
     }
    ]
   },
@@ -330,6 +420,24 @@
       "covers": "带咬阀吸嘴的饮水瓶：咬下软嘴才出水，松开自动回弹密封；还包括可翻转的吸嘴座和与瓶盖配合的手动开关。",
       "remaining": "Worldwide applications 显示同族在 2008、2014、2016、2018、2020、2021、2023 年还有美国申请，以及欧洲、中国、加拿大、澳大利亚等海外同族，状态未逐件核对；CamelBak 和 Eddy 是商标。",
       "checked": "12 月 16 日在 Google Patents 浏览器页面核对：Status Active，Adjusted expiration 2027-01-12，Legal events 有第 12 年年费缴纳记录。"
+     },
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "OutdoorGearLab 评测推荐，Walmart 等在售"
+      },
+      "make": {
+       "n": 4,
+       "why": "注塑加硅胶咬阀，供应链成熟"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可以在容量、保温和配件上做"
+      },
+      "risk": {
+       "n": 4,
+       "why": "主专利将到期，同族美国申请没逐件核对"
+      }
      }
     }
    ]

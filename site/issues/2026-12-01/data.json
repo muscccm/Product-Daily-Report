@@ -86,7 +86,25 @@
        "name": "TikTok Shop 商品页",
        "url": "https://shop.tiktok.com/us/pdp/wireless-induction-speaker-stand-3500mah-power-bank-more/1731580743505383759"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 5,
+       "why": "TikTok Shop 近 7 天 26,476 件"
+      },
+      "make": {
+       "n": 3,
+       "why": "感应线圈、蓝牙、电池都是现成方案"
+      },
+      "diff": {
+       "n": 1,
+       "why": "已有 10 多个品牌做同类，只能靠外观和音质拉开"
+      },
+      "risk": {
+       "n": 2,
+       "why": "外观专利要查；带蓝牙和电池要做 FCC 等认证；音质有限，退货率要盯"
+      }
+     }
     },
     {
      "name": "To-Go Buddy",
@@ -127,7 +145,25 @@
        "name": "TikTok Shop 商品页",
        "url": "https://shop.tiktok.com/us/pdp/to-go-buddy-cup-insulator-by-frost-buddy-32oz-double-walled-stainless-steel/1729430518270038922"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 4,
+       "why": "TikTok Shop 近 7 天成交额约 $16 万"
+      },
+      "make": {
+       "n": 4,
+       "why": "双层真空杯供应链成熟，要配盖子和密封圈"
+      },
+      "diff": {
+       "n": 3,
+       "why": "能改的地方在适配更多外带杯型、盖子和可拆底"
+      },
+      "risk": {
+       "n": 3,
+       "why": "品牌名下有多项专利，联名图案也不能用"
+      }
+     }
     },
     {
      "name": "basemo Charging Cable with Stand",
@@ -163,7 +199,25 @@
        "name": "TikTok Shop 商品页",
        "url": "https://shop.tiktok.com/us/pdp/basemo-240w-fast-charging-cable-with-stand-for-iphone-samsung/1731930189009555467"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 4,
+       "why": "7 天 7.42 万件接近累计值，数据存疑，降一档"
+      },
+      "make": {
+       "n": 3,
+       "why": "线材成熟，铰链要开模，240W 要配专用芯片"
+      },
+      "diff": {
+       "n": 2,
+       "why": "可改铰链强度、厚壳兼容和磁吸；已有白牌跟卖"
+      },
+      "risk": {
+       "n": 2,
+       "why": "没写专利查没查；要过 USB 和电气认证；4.1 分，不兼容厚壳"
+      }
+     }
     },
     {
      "name": "无线电池加热饭盒",
@@ -200,7 +254,25 @@
        "name": "TikTok Shop 同类搜索",
        "url": "https://shop.tiktok.com/us/k/self-heating-lunch-box-wireless"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 4,
+       "why": "TikTok Shop 上架前 3 天 7,052 件"
+      },
+      "make": {
+       "n": 2,
+       "why": "电池加热要过多项安全认证，测试费偏高"
+      },
+      "diff": {
+       "n": 2,
+       "why": "可以改容量、内胆、分格和预约；低价同类已有多款"
+      },
+      "risk": {
+       "n": 3,
+       "why": "专利要查；电池和加热件认证多"
+      }
+     }
     }
    ]
   },
@@ -240,7 +312,25 @@
        "name": "NBC Select（10/8）",
        "url": "https://www.nbcnews.com/select/shopping/bestselling-october-prime-day-2026-deals-rcna601940"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 3,
+       "why": "NBC Select 读者购买榜第 26 位"
+      },
+      "make": {
+       "n": 3,
+       "why": "锂电加电机，深圳东莞供应链成熟"
+      },
+      "diff": {
+       "n": 2,
+       "why": "差异主要在外观、收纳盒和批头组合"
+      },
+      "risk": {
+       "n": 2,
+       "why": "外观专利风险高；带锂电要认证"
+      }
+     }
     },
     {
      "name": "TEKO Hover Scrubber",
@@ -277,7 +367,25 @@
        "name": "QVC 商品页",
        "url": "https://www.qvc.com/p/teko-hover-scrubber-electric-indooroutdoor-cordless-mop/V90537"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 3,
+       "why": "Yahoo 黑五读者购买榜第 6 位"
+      },
+      "make": {
+       "n": 3,
+       "why": "小电机、锂电加注塑件，国内方案成熟"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可以从可换电池、续航、自清洁和户外刷头入手"
+      },
+      "risk": {
+       "n": 2,
+       "why": "没写专利查没查；带锂电要认证；久用后续航会下降"
+      }
+     }
     },
     {
      "name": "ChomChom Roller",
@@ -318,7 +426,25 @@
        "name": "PetSmart 商品页",
        "url": "https://www.petsmart.com/cat/grooming-supplies/brushes-combs-and-blowdryers/angry-orange-chomchom-roller-pet-hair-remover-92837.html"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 3,
+       "why": "进过 The Verge 读者购买清单，BuzzFeed 读者回购推荐"
+      },
+      "make": {
+       "n": 4,
+       "why": "注塑件加刷布，有滚动集毛机构"
+      },
+      "diff": {
+       "n": 2,
+       "why": "必须换集毛方式才能做，没有写具体改法"
+      },
+      "risk": {
+       "n": 3,
+       "why": "有专利和外观保护，侵权风险高"
+      }
+     }
     },
     {
      "name": "Soap Standle",
@@ -356,7 +482,25 @@
        "name": "Club + Resort Business",
        "url": "https://clubandresortbusiness.com/soapstandle-bar-soap-holder/"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "BuzzFeed 读者回购推荐，1,445 个五星未核实"
+      },
+      "make": {
+       "n": 5,
+       "why": "单件小注塑件，难度低"
+      },
+      "diff": {
+       "n": 4,
+       "why": "至今少见同类结构，可做不锈钢版和带底座版"
+      },
+      "risk": {
+       "n": 4,
+       "why": "可能有实用新型或外观专利，要查"
+      }
+     }
     },
     {
      "name": "Ninja Crispi",
@@ -393,7 +537,25 @@
        "name": "Currys 商品页",
        "url": "https://www.currys.co.uk/products/ninja-crispi-4in1-portable-glass-air-fryer-sage-green-10276742.html"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 3,
+       "why": "CNN 黑五读者购买清单入选"
+      },
+      "make": {
+       "n": 2,
+       "why": "市电加热头加风机，要做安规"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可以做扣在通用玻璃盒上的加热盖"
+      },
+      "risk": {
+       "n": 2,
+       "why": "SharkNinja 专利和外观保护很强；市电要认证"
+      }
+     }
     },
     {
      "name": "Ember Mug 3（14oz）",
@@ -434,7 +596,25 @@
        "name": "Target 商品页",
        "url": "https://www.target.com/p/ember-14oz-mug-3-temperature-control-smart-mug/-/A-1014563018"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 3,
+       "why": "CNN 读者购买清单入选，Target 上月 2 千件以上"
+      },
+      "make": {
+       "n": 2,
+       "why": "加热、温控、锂电、无线充电集成，难度中高"
+      },
+      "diff": {
+       "n": 4,
+       "why": "可做杯身按键款或可拆底座款，价位压到 $40 到 60"
+      },
+      "risk": {
+       "n": 2,
+       "why": "温控杯专利多，侵权风险高；带电要认证"
+      }
+     }
     }
    ]
   },
@@ -473,7 +653,25 @@
        "name": "EIN Presswire 新闻稿（2026-11-30）",
        "url": "https://www.einpresswire.com/article/959592516/twez-launches-on-kickstarter-a-4cm-titanium-tweezer-capsule-for-everyday-carry"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "众筹超目标 400%，没有人数和金额"
+      },
+      "make": {
+       "n": 3,
+       "why": "钛件加工加弹珠卡扣，加工中等"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可以出不锈钢版降价，独特处在胶囊反转变长"
+      },
+      "risk": {
+       "n": 4,
+       "why": "胶囊反转结构可能有专利，要查；没有强制认证"
+      }
+     }
     },
     {
      "name": "Everpan",
@@ -511,7 +709,25 @@
        "name": "BackerRock 众筹快照（10/26）",
        "url": "https://backerrock.com/blogs/crowdfunding-top-lists/q3-2026-top-10-design-picks-best-kickstarter-product-design-projects"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 5,
+       "why": "众筹 13,387 人支持"
+      },
+      "make": {
+       "n": 1,
+       "why": "等离子钛喷涂要专门产线"
+      },
+      "diff": {
+       "n": 3,
+       "why": "单价近 $115，有做平替的余地，没有写结构改法"
+      },
+      "risk": {
+       "n": 4,
+       "why": "没写专利查没查；表面硬度的宣称要有实测支撑"
+      }
+     }
     },
     {
      "name": "WANDRD Magnetic Camera Straps",
@@ -549,7 +765,25 @@
        "name": "BackerRock 众筹快照（10/26）",
        "url": "https://backerrock.com/blogs/crowdfunding-top-lists/q3-2026-top-10-design-picks-best-kickstarter-product-design-projects"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 4,
+       "why": "众筹 2,158 人支持，已在官网零售"
+      },
+      "make": {
+       "n": 4,
+       "why": "金属件加磁铁和弹簧，供应链成熟"
+      },
+      "diff": {
+       "n": 3,
+       "why": "磁吸定位加机械锁可以用到包带、钥匙扣"
+      },
+      "risk": {
+       "n": 4,
+       "why": "连接件造型可能有专利，要查"
+      }
+     }
     },
     {
      "name": "MEZMODROP",
@@ -588,7 +822,25 @@
        "name": "BackerRock 众筹快照（10/26）",
        "url": "https://backerrock.com/blogs/crowdfunding-top-lists/q3-2026-top-10-design-picks-best-kickstarter-product-design-projects"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 5,
+       "why": "众筹 9,050 人支持"
+      },
+      "make": {
+       "n": 3,
+       "why": "金属精加工加内部机构"
+      },
+      "diff": {
+       "n": 2,
+       "why": "只适合借鉴“一个动作就是卖点”，没有写还能怎么改"
+      },
+      "risk": {
+       "n": 2,
+       "why": "机构专利风险高；归为儿童玩具就要做 CPC"
+      }
+     }
     },
     {
      "name": "PnutRoll II",
@@ -625,7 +877,25 @@
        "name": "BackerRock 众筹快照（10/26）",
        "url": "https://backerrock.com/blogs/crowdfunding-top-lists/q3-2026-top-10-design-picks-best-kickstarter-product-design-projects"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 4,
+       "why": "众筹 2,450 人支持"
+      },
+      "make": {
+       "n": 4,
+       "why": "硅胶滚头加铝端盖，开模简单，有滚动件"
+      },
+      "diff": {
+       "n": 2,
+       "why": "改法只有多色和多种纹理组合"
+      },
+      "risk": {
+       "n": 3,
+       "why": "没写专利查没查；不能写治疗效果"
+      }
+     }
     },
     {
      "name": "DeckSync Neo",
@@ -659,7 +929,25 @@
        "name": "BackerRock 众筹快照（10/26）",
        "url": "https://backerrock.com/blogs/crowdfunding-top-lists/q3-2026-top-10-design-picks-best-kickstarter-product-design-projects"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 3,
+       "why": "众筹 972 人支持"
+      },
+      "make": {
+       "n": 3,
+       "why": "金属外壳要精加工，加工中等"
+      },
+      "diff": {
+       "n": 3,
+       "why": "把开箱刀做成把玩物，溢价空间大"
+      },
+      "risk": {
+       "n": 3,
+       "why": "没写专利查没查；刀具有销售和携带限制"
+      }
+     }
     }
    ]
   },
@@ -698,7 +986,25 @@
        "name": "Core77（11/20）",
        "url": "https://www.core77.com/posts/145966/Misenware-Microwaveable-Metal-Food-Storage-Containers"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 1,
+       "why": "只有 Core77 一篇报道"
+      },
+      "make": {
+       "n": 3,
+       "why": "冲压和玻璃盖都成熟，难在微波防打火要验证"
+      },
+      "diff": {
+       "n": 3,
+       "why": "不锈钢盒能进微波炉，补上了空白；没有写还能怎么改"
+      },
+      "risk": {
+       "n": 4,
+       "why": "12-21 那期写明没查到专利；用错微波功率会有客诉"
+      }
+     }
     },
     {
      "name": "Linear Clock",
@@ -731,7 +1037,25 @@
        "name": "Core77（11/16）",
        "url": "https://www.core77.com/posts/145904/A-Progress-Bar-Style-Linear-Clock"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 1,
+       "why": "只有 Core77 一篇报道"
+      },
+      "make": {
+       "n": 3,
+       "why": "灯条加主控板，结构简单"
+      },
+      "diff": {
+       "n": 4,
+       "why": "可做儿童或学习桌面款，价格压到 $40 到 60"
+      },
+      "risk": {
+       "n": 2,
+       "why": "外观受设计保护；带电要认证"
+      }
+     }
     }
    ]
   }

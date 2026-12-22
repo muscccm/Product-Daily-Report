@@ -78,7 +78,25 @@
        "name": "SKIL 官网",
        "url": "https://www.skil.com/products/twist-rechargeable-4v-screwdriver-sd5619"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 4,
+       "why": "TikTok Shop 近 7 天约 5.2 千件"
+      },
+      "make": {
+       "n": 3,
+       "why": "电批方案成熟，难在转头锁定和齿轮箱"
+      },
+      "diff": {
+       "n": 2,
+       "why": "可改转头角度、收纳和电量显示；价格压得很低"
+      },
+      "risk": {
+       "n": 3,
+       "why": "转头结构专利要查；带锂电要认证"
+      }
+     }
     }
    ]
   },
@@ -124,7 +142,25 @@
        "name": "The James Brand 官网",
        "url": "https://thejamesbrand.com/products/the-elko"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "Cool Tools 推荐，官网 79 条评价"
+      },
+      "make": {
+       "n": 3,
+       "why": "铝柄精加工加刀刃，供应链成熟"
+      },
+      "diff": {
+       "n": 3,
+       "why": "价格可以做到 $25 到 35，外形要自己设计"
+      },
+      "risk": {
+       "n": 3,
+       "why": "不能照抄外形；刀具有法规限制"
+      }
+     }
     }
    ]
   },
@@ -171,7 +207,25 @@
        "name": "ZERA 官网",
        "url": "https://getzeras.com/"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 3,
+       "why": "众筹 316 人支持"
+      },
+      "make": {
+       "n": 2,
+       "why": "超声波、紫外灯、风干加电池，难在防水"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可做去掉紫外灯的便宜版"
+      },
+      "risk": {
+       "n": 2,
+       "why": "没写专利查没查；要认证；不能宣称杀菌"
+      }
+     }
     }
    ]
   },
@@ -213,7 +267,25 @@
        "name": "Core77",
        "url": "https://www.core77.com/posts/145953/SKILs-Two-Headed-Drill-Quickly-Switches-Between-Drilling-and-Driving"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 1,
+       "why": "只有 Core77 一篇报道"
+      },
+      "make": {
+       "n": 1,
+       "why": "翻转机构加两套输出，不适合小厂做整机"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可做不带电的双头批头杆或快换配件"
+      },
+      "risk": {
+       "n": 2,
+       "why": "翻转结构大概率有专利；带电池要认证"
+      }
+     }
     },
     {
      "name": "Chalkline Notebook 深色内页速写本",
@@ -254,7 +326,25 @@
        "name": "Chalkline 官网",
        "url": "https://chalklinestudio.store/products/the-chalkline-notebook-tt"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 1,
+       "why": "只有 Core77 一篇报道"
+      },
+      "make": {
+       "n": 5,
+       "why": "供应链简单，难在深色纸染色均匀"
+      },
+      "diff": {
+       "n": 2,
+       "why": "改法只有尺寸和配笔组合"
+      },
+      "risk": {
+       "n": 4,
+       "why": "没写专利查没查；深色染纸要查重金属"
+      }
+     }
     }
    ]
   },
@@ -320,7 +410,25 @@
        "name": "America’s Test Kitchen",
        "url": "https://www.americastestkitchen.com/equipment-reviews/1627-paper-towel-holders"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "America’s Test Kitchen 推荐，Target 等在售"
+      },
+      "make": {
+       "n": 5,
+       "why": "金属杆、橡胶鳍片加底座，很好做"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可做挂墙版，换底座和配色"
+      },
+      "risk": {
+       "n": 4,
+       "why": "主专利将到期，加拿大同族状态没核对"
+      }
+     }
     }
    ]
   }

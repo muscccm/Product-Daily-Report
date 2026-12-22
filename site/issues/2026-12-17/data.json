@@ -76,7 +76,25 @@
        "name": "Cool Tools：Construction Systems（2026-12-14）",
        "url": "https://kk.org/cooltools/construction-systems/"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "Cool Tools 主编推荐，没有销量"
+      },
+      "make": {
+       "n": 5,
+       "why": "注塑小件，工厂极易做"
+      },
+      "diff": {
+       "n": 4,
+       "why": "同类做法基本只有胶带，可配压合钳和不同长度"
+      },
+      "risk": {
+       "n": 3,
+       "why": "专利和商标要查；儿童用品要做 CPC"
+      }
+     }
     },
     {
      "name": "IKEA MULA 叠叠杯",
@@ -113,7 +131,25 @@
        "name": "Cool Tools：Construction Systems（2026-12-14）",
        "url": "https://kk.org/cooltools/construction-systems/"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "Cool Tools 读者推荐，没有销量"
+      },
+      "make": {
+       "n": 5,
+       "why": "注塑件，供应链最简单"
+      },
+      "diff": {
+       "n": 3,
+       "why": "“每只杯子一个玩法”可加筛网、水车、喷头"
+      },
+      "risk": {
+       "n": 3,
+       "why": "不能仿 IKEA 外观；婴幼儿玩具要做 CPC"
+      }
+     }
     }
    ]
   },
@@ -156,7 +192,25 @@
        "name": "Kickstarter：ALPAKA Pivot",
        "url": "https://www.kickstarter.com/projects/alpaka/alpaka-pivot-packable-travel-bags-that-become-a-sling"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 3,
+       "why": "众筹上线一天 689 人支持"
+      },
+      "make": {
+       "n": 4,
+       "why": "软包工厂能做，收纳折法要打样"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可做可水洗轻量款、可拆背板"
+      },
+      "risk": {
+       "n": 4,
+       "why": "收纳结构有没有专利要查"
+      }
+     }
     }
    ]
   },
@@ -202,7 +256,25 @@
        "name": "Yanko Design（2026-12-16）",
        "url": "https://www.yankodesign.com/2026/12/16/camping-storage-box-keeps-gear-accessible-without-unstacking/"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "Yanko 报道，官网 23 条评价"
+      },
+      "make": {
+       "n": 4,
+       "why": "铝框、布面加竹板，软硬结合"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可做折叠铝框、车载小尺寸、加分隔"
+      },
+      "risk": {
+       "n": 3,
+       "why": "日本外观设计正在申请"
+      }
+     }
     },
     {
      "name": "Marna K821 立式折叠垃圾袋架",
@@ -243,7 +315,25 @@
        "name": "Marna 官网：K821",
        "url": "https://marna.jp/shop/g/gK821BK/"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "Yanko 和 TrendHunter 两家收录"
+      },
+      "make": {
+       "n": 4,
+       "why": "注塑加铰链，结构简单"
+      },
+      "diff": {
+       "n": 4,
+       "why": "可做可调宽度、挂柜门、防漏底托，也适合做平价款"
+      },
+      "risk": {
+       "n": 3,
+       "why": "外观专利要查；不是所有袋子都合适"
+      }
+     }
     }
    ]
   },

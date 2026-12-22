@@ -73,7 +73,25 @@
        "name": "TikTok Shop 商品页",
        "url": "https://shop.tiktok.com/us/pdp/seese-magnetic-tool-mat-tray-set-flexible-pvc-non-slip/1732277375368663370"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 5,
+       "why": "TikTok Shop 近 7 天约 1.67 万件"
+      },
+      "make": {
+       "n": 4,
+       "why": "软垫里排 83 颗磁铁，磁力一致性要抽检"
+      },
+      "diff": {
+       "n": null,
+       "why": "卡片和来源页都没写还能怎么改、有没有同类竞争"
+      },
+      "risk": {
+       "n": 3,
+       "why": "没写专利查没查；含小磁铁要加儿童警示"
+      }
+     }
     }
    ]
   },
@@ -112,7 +130,25 @@
        "name": "BuzzFeed 原文",
        "url": "https://www.buzzfeed.com/danielboan/things-weve-tried-love-november-2026"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "BuzzFeed 编辑实测推荐，官网 379 条评价"
+      },
+      "make": {
+       "n": 4,
+       "why": "软包缝制，内胆杯套要反复打样"
+      },
+      "diff": {
+       "n": 3,
+       "why": "托特包里少见把大水杯当重点设计；没有写改法"
+      },
+      "risk": {
+       "n": null,
+       "why": "卡片和来源页都没写专利、认证或使用上的风险"
+      }
+     }
     }
    ]
   },
@@ -168,7 +204,25 @@
        "name": "ReTile 官网",
        "url": "https://www.retilehome.com/"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "TrendHunter 和 Hunker 两家报道，还在预售"
+      },
+      "make": {
+       "n": 4,
+       "why": "石塑板、钢片加磁铁，不带电"
+      },
+      "diff": {
+       "n": 3,
+       "why": "来源页说可移除的背胶还没做出来，是改进点"
+      },
+      "risk": {
+       "n": 3,
+       "why": "没写专利查没查；撕钢片可能伤墙"
+      }
+     }
     },
     {
      "name": "TRUE Swift Edge 换刃折刀",
@@ -202,7 +256,25 @@
        "name": "Yanko Design",
        "url": "https://www.yankodesign.com/2026/12/04/one-knife-handle-four-swappable-blades-inside-trues-swift-edge-modular-design/"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 1,
+       "why": "只有 Yanko 一篇报道"
+      },
+      "make": {
+       "n": 3,
+       "why": "折刀枢轴和锁要精加工"
+      },
+      "diff": {
+       "n": 2,
+       "why": "来源页只拿瑞士军刀作对比，没有写还能怎么改"
+      },
+      "risk": {
+       "n": 2,
+       "why": "没写专利查没查；刀具携带有规定；替换刃是否通用没确认"
+      }
+     }
     }
    ]
   },
@@ -240,7 +312,25 @@
        "name": "Yanko Design",
        "url": "https://www.yankodesign.com/2026/12/04/10-stocking-stuffers-under-50-that-fix-everyday-annoyances/"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 1,
+       "why": "只有 Yanko 收录"
+      },
+      "make": {
+       "n": 4,
+       "why": "结构简单，滑钮切换刀和剪"
+      },
+      "diff": {
+       "n": 2,
+       "why": "差异只在滑钮手感"
+      },
+      "risk": {
+       "n": 2,
+       "why": "没写专利查没查；属于刀具；来源页说刀短，划不了厚箱"
+      }
+     }
     },
     {
      "name": "Inseparable 笔记本磁吸笔夹",
@@ -273,7 +363,25 @@
        "name": "Yanko Design",
        "url": "https://www.yankodesign.com/2026/12/04/10-stocking-stuffers-under-50-that-fix-everyday-annoyances/"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 1,
+       "why": "只有 Yanko 收录"
+      },
+      "make": {
+       "n": 4,
+       "why": "小夹子加磁铁，不带电"
+      },
+      "diff": {
+       "n": 2,
+       "why": "适合做套装，没有写结构改法"
+      },
+      "risk": {
+       "n": 3,
+       "why": "没写专利查没查；来源页说没标适配的封面厚度"
+      }
+     }
     },
     {
      "name": "Dreamfarm Upcup 推底量杯",
@@ -306,6 +414,24 @@
       "intro": "澳大利亚厨具设计品牌，2003 年由 Alexander Gransbury 在堪培拉创立，现总部在布里斯班；主打解决日常小麻烦的创意厨房工具，多款获设计奖，经官网 DTC（多国站点）和批发渠道销往 23 个国家。",
       "lines": "Smood 弹簧压泥器、Clongs 夹子、Garject 压蒜器、Ograte 平板擦丝器、Upcup 推底量杯、Ozest 刨丝器、Nocutu 等迷你工具、礼盒套装",
       "url": "https://us.dreamfarm.com"
+     },
+     "score": {
+      "heat": {
+       "n": 1,
+       "why": "只有 Yanko 收录"
+      },
+      "make": {
+       "n": 4,
+       "why": "推底加硅胶密封，要配合好"
+      },
+      "diff": {
+       "n": 2,
+       "why": "卡片写明只适合参考思路"
+      },
+      "risk": {
+       "n": 3,
+       "why": "品牌有专利，不能仿形"
+      }
      }
     }
    ]

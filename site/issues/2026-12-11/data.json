@@ -81,7 +81,25 @@
        "name": "Justia Patents",
        "url": "https://patents.justia.com/assignee/frost-buddy-llc"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 5,
+       "why": "TikTok Shop 近 7 天约 1.16 万件"
+      },
+      "make": {
+       "n": 4,
+       "why": "双层真空杯供应链成熟，要配盖子和密封圈"
+      },
+      "diff": {
+       "n": 3,
+       "why": "能改的地方在适配更多外带杯型、盖子和可拆底"
+      },
+      "risk": {
+       "n": 3,
+       "why": "品牌名下有多项专利，联名图案也不能用"
+      }
+     }
     }
    ]
   },
@@ -128,7 +146,25 @@
        "name": "BackerKit BackerTracker",
        "url": "https://www.backerkit.com/projects/tiirhino-llc/pure-titanium-kitchen-tools-no-coating-no-plastic"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 4,
+       "why": "众筹 1,311 人支持"
+      },
+      "make": {
+       "n": 3,
+       "why": "钛材冲压，国内有产地但成本高"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可做单件或小套装，压到 $30 到 60"
+      },
+      "risk": {
+       "n": 4,
+       "why": "没写专利查没查；食品接触是常规检测"
+      }
+     }
     },
     {
      "name": "Furvane 桌面夹装透明猫窝",
@@ -165,7 +201,25 @@
        "name": "BackerKit BackerTracker",
        "url": "https://www.backerkit.com/projects/furvane/clear-desk-mounted-cat-bed-your-desktheir-spot-beside-you"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "众筹 128 人支持，才上线 2 天"
+      },
+      "make": {
+       "n": 4,
+       "why": "亚克力碗加金属夹臂，结构简单"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可改桌厚和承重，也能做窗边、床边款"
+      },
+      "risk": {
+       "n": 4,
+       "why": "没写专利查没查；承重和夹持要做测试"
+      }
+     }
     }
    ]
   },
@@ -210,7 +264,25 @@
        "name": "Yanko Design",
        "url": "https://www.yankodesign.com/"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 1,
+       "why": "只有 Yanko 收录"
+      },
+      "make": {
+       "n": 4,
+       "why": "不锈钢线材加弹簧，国内能做"
+      },
+      "diff": {
+       "n": 4,
+       "why": "可改折叠机构和厚度，做 $30 到 45 版本"
+      },
+      "risk": {
+       "n": 3,
+       "why": "弹簧结构的专利正在申请"
+      }
+     }
     },
     {
      "name": "JIU 铁板煎锅兼餐盘",
@@ -246,7 +318,25 @@
        "name": "YD Select",
        "url": "https://shop.yankodesign.com/products/iron-frying-plate"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 1,
+       "why": "只有 Yanko 收录和自家店在售"
+      },
+      "make": {
+       "n": 4,
+       "why": "铁板冲压加可拆木柄"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可做更便宜的版本或露营套装"
+      },
+      "risk": {
+       "n": 3,
+       "why": "可拆手柄专利要查；要开锅防锈，否则差评多"
+      }
+     }
     }
    ]
   }

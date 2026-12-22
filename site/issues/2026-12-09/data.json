@@ -126,7 +126,25 @@
        "name": "OTOTO 官网",
        "url": "https://ototodesign.com/products/gracula-garlic-twist-crusher"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "BuzzFeed 年度评选，Amazon 和 Walmart 在售"
+      },
+      "make": {
+       "n": 4,
+       "why": "注塑件加刀齿，旋转结构"
+      },
+      "diff": {
+       "n": 2,
+       "why": "要换成原创角色或结构，没有写具体改法"
+      },
+      "risk": {
+       "n": 3,
+       "why": "外观专利风险高"
+      }
+     }
     },
     {
      "name": "Joseph Joseph DrawerStore 紧凑分层餐具收纳盒",
@@ -167,7 +185,25 @@
        "name": "Joseph Joseph 官网",
        "url": "https://www.josephjoseph.com/products/drawerstore-compact-cutlery-organiser-grey"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "BuzzFeed 年度评选，Target 等连锁在售"
+      },
+      "make": {
+       "n": 5,
+       "why": "单件注塑，一副模具"
+      },
+      "diff": {
+       "n": 5,
+       "why": "平价替代很少，可改抽屉深度，也能做刀具版"
+      },
+      "risk": {
+       "n": 4,
+       "why": "可能有外观或实用新型专利，要先查"
+      }
+     }
     }
    ]
   },
@@ -209,7 +245,25 @@
        "name": "Yanko Design",
        "url": "https://www.yankodesign.com/2026/12/07/rokkoyo-sei-cools-coffee-with-titanium-spheres-not-ice/"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 3,
+       "why": "众筹超过 $5.2 万"
+      },
+      "make": {
+       "n": 3,
+       "why": "陶瓷壶现成，钛球和钛网要找钛材厂"
+      },
+      "diff": {
+       "n": 3,
+       "why": "浸泡加冷却一壶完成，也能单卖钛球"
+      },
+      "risk": {
+       "n": 4,
+       "why": "没写专利查没查；食品接触是常规检测"
+      }
+     }
     }
    ]
   },
@@ -251,7 +305,25 @@
        "name": "Core77",
        "url": "https://www.core77.com/posts/146321/Silicone-Lids-That-Turn-Your-Existing-Bowls-into-Food-Storage-Containers"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 1,
+       "why": "只有 Core77 报道，欧美还没卖"
+      },
+      "make": {
+       "n": 5,
+       "why": "单片硅胶模压，供应链极简"
+      },
+      "diff": {
+       "n": 3,
+       "why": "欧美还没有明显对手，改法是尺寸套装和配色"
+      },
+      "risk": {
+       "n": 3,
+       "why": "没写专利查没查；碗口沾水就吸不住"
+      }
+     }
     },
     {
      "name": "UGREEN Finder Pro 墨水屏防丢追踪器",
@@ -288,7 +360,25 @@
        "name": "Yanko Design",
        "url": "https://www.yankodesign.com/2026/12/08/lost-bag-ugreens-e-ink-tracker-shows-who-to-call-without-a-scan/"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 1,
+       "why": "只有 Yanko 一篇报道"
+      },
+      "make": {
+       "n": 2,
+       "why": "要拿苹果查找网络授权"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可改屏幕尺寸，或和行李牌做成一体"
+      },
+      "risk": {
+       "n": 3,
+       "why": "没写专利查没查；无线和锂电要认证"
+      }
+     }
     },
     {
      "name": "Painless Key Ring 波形钥匙圈",
@@ -329,7 +419,25 @@
        "name": "Yanko Design",
        "url": "https://www.yankodesign.com/2026/12/08/5-best-mens-gear-upgrades-for-your-pocket-desk-and-travel-bag/"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 1,
+       "why": "只有 Yanko 收录"
+      },
+      "make": {
+       "n": 4,
+       "why": "弹簧钢冲压便宜，难在热处理和回弹一致"
+      },
+      "diff": {
+       "n": 4,
+       "why": "平价版有明显空间，还能配快拆扣"
+      },
+      "risk": {
+       "n": 4,
+       "why": "波浪结构可能有专利，要查"
+      }
+     }
     },
     {
      "name": "Kai Auger PrecisionGrip 防错位镊子",
@@ -370,7 +478,25 @@
        "name": "Yanko Design",
        "url": "https://www.yankodesign.com/2026/12/08/5-best-mens-gear-upgrades-for-your-pocket-desk-and-travel-bag/"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 1,
+       "why": "只有 Yanko 收录"
+      },
+      "make": {
+       "n": 4,
+       "why": "冲压、研磨加涂层，国内有产业带"
+      },
+      "diff": {
+       "n": 2,
+       "why": "要另做防错位结构，没有写具体改法"
+      },
+      "risk": {
+       "n": 3,
+       "why": "限位块是专利结构"
+      }
+     }
     },
     {
      "name": "Twelve South Cablesnap 65W 回卷线充电头",
@@ -407,7 +533,25 @@
        "name": "Yanko Design",
        "url": "https://www.yankodesign.com/2026/12/07/5-best-travel-gadgets-of-december-2026/"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 1,
+       "why": "只有 Yanko 收录"
+      },
+      "make": {
+       "n": 2,
+       "why": "市电充电头加回卷机构，要做全套安规"
+      },
+      "diff": {
+       "n": 3,
+       "why": "差异点在回卷机构"
+      },
+      "risk": {
+       "n": 3,
+       "why": "没写专利查没查；要 UL、FCC、CE"
+      }
+     }
     }
    ]
   }

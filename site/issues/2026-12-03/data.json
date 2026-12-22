@@ -75,7 +75,25 @@
        "name": "INKBIRD 产品页",
        "url": "https://www.inkbird.com/collections/vendors/products/heated-lunch-box-hc01"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 4,
+       "why": "TikTok Shop 上架前 3 天约 7,052 件"
+      },
+      "make": {
+       "n": 2,
+       "why": "电池加热要过多项安全认证，测试费偏高"
+      },
+      "diff": {
+       "n": 2,
+       "why": "可以改容量、内胆、分格和预约；低价同类已有多款"
+      },
+      "risk": {
+       "n": 3,
+       "why": "专利要查；电池和加热件认证多"
+      }
+     }
     },
     {
      "name": "Ninja NeverDull 刀具系统",
@@ -113,7 +131,25 @@
        "name": "Kohl's 产品页",
        "url": "https://www.kohls.com/product/prd-5185502/ninja-foodi-neverdull-premium-14-pc-knife-block-system-set-with-built-in-sharpener.jsp"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 5,
+       "why": "黑五四天约 4,601 套，成交额约 $92 万"
+      },
+      "make": {
+       "n": 4,
+       "why": "刀具加磨刀轮机构，不带电"
+      },
+      "diff": {
+       "n": 3,
+       "why": "“保养功能放进收纳件”可以用到刀架、餐具筒"
+      },
+      "risk": {
+       "n": 2,
+       "why": "结构受 SharkNinja 专利保护；刀具有平台限制"
+      }
+     }
     },
     {
      "name": "IKEA KOMPISHÄNG 门挂收纳",
@@ -156,7 +192,25 @@
        "name": "IKEA 美国官网商品页（$19.99）",
        "url": "https://www.ikea.com/us/en/p/kompishaeng-hanger-for-door-beige-70628804/"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "Domino 设计奖，加上 IKEA 全球上架"
+      },
+      "make": {
+       "n": 5,
+       "why": "帆布、松木加绑带，供应链简单"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可以改门厚适配和可拆洗"
+      },
+      "risk": {
+       "n": 4,
+       "why": "不要复刻 IKEA 外观"
+      }
+     }
     }
    ]
   },
@@ -199,7 +253,25 @@
        "name": "The Gadgeteer（2026-11-15）",
        "url": "https://the-gadgeteer.com/2026/11/15/this-pocket-wrench-locks-onto-the-bolt-then-spins-like-a-fidget-toy-when-the-work-is-done/"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "众筹 152 人支持，规模小"
+      },
+      "make": {
+       "n": 4,
+       "why": "不锈钢冲压加机加工，有螺杆和转轴"
+      },
+      "diff": {
+       "n": 1,
+       "why": "没有写改法；来源页说带把玩机关的多用工具很多"
+      },
+      "risk": {
+       "n": 4,
+       "why": "钳子加陀螺的结构有没有专利要查"
+      }
+     }
     },
     {
      "name": "KORVAN 定角磨刀系统",
@@ -231,7 +303,25 @@
        "name": "The Gadgeteer（2026-11-15）",
        "url": "https://the-gadgeteer.com/2026/11/15/korvan-tool-free-precision-knife-sharpening-system/"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 3,
+       "why": "众筹 252 人支持"
+      },
+      "make": {
+       "n": 4,
+       "why": "铝件成熟，有夹持和角度锁定机构"
+      },
+      "diff": {
+       "n": 2,
+       "why": "差异在免工具夹持和磨石收纳；Amazon 已有同类"
+      },
+      "risk": {
+       "n": null,
+       "why": "卡片和来源页都没写专利、认证或使用上的风险"
+      }
+     }
     },
     {
      "name": "EyeQ Lumink Flow 伸缩钛笔",
@@ -263,7 +353,25 @@
        "name": "The Gadgeteer（2026-11-15）",
        "url": "https://the-gadgeteer.com/2026/11/15/this-titanium-ballpoint-shrinks-to-3-8-inches-for-the-pocket-then-grows-back-to-write/"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "众筹 51 人支持"
+      },
+      "make": {
+       "n": 3,
+       "why": "钛合金精加工"
+      },
+      "diff": {
+       "n": 2,
+       "why": "靠尺寸和笔芯兼容做差异；Amazon 已有成熟款"
+      },
+      "risk": {
+       "n": null,
+       "why": "卡片和来源页都没写专利、认证或使用上的风险"
+      }
+     }
     },
     {
      "name": "JETBeam E27 7 合 1 手电",
@@ -295,7 +403,25 @@
        "name": "Yanko Design（2026-12-01）",
        "url": "https://www.yankodesign.com/2026/12/01/jetbeams-7-in-1-edc-flashlight-hits-5500-lumens-and-charges-your-phone/"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 1,
+       "why": "只有 Yanko 报道，没有众筹金额"
+      },
+      "make": {
+       "n": 1,
+       "why": "卡片写明技术门槛高"
+      },
+      "diff": {
+       "n": 3,
+       "why": "“侧窗氛围灯”可以带到桌面产品上"
+      },
+      "risk": {
+       "n": 3,
+       "why": "没写专利查没查；电池认证多"
+      }
+     }
     },
     {
      "name": "Orbitkey Grid 桌面收纳盒",
@@ -330,7 +456,25 @@
        "name": "Yanko Design",
        "url": "https://www.yankodesign.com/2026/05/23/a-modular-bento-box-for-your-desk-gear-meet-orbitkeys-42-grid-organizer/"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 4,
+       "why": "众筹超过 $42.8 万"
+      },
+      "make": {
+       "n": 4,
+       "why": "注塑件，隔板插拔要配合好"
+      },
+      "diff": {
+       "n": 3,
+       "why": "自定义分隔在桌面收纳里少见；卡扣要绕开"
+      },
+      "risk": {
+       "n": 3,
+       "why": "隔板卡扣的专利正在申请"
+      }
+     }
     }
    ]
   },
@@ -370,7 +514,25 @@
        "name": "Yanko Design（2026-12-01）",
        "url": "https://www.yankodesign.com/2026/12/01/journeys-loc8-urban-is-a-magsafe-wallet-with-its-own-tracker/"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 1,
+       "why": "只有 Yanko 一篇报道"
+      },
+      "make": {
+       "n": 2,
+       "why": "要拿苹果和谷歌的查找网络授权"
+      },
+      "diff": {
+       "n": 3,
+       "why": "磁吸卡包很卷，内置追踪是少数能拉开价差的点"
+      },
+      "risk": {
+       "n": 3,
+       "why": "没写专利查没查；无线和电池要认证"
+      }
+     }
     },
     {
      "name": "Apto Tidy 木质磁贴套装",
@@ -407,7 +569,25 @@
        "name": "Domino 设计奖",
        "url": "https://www.domino.com/housekeeping/best-new-organizing-solutions-2026/"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 1,
+       "why": "Domino 设计奖，官网只有 4 条评价"
+      },
+      "make": {
+       "n": 4,
+       "why": "木件、磁铁加钢托盘，要拼装"
+      },
+      "diff": {
+       "n": 2,
+       "why": "差异在托盘造型和木种"
+      },
+      "risk": {
+       "n": 3,
+       "why": "没写专利查没查；小磁铁有误吞规范"
+      }
+     }
     }
    ]
   }

@@ -78,7 +78,25 @@
        "name": "Tasting Table（2026-12-01）",
        "url": "https://www.tastingtable.com/2331906/best-costco-products-december-2026/"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "Costco 上新，Tasting Table 推荐"
+      },
+      "make": {
+       "n": 4,
+       "why": "钣金折弯加喷涂，配水箱和支架"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可做挂墙、挂栏杆两用"
+      },
+      "risk": {
+       "n": 4,
+       "why": "没写专利查没查；涂层要过无铅测试"
+      }
+     }
     }
    ]
   },
@@ -127,7 +145,25 @@
        "name": "BuzzFeed（2026-11-14）",
        "url": "https://www.buzzfeed.com/emmalord9/new-amazon-products-do-not-walk"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "BuzzFeed 和 Homes & Gardens 两家收录"
+      },
+      "make": {
+       "n": 2,
+       "why": "市电整机，带多种刀盘"
+      },
+      "diff": {
+       "n": 3,
+       "why": "“加工容器就是保鲜盒”可以做成手动款"
+      },
+      "risk": {
+       "n": 1,
+       "why": "受 SharkNinja 专利保护；市电要认证；官网只有 3.7 分"
+      }
+     }
     }
    ]
   },
@@ -174,7 +210,25 @@
        "name": "Yanko Design（2026-12-03）",
        "url": "https://www.yankodesign.com/2026/12/03/5-best-edc-designs-of-december-2026/"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 1,
+       "why": "只有 Yanko 收录，没有公开销量"
+      },
+      "make": {
+       "n": 3,
+       "why": "铝壳加小锂电，深圳供应链成熟"
+      },
+      "diff": {
+       "n": 3,
+       "why": "旋转夹加俯仰头可以做成更低价的跑步灯"
+      },
+      "risk": {
+       "n": 3,
+       "why": "结构可能有专利；带锂电要认证"
+      }
+     }
     }
    ]
   },
@@ -220,7 +274,25 @@
        "name": "Yanko Design（2026-12-01）",
        "url": "https://www.yankodesign.com/2026/12/01/10-best-edc-tools-under-100-for-weekend-adventures-2/"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 1,
+       "why": "只有 Yanko 收录，没有公开销量"
+      },
+      "make": {
+       "n": 4,
+       "why": "冲压加切割轮，切口平滑和罐径适配要多试"
+      },
+      "diff": {
+       "n": 3,
+       "why": "能改夹盖和罐径适配，$20 到 30 价位有空间；国内外已有同类"
+      },
+      "risk": {
+       "n": 2,
+       "why": "同类机构写明有专利；切口有割手风险"
+      }
+     }
     },
     {
      "name": "Kilim Lights 拉链调光羊毛灯",
@@ -257,7 +329,25 @@
        "name": "Yanko Design（2026-12-03）",
        "url": "https://www.yankodesign.com/2026/12/03/a-zipper-dims-these-wool-lamps-without-an-app/"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "Yanko 报道，加上 BIG SEE 设计奖"
+      },
+      "make": {
+       "n": 3,
+       "why": "毛毡灯罩配普通灯座，很容易做"
+      },
+      "diff": {
+       "n": 3,
+       "why": "“拉链调光”可以换成自己的灯型"
+      },
+      "risk": {
+       "n": 2,
+       "why": "原作有设计权；灯具要做安规和阻燃"
+      }
+     }
     },
     {
      "name": "HOTO TriBeam 三模营地灯",
@@ -298,7 +388,25 @@
        "name": "Yanko Design（2026-12-01）",
        "url": "https://www.yankodesign.com/2026/12/01/10-best-edc-tools-under-100-for-weekend-adventures-2/"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 1,
+       "why": "只有 Yanko 收录，没有公开销量"
+      },
+      "make": {
+       "n": 3,
+       "why": "国内有现成供应链，带锂电"
+      },
+      "diff": {
+       "n": 1,
+       "why": "营地灯同质化严重，改法只有换灯罩颜色"
+      },
+      "risk": {
+       "n": 3,
+       "why": "没写专利查没查；带锂电要认证"
+      }
+     }
     },
     {
      "name": "Matador Pocket Blanket 口袋野餐垫",
@@ -339,7 +447,25 @@
        "name": "Yanko Design（2026-12-01）",
        "url": "https://www.yankodesign.com/2026/12/01/10-best-edc-tools-under-100-for-weekend-adventures-2/"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 1,
+       "why": "只有 Yanko 收录，没有公开销量"
+      },
+      "make": {
+       "n": 5,
+       "why": "尼龙面料加印刷，供应链最简单"
+      },
+      "diff": {
+       "n": 4,
+       "why": "折叠线和沙袋角很少有人跟上，可用到海滩垫、宠物垫"
+      },
+      "risk": {
+       "n": 3,
+       "why": "品牌和外观不能仿"
+      }
+     }
     }
    ]
   }

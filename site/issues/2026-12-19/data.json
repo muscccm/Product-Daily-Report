@@ -110,7 +110,25 @@
        "name": "Modern Retail",
        "url": "https://www.modernretail.co/operations/how-camp-snap-tin-can-and-more-are-capitalizing-on-the-desire-for-screen-free-tech"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 3,
+       "why": "官网 728 条评价，三个颜色售罄"
+      },
+      "make": {
+       "n": 3,
+       "why": "传感器和主板在深圳有成熟方案"
+      },
+      "diff": {
+       "n": 2,
+       "why": "差异在外观材质和滤镜，正面硬碰品牌难"
+      },
+      "risk": {
+       "n": 3,
+       "why": "外观和商标要避开；带电要 FCC、CE"
+      }
+     }
     }
    ]
   },
@@ -156,7 +174,25 @@
        "name": "Pledgebox",
        "url": "https://www.pledgebox.com/projects/trispin-storage-box-rotate-store-and-tidy-your-desktop"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 3,
+       "why": "众筹 298 人支持"
+      },
+      "make": {
+       "n": 4,
+       "why": "木托盘、铝底层加转轴和磁铁，不难"
+      },
+      "diff": {
+       "n": 2,
+       "why": "换竹木或塑料可做到 $30 到 50；桌面收纳竞争激烈"
+      },
+      "risk": {
+       "n": 4,
+       "why": "卡片写明没查到专利；含强磁铁有误吞风险"
+      }
+     }
     }
    ]
   },
@@ -218,7 +254,25 @@
        "name": "DAVI 新闻稿（PR Newswire，Manila Times 转载）",
        "url": "https://manilatimes.net/2024/09/25/tmt-newswire/pr-newswire/the-davi-can-opener-a-highly-successful-product-in-crowdfunding-japan-that-raised-over-200k-and-sold-10000-units-is-now-launching-on-indiegogo-for-its-first-overseas-sales/1973913/amp"
       }
-     ]
+     ],
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "Yanko 和 TrendHunter 两家报道，没有销量"
+      },
+      "make": {
+       "n": 4,
+       "why": "冲压加切割轮，切口平滑和罐径适配要多试"
+      },
+      "diff": {
+       "n": 3,
+       "why": "能改夹盖和罐径适配，$20 到 30 价位有空间；国内外已有同类"
+      },
+      "risk": {
+       "n": 2,
+       "why": "同类机构写明有专利；切口有割手风险"
+      }
+     }
     }
    ]
   },

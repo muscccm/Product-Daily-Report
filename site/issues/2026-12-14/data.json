@@ -97,6 +97,24 @@
       "intro": "精品咖啡磨豆机品牌，由 Wirsh LLC 运营，主打精准、稳定的研磨；国家和创立年份官网未说明，主要通过官网独立站销售。",
       "lines": "GU64 Gen2、GU63、GU38 单剂量磨豆机、T38 Plus、T38 Gen2、配件；Wirsh 另有冷萃咖啡机",
       "url": "https://geimori.mywirsh.com/pages/story-behind-geimori"
+     },
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "Cool Tools 推荐，没有销量"
+      },
+      "make": {
+       "n": 2,
+       "why": "市电整机，刀盘精度和低速扭矩是难点"
+      },
+      "diff": {
+       "n": 2,
+       "why": "改法只有更小体积和配色"
+      },
+      "risk": {
+       "n": 3,
+       "why": "外观和刀盘专利要查；要 UL、FCC、CE"
+      }
      }
     }
    ]
@@ -142,6 +160,24 @@
       "name": "Turnula",
       "intro": "众筹起家的厨具品牌，PledgeBox 页标注“Design US”；创立年份和公司信息官网未说明。",
       "lines": "Turnula 侧扫式锅铲（多配色）；其他产品官网未说明"
+     },
+     "score": {
+      "heat": {
+       "n": 4,
+       "why": "众筹 2,134 人支持"
+      },
+      "make": {
+       "n": 5,
+       "why": "钢片包硅胶，工艺成熟，打样便宜"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可做不同弯度，也能延伸到汤勺、夹子"
+      },
+      "risk": {
+       "n": 4,
+       "why": "侧弯铲头可能有外观专利，要查"
+      }
      }
     }
    ]
@@ -191,6 +227,24 @@
       "intro": "美国平价连锁零售商，主打低价玩具、杂货和家居小物，线下门店加线上商城销售；创立年份本页未核对。",
       "lines": "玩具、零食饮料、家居收纳、数码配件、美妆、运动用品、派对用品",
       "url": "https://www.fivebelow.com/"
+     },
+     "score": {
+      "heat": {
+       "n": 2,
+       "why": "Parade 和 TrendHunter 两家报道"
+      },
+      "make": {
+       "n": 5,
+       "why": "PVC 热合加拉链，门槛很低"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可做加厚防裂、带提手和成人尺寸"
+      },
+      "risk": {
+       "n": 3,
+       "why": "没写专利查没查；儿童产品要做 CPSC 检测"
+      }
      }
     },
     {
@@ -230,6 +284,24 @@
       "name": "Sun-Star（サンスター文具）",
       "intro": "日本文具品牌；创立年份和销售渠道本期未从官网核对，本款在欧美通过 Yanko Design 的 YD Select 商店销售。",
       "lines": "金属铅笔、各类笔与文具小物（完整产品线官网未核对）"
+     },
+     "score": {
+      "heat": {
+       "n": 1,
+       "why": "只有 Yanko 推荐"
+      },
+      "make": {
+       "n": 3,
+       "why": "石墨合金笔芯的配方是门槛"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可做可换芯、带刻度尺的款"
+      },
+      "risk": {
+       "n": 3,
+       "why": "笔芯配方有专利"
+      }
      }
     },
     {
@@ -270,6 +342,24 @@
       "intro": "日本办公文具与数码配件公司，在日本全国零售渠道销售；创立年份本页未说明。",
       "lines": "办公文具、相册、数码配件（鼠标、键盘、线材）、收纳用品",
       "url": "https://www.nakabayashi.co.jp/"
+     },
+     "score": {
+      "heat": {
+       "n": 1,
+       "why": "只有 Yanko 报道，刚在日本发售"
+      },
+      "make": {
+       "n": 3,
+       "why": "蓝牙鼠标方案成熟，模具小"
+      },
+      "diff": {
+       "n": 4,
+       "why": "欧美还没正式上架，可做磁吸收纳和挂绳款"
+      },
+      "risk": {
+       "n": 3,
+       "why": "日本外观登记要查；要 FCC、CE"
+      }
      }
     }
    ]
@@ -340,6 +430,24 @@
       "intro": "美国俄勒冈州波特兰的多功能钳品牌，1983 年由 Tim Leatherman 创立，多功能钳品类的代表品牌，Skeletool 官网标 25 年保修。",
       "lines": "Wave+、Charge+、Surge、Rebar、Skeletool、Free 系列等多功能钳，折刀，以及 Micra 等钥匙扣小工具。",
       "url": "https://www.leatherman.com/products/skeletool"
+     },
+     "score": {
+      "heat": {
+       "n": 3,
+       "why": "官网 1,023 条评价"
+      },
+      "make": {
+       "n": 4,
+       "why": "冲压折弯加铆接，国内工艺成熟"
+      },
+      "diff": {
+       "n": 4,
+       "why": "可换剪刀或更多批头，定价 $30 到 45"
+      },
+      "risk": {
+       "n": 2,
+       "why": "弹簧门专利约到 2030 年；带刀刃有平台限制"
+      }
      }
     },
     {
@@ -405,6 +513,24 @@
       "intro": "美国相机配件品牌，由 GorillaPod 的发明人 JoeBen Bevirt 创办，2006 年靠 GorillaPod 软腿三脚架起家，现在的专利登记在 Videndum 等公司名下。",
       "lines": "GorillaPod 1K、3K、5K 软腿三脚架，GripTight 手机夹和支架，Wavo 麦克风，Beamo 补光灯，Vlog 套装。",
       "url": "https://joby.com/us-en/gorillapod-3k-kit-jb91507-bww/"
+     },
+     "score": {
+      "heat": {
+       "n": 3,
+       "why": "Best Buy 两款合计 1,600 多条评价"
+      },
+      "make": {
+       "n": 4,
+       "why": "注塑加包胶，球窝关节要配合好"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可加磁吸、冷靴和承重款，定价 $20 到 35；同类已不少"
+      },
+      "risk": {
+       "n": 4,
+       "why": "核心专利已到期，新款的后续专利没逐件查"
+      }
      }
     },
     {
@@ -470,6 +596,24 @@
       "intro": "美国加州的家居用品品牌，2000 年由 Frank Yang 创立，以脚踏和感应垃圾桶出名，产品走不锈钢、细节设计路线，这件碗碟架专利的发明人里就有 Frank Yang。",
       "lines": "脚踏和感应垃圾桶、感应皂液器、碗碟架、化妆镜、浴室和厨房收纳。",
       "url": "https://www.simplehuman.com/pages/indepth-dishrack"
+     },
+     "score": {
+      "heat": {
+       "n": 3,
+       "why": "Walmart 1,586 条评价"
+      },
+      "make": {
+       "n": 4,
+       "why": "铁丝架加注塑接水盘，产区成熟"
+      },
+      "diff": {
+       "n": 3,
+       "why": "可做窄版、双层款，定价 $35 到 50；竞争激烈"
+      },
+      "risk": {
+       "n": 2,
+       "why": "后续专利约到 2028 年，权利人打过官司；大件运费高"
+      }
      }
     }
    ]
