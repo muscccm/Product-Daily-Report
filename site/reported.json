@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22",
+"updated": "2026-12-23",
 "products": [
 {"name": "PUTARE 5 合 1 感应音箱手机支架", "brand": "PUTARE", "date": "2026-12-01", "dates": ["2026-12-01", "2026-12-02"], "group": "A", "patents": []},
 {"name": "Frost Buddy To-Go Buddy 外带杯保温套", "brand": "Frost Buddy", "date": "2026-12-01", "dates": ["2026-12-01", "2026-12-11", "2026-12-20"], "group": "A", "patents": []},
@@ -162,6 +162,15 @@
 {"name": "PocketPress 按压式口袋胡椒磨", "brand": "日新精機（YD Select 售卖）", "date": "2026-12-22", "dates": ["2026-12-22"], "group": "D", "patents": []},
 {"name": "Airscape Classic 排气密封咖啡罐", "brand": "Planetary Design", "date": "2026-12-22", "dates": ["2026-12-22"], "group": "P", "patents": ["US7494025B2"]},
 {"name": "YANADMG 无线涡轮除尘吹风机", "brand": "YANADMG", "date": "2026-12-22", "dates": ["2026-12-22"], "group": "T", "patents": []},
-{"name": "Acebeam UC25 扁平多光源手电", "brand": "Acebeam", "date": "2026-12-22", "dates": ["2026-12-22"], "group": "T", "patents": []}
+{"name": "Acebeam UC25 扁平多光源手电", "brand": "Acebeam", "date": "2026-12-22", "dates": ["2026-12-22"], "group": "T", "patents": []},
+{"name": "RAK Magnetic Wristband 磁吸工具腕带", "brand": "RAK（RAK Industries）", "date": "2026-12-23", "dates": ["2026-12-23"], "group": "B", "patents": []},
+{"name": "FOR NINE CITY 7 合 1 带功率计插排", "brand": "FOR NINE CITY", "date": "2026-12-23", "dates": ["2026-12-23"], "group": "C", "patents": []},
+{"name": "LIT 钥匙扣复古数码相机（可换镜头）", "brand": "LIT", "date": "2026-12-23", "dates": ["2026-12-23"], "group": "C", "patents": []},
+{"name": "PANTASY 复古摇头台扇积木（85044）", "brand": "PANTASY", "date": "2026-12-23", "dates": ["2026-12-23"], "group": "D", "patents": []},
+{"name": "IKEA NÅLBLECKA 竹制面包箱（带抽拉砧板和顶层托盘）", "brand": "IKEA", "date": "2026-12-23", "dates": ["2026-12-23"], "group": "D", "patents": []},
+{"name": "Obsidian Black 勺叉一体沙拉夹", "brand": "YD Select（Yanko Design）", "date": "2026-12-23", "dates": ["2026-12-23"], "group": "D", "patents": []},
+{"name": "Robert Welch Signature 盐/胡椒研磨器", "brand": "Robert Welch Designs", "date": "2026-12-23", "dates": ["2026-12-23"], "group": "P", "patents": ["USD652694S1"]},
+{"name": "PLAY METAL FIRE PLACE 平板拼装火盆", "brand": "Play Metal Product", "date": "2026-12-23", "dates": ["2026-12-23"], "group": "T", "patents": []},
+{"name": "Lei00 Silver Edition 蜡烛发电香薰扇", "brand": "Lei00（SOL style 设计，YD Select 售卖）", "date": "2026-12-23", "dates": ["2026-12-23"], "group": "T", "patents": []}
 ]
 }
