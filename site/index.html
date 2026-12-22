@@ -106,6 +106,29 @@ button,select{font:inherit;color:inherit}
 .qs input:focus{border-color:var(--acc);box-shadow:0 0 0 4px color-mix(in srgb,var(--acc) 14%,transparent),var(--shadow-h)}
 .qs .lnk{position:absolute;right:24px;top:50%;translate:0 -50%}
 .segs{display:flex;flex-wrap:wrap;gap:8px}
+.find .x{display:none}.find[aria-expanded=true]{background:var(--dark);border-color:var(--dark);color:var(--on-dark)}.find[aria-expanded=true] .m{display:none}.find[aria-expanded=true] .x{display:block}
+/* 就地搜索：浮在当前页面上，页面本身不动 */
+.ss{position:fixed;inset:0;z-index:9;background:light-dark(rgb(22 18 29/.16),rgb(0 0 0/.5))}
+.ss .w{position:absolute;inset:var(--sst,70px) 0 auto;display:flex;justify-content:flex-end;padding-top:12px;pointer-events:none}
+.ssp{pointer-events:auto;width:min(680px,100%);max-height:calc(var(--ssh,100vh) - var(--sst,70px) - 28px);display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-l);box-shadow:var(--shadow-h);overflow:hidden}
+.ssp .qs{margin:0;flex:none;border-bottom:1px solid var(--line)}
+.ssp .qs input,.ssp .qs input:hover,.ssp .qs input:focus{height:60px;border:0;border-radius:0;background:none;box-shadow:none}
+.ssn{flex:none;margin:0;padding:12px 24px;font-size:14px;color:var(--mute)}
+.ssn b{font:600 16px var(--lat);color:var(--ink)}
+.ssl{list-style:none;margin:0;padding:0 8px 8px;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+.ssl:empty{display:none}
+.ssl button{display:grid;grid-template-columns:60px minmax(0,1fr) auto;gap:14px;align-items:center;width:100%;padding:10px 16px 10px 10px;border:0;border-radius:var(--r-m);background:none;text-align:left;cursor:pointer}
+.ssl button:hover,.ssl button:focus-visible{background:var(--accbg)}
+.ssl button:focus-visible{outline-offset:-2px}
+.ssl .th{display:block;width:60px;height:60px;border-radius:var(--r-s);background:var(--well);overflow:hidden}
+.ssl .th img{display:block;width:100%;height:100%;object-fit:contain}
+.ssl .th .miss{display:none}
+.ssl .nm{display:block;font-weight:650;font-size:15.5px;line-height:1.45}
+.ssl button:hover .nm{color:var(--acc)}
+.ssl .mt{display:block;margin-top:2px;font-size:13px;line-height:1.5;color:var(--mute)}
+.ssl .to{font:700 20px/1 var(--lat);color:var(--ink);white-space:nowrap}
+.ssl .to small{font:500 12px/1 var(--mono);color:var(--faint);margin-left:2px}
+.ssl .to.na{font:400 12.5px/1.4 var(--sans);color:var(--faint)}
 .ftog{display:none}
 .how{margin:0 2px 26px;font-size:14px;color:var(--mute)}
 .how summary{display:inline-block;list-style:none;cursor:pointer;color:var(--acc);font-weight:500;text-decoration:underline;text-underline-offset:4px;text-decoration-color:color-mix(in srgb,var(--acc) 40%,transparent)}
@@ -307,7 +330,8 @@ footer .w::before{content:"欧美产品日报";display:block;font:700 18px/1.4 v
 @media(max-width:1100px){.cv,.lead{grid-template-columns:minmax(0,1fr)}.mosaic{justify-self:start;grid-template-columns:repeat(4,minmax(0,1fr));max-width:none}.hls{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:860px){.entry{grid-template-columns:minmax(0,1fr)}.entry>div:first-child{position:static}.dt{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.qs input{height:52px}.sc{grid-template-columns:minmax(0,1fr);gap:9px;margin-top:10px;padding-top:10px}.sc .t{font-size:22px}.sc ul{gap:6px}.sc li{font-size:10.5px}
-.segs{width:100%}.seg button{padding:0 11px}#hf .fsum{scroll-margin-top:32px}#hf.q .filt{display:none}#hf.q.openf .filt{display:block}#hf.q .ftog{display:inline}
+.ss .w{padding-inline:8px;padding-top:8px}.ssp{max-height:calc(var(--ssh,100vh) - var(--sst,70px) - 16px)}.ssp .qs input{padding-left:50px}.ssp .qs svg{left:20px}.ssp .qs .lnk{right:20px}.ssn{padding:10px 20px}.ssl button{gap:12px;padding-right:12px}
+.segs{width:100%}.seg button{padding:0 11px}#hf.q .filt{display:none}#hf.q.openf .filt{display:block}#hf.q .ftog{display:inline}
 .mast .w{gap:8px 10px;min-height:60px}.brand b{font-size:17px}.tabs button{padding:0 12px}.sw select{padding:0 8px;max-width:9.5em}
 .hero h1{font-size:40px}.stats li{padding:14px 0 0}.mosaic{grid-template-columns:repeat(2,minmax(0,1fr))}
 .fr{grid-template-columns:minmax(0,1fr);gap:8px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tile{padding:6px 6px 14px;border-radius:var(--r-m)}.tile>:not(.tp){margin-inline:6px}.tp{border-radius:11px}.tile h3{font-size:14.5px}.tx{-webkit-line-clamp:2;font-size:12.5px}
@@ -321,13 +345,16 @@ dl{grid-template-columns:minmax(0,1fr)}dt{padding-bottom:0}dd{border-top:0;paddi
 <header class="mast"><div class="w">
   <button class="brand" type="button" id="brand" aria-label="回到总览"><b>欧美产品日报</b></button>
   <nav class="tabs" aria-label="视图"><button type="button" id="tHome">总览</button><button type="button" id="tIssue">单期</button></nav>
-  <button type="button" class="find" id="find" aria-label="搜索产品" title="搜索产品"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
+  <button type="button" class="find" id="find" aria-label="搜索产品" title="搜索产品" aria-expanded="false" aria-controls="ss"><svg class="m" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><svg class="x" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button>
   <div class="sw" role="group" aria-label="切换日期">
     <button id="prev" type="button" aria-label="更早一期" title="更早一期">‹</button>
     <select id="pick" aria-label="选择日期"></select>
     <button id="next" type="button" aria-label="更新一期" title="更新一期">›</button>
   </div>
 </div></header>
+<div class="ss" id="ss" hidden><div class="w"><div class="ssp" role="dialog" aria-label="搜索产品">
+  <div class="qs" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="sq" type="search" placeholder="搜产品、品牌或专利号" aria-label="搜索产品" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button type="button" class="lnk" id="sqx" hidden>清除</button></div>
+  <p class="ssn" id="ssn" role="status"></p><ul class="ssl" id="ssl"></ul></div></div></div>
 <main id="main"><div class="w"><p class="state" id="state">正在读取日报目录…</p></div></main>
 <footer><div class="w">每期内容来自当天的公开来源，点「来源」打开原网页；第三方数据以卡片上注明的统计方为准。</div></footer>
 <script>
@@ -681,14 +708,14 @@ function syncNav(){
 // 浏览记录：站内每次切换页面都记一条，浏览器「返回」能回到上一个页面和当时的位置
 if('scrollRestoration' in history) history.scrollRestoration='manual';
 let saveT=0,hold=false;
-function saveY(){clearTimeout(saveT);try{history.replaceState({...(history.state||{}),y:Math.round(scrollY)},'')}catch(e){}}
+function saveY(){clearTimeout(saveT);try{history.replaceState({...(history.state||{}),y:S.open?S.y:Math.round(scrollY)},'')}catch(e){}}
 addEventListener('scroll',()=>{clearTimeout(saveT);if(!hold)saveT=setTimeout(saveY,250)},{passive:true});
-function leave(){saveY();hold=true}
+function leave(){saveY();if(S.open){noteS();hideS()}hold=true}
 function enter(hash,st,how){
   hold=false;clearTimeout(saveT);
   if(how==='pop') return;
   st={...st,f:snapF()};
-  if(how==='replace'||location.hash===hash){try{history.replaceState({...(how==='replace'?{}:history.state||{}),...st},'',hash)}catch(e){}return}
+  if(how==='replace'||(location.hash===hash&&!(history.state&&history.state.s))){try{history.replaceState({...(how==='replace'?{}:history.state||{}),...st},'',hash)}catch(e){}return}
   history.pushState(st,'',hash);
 }
 function restoreY(y){const go=()=>window.scrollTo(0,y);go();requestAnimationFrame(go);setTimeout(go,150);setTimeout(go,600);}
@@ -717,12 +744,49 @@ function goHome(top,opts={}){
   if(top) window.scrollTo({top:0,behavior:'smooth'});
   return done;
 }
-function goSearch(){
-  const there=view==='home',done=goHome(false),q=$('#q');if(!q)return;
-  q.focus({preventScroll:true});q.select();
-  const go=()=>{if(view==='home')$('#hp').scrollIntoView({behavior:there?'smooth':'auto',block:'start'})};
-  there?go():done.then(()=>{go();requestAnimationFrame(go)});
+/* 就地搜索：打开时多记一条浏览记录，返回就是关掉；点了结果再返回，回到原位置和原来的搜索 */
+const S={open:false,q:'',y:0,run:0,t:0,closing:0};
+const fine=matchMedia('(hover:hover) and (pointer:fine)');
+function sizeS(){const v=window.visualViewport,r=document.documentElement.style;r.setProperty('--sst',Math.round($('.mast').offsetHeight)+'px');r.setProperty('--ssh',Math.round(v?v.height:innerHeight)+'px')}
+function noteS(){try{history.replaceState({...(history.state||{}),s:{q:S.q,t:Math.round($('#ssl').scrollTop)}},'')}catch(e){}}
+function showS(st,focus){
+  S.open=true;S.q=String(st.q||'');sizeS();
+  $('#ss').hidden=false;$('#main').inert=true;$('footer').inert=true;
+  const b=$('#find');b.setAttribute('aria-expanded','true');b.setAttribute('aria-label','关闭搜索');b.title='关闭搜索';
+  const i=$('#sq');i.value=S.q;if(focus){i.focus({preventScroll:true});i.select()}
+  listS(+st.t||0);
 }
+function hideS(){
+  S.open=false;S.run++;clearTimeout(S.t);
+  $('#ss').hidden=true;$('#main').inert=false;$('footer').inert=false;
+  const b=$('#find');b.setAttribute('aria-expanded','false');b.setAttribute('aria-label','搜索产品');b.title='搜索产品';
+}
+function openS(){
+  if(S.closing) return;
+  S.y=Math.round(scrollY);saveY();
+  try{history.pushState({...(history.state||{}),s:{q:S.q,t:0}},'')}catch(e){}
+  showS({q:S.q},true);
+}
+function closeS(){
+  const y=S.y;hideS();if(Math.abs(scrollY-y)>1)window.scrollTo(0,y);
+  $('#find').focus({preventScroll:true});
+  if(history.state&&history.state.s){S.closing=setTimeout(()=>{S.closing=0},600);history.back()}
+}
+async function listS(t=0){
+  const run=++S.run,q=S.q,n=$('#ssn'),l=$('#ssl');
+  $('#sqx').hidden=!$('#sq').value;
+  const ds=index.issues.map(i=>i.date),wait=setTimeout(()=>{if(run===S.run&&q)n.textContent='正在读取各期产品…'},200);
+  let bad=0;
+  const all=(await Promise.all(ds.map(d=>load(d).catch(()=>{bad++;return null})))).filter(Boolean).flatMap(products);
+  clearTimeout(wait);if(run!==S.run) return;
+  if(!q){n.textContent=`从 ${ds.length} 期的 ${all.length} 个产品里找，打字就出结果。`;l.innerHTML='';return}
+  const r=search(all,q);
+  n.innerHTML=(r.ps.length?`找到 <b>${r.ps.length}</b> 个产品${r.deep?'，名称里没有，这些是正文提到的':''}`:`没有找到「${esc(q)}」，换个词试试。`)+(bad?`（${bad} 期没能读出来）`:'');
+  l.innerHTML=r.ps.map(p=>{const im=(p.c.images||[]).find(i=>i.file&&!i.missing),k=sTotal(p.c);
+    return `<li><button type="button" data-open="${esc(p.date)}|${p.n}"><span class="th">${im?imgTag(im,p.date):''}</span><span><span class="nm">${esc(p.c.name)}</span><span class="mt">${esc(TN[p.c.type]||'未分类')} · ${esc(p.date.slice(5).replace('-','.'))} ${wk(p.date)}</span></span>${sHas(p.c)?(k===null?'<span class="to na">没有总分</span>':`<span class="to">${k}<small>/20</small></span>`):''}</button></li>`}).join('');
+  fixImages(l);l.scrollTop=t;
+}
+function typeS(now){clearTimeout(S.t);const go=()=>{const v=$('#sq').value.trim();$('#sqx').hidden=!$('#sq').value;if(v===S.q)return;S.q=v;noteS();listS()};now?go():S.t=setTimeout(go,120)}
 async function boot(){
   try{ const r=await fetch('issues.json',{cache:'no-cache'}); index=await r.json(); }
   catch(e){ $('#state').textContent='日报目录没能读出来，请稍后刷新。'; return; }
@@ -733,14 +797,38 @@ async function boot(){
   const st=history.state||{};restoreF(st.f);
   if(DATE.test(h)) await open(h,{how:'replace'}); else await goHome(false,{how:'replace'});
   if(st.f&&st.y) restoreY(st.y);
+  if(st.s){S.y=+st.y||0;try{history.replaceState({...(history.state||{}),y:S.y,s:st.s},'')}catch(e){}showS(st.s,fine.matches)}
 }
 $('#pick').addEventListener('change',e=>{if(e.target.value)open(e.target.value,{top:true})});
 $('#prev').addEventListener('click',()=>{const ds=index.issues.map(i=>i.date);open(view==='issue'&&cur?ds[ds.indexOf(cur.date)+1]:ds[0],{top:true})});
 $('#next').addEventListener('click',()=>{const ds=index.issues.map(i=>i.date);if(cur)open(ds[ds.indexOf(cur.date)-1],{top:true})});
 $('#tHome').addEventListener('click',()=>goHome(true));
 $('#brand').addEventListener('click',()=>goHome(true));
-$('#find').addEventListener('click',()=>{if(index)goSearch()});
-$('#tIssue').addEventListener('click',()=>{if(view!=='issue')open(cur?cur.date:index.issues[0].date,{top:true})});
+$('#find').addEventListener('click',()=>{if(index)S.open?closeS():openS()});
+$('#sq').addEventListener('input',e=>{if(!e.isComposing)typeS()});
+$('#sq').addEventListener('compositionend',()=>typeS());
+$('#ss').addEventListener('click',e=>{
+  if(!e.target.closest('.ssp')) return closeS();
+  if(e.target.closest('#sqx')){const i=$('#sq');i.value='';typeS(true);i.focus({preventScroll:true});return}
+  const o=e.target.closest('[data-open]');if(o){const [d,n]=o.dataset.open.split('|');open(d,{card:`p-${d}-${n}`})}
+});
+document.addEventListener('keydown',e=>{
+  if(!S.open||e.isComposing) return;
+  if(e.key==='Escape'){e.preventDefault();closeS();return}
+  if(!e.target.closest('.ssp')) return;
+  const l=$('#ssl');
+  if(e.key==='Enter'&&e.target.id==='sq'){e.preventDefault();typeS(true);if(!fine.matches)e.target.blur()}
+  else if(e.key==='PageDown'||e.key==='PageUp'){e.preventDefault();l.scrollTop+=(e.key==='PageDown'?.85:-.85)*l.clientHeight}
+  else if(e.key==='ArrowDown'||e.key==='ArrowUp'){
+    const bs=[...l.querySelectorAll('button')],i=bs.indexOf(document.activeElement)+(e.key==='ArrowDown'?1:-1);if(!bs.length) return;
+    e.preventDefault();const b=i<0?$('#sq'):bs[Math.min(i,bs.length-1)];b.focus({preventScroll:true});
+    if(i>=0){const x=b.getBoundingClientRect(),y=l.getBoundingClientRect();if(x.top<y.top)l.scrollTop-=y.top-x.top;else if(x.bottom>y.bottom)l.scrollTop+=x.bottom-y.bottom}}
+});
+/* 在搜索层上滚动时，只滚结果，不带动下面的页面 */
+for(const t of ['wheel','touchmove'])$('#ss').addEventListener(t,e=>{const l=e.target.closest('.ssl');if(!l||l.scrollHeight<=l.clientHeight)e.preventDefault()},{passive:false});
+addEventListener('resize',()=>{if(S.open)sizeS()});
+if(window.visualViewport)visualViewport.addEventListener('resize',()=>{if(S.open)sizeS()});
+$('#tIssue').addEventListener('click',()=>{if(view==='issue'){if(S.open)closeS()}else open(cur?cur.date:index.issues[0].date,{top:true})});
 $('#main').addEventListener('click',e=>{
   const t=e.target;
   if(t.closest('#filt')) return onFilterClick(e);
@@ -763,9 +851,15 @@ $('#main').addEventListener('click',e=>{
 $('#main').addEventListener('change',e=>{if(e.target.id==='fdate'){F.range=e.target.value?'d:'+e.target.value:'30';pendingFocus=null;refresh()}});
 $('#main').addEventListener('input',e=>{if(e.target.id==='q'&&!e.isComposing)setQ(e.target.value)});
 $('#main').addEventListener('compositionend',e=>{if(e.target.id==='q')setQ(e.target.value)});
-$('#main').addEventListener('keydown',e=>{if(e.target.id!=='q'||e.isComposing)return;if(e.key==='Enter'){setQ(e.target.value,true);e.target.blur();if(F.q)setTimeout(()=>{const r=$('#hf .fsum');if(r)r.scrollIntoView({behavior:'smooth',block:'start'})},80)}else if(e.key==='Escape'&&e.target.value){e.preventDefault();e.target.value='';setQ('',true)}});
-window.addEventListener('popstate',e=>{if(!index)return;clearTimeout(saveT);hold=true;const h=decodeURIComponent(location.hash.slice(1));
-  const st=e.state||{},y=typeof st.y==='number'?st.y:null;restoreF(st.f);
+$('#main').addEventListener('keydown',e=>{if(e.target.id!=='q'||e.isComposing)return;if(e.key==='Enter'){setQ(e.target.value,true);e.target.blur()}else if(e.key==='Escape'&&e.target.value){e.preventDefault();e.target.value='';setQ('',true)}});
+window.addEventListener('popstate',e=>{if(!index)return;clearTimeout(saveT);const h=decodeURIComponent(location.hash.slice(1));
+  const st=e.state||{},y=typeof st.y==='number'?st.y:null,here=view==='home'?!DATE.test(h):!!cur&&cur.date===h;
+  if(S.closing){clearTimeout(S.closing);S.closing=0;if(here&&!st.s)return}
+  const was=S.open;if(was)hideS();
+  if(was&&here&&!st.s){if(y!==null&&Math.abs(scrollY-y)>1)window.scrollTo(0,y);return}
+  hold=true;const f0=JSON.stringify(snapF());restoreF(st.f);
+  if(st.s){S.y=y||0;showS(st.s,fine.matches)}
+  if(here&&view==='home'&&y!==null&&JSON.stringify(snapF())===f0){hold=false;restoreY(y);return}
   if(DATE.test(h)) open(h,{how:'pop',y,card:y==null?st.card:undefined,top:y==null&&!st.card}); else goHome(false,{how:'pop',y});});
 document.addEventListener('keydown',e=>{if(!index||view!=='issue'||/input|select|textarea|button/i.test(e.target.tagName))return;
   if(e.key==='ArrowLeft'&&!$('#prev').disabled)$('#prev').click(); if(e.key==='ArrowRight'&&!$('#next').disabled)$('#next').click();});
