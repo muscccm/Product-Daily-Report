@@ -763,7 +763,7 @@ $('#main').addEventListener('click',e=>{
 $('#main').addEventListener('change',e=>{if(e.target.id==='fdate'){F.range=e.target.value?'d:'+e.target.value:'30';pendingFocus=null;refresh()}});
 $('#main').addEventListener('input',e=>{if(e.target.id==='q'&&!e.isComposing)setQ(e.target.value)});
 $('#main').addEventListener('compositionend',e=>{if(e.target.id==='q')setQ(e.target.value)});
-$('#main').addEventListener('keydown',e=>{if(e.target.id!=='q'||e.isComposing)return;if(e.key==='Enter'){setQ(e.target.value,true);e.target.blur()}else if(e.key==='Escape'&&e.target.value){e.preventDefault();e.target.value='';setQ('',true)}});
+$('#main').addEventListener('keydown',e=>{if(e.target.id!=='q'||e.isComposing)return;if(e.key==='Enter'){setQ(e.target.value,true);e.target.blur();if(F.q)setTimeout(()=>{const r=$('#hf .fsum');if(r)r.scrollIntoView({behavior:'smooth',block:'start'})},80)}else if(e.key==='Escape'&&e.target.value){e.preventDefault();e.target.value='';setQ('',true)}});
 window.addEventListener('popstate',e=>{if(!index)return;clearTimeout(saveT);hold=true;const h=decodeURIComponent(location.hash.slice(1));
   const st=e.state||{},y=typeof st.y==='number'?st.y:null;restoreF(st.f);
   if(DATE.test(h)) open(h,{how:'pop',y,card:y==null?st.card:undefined,top:y==null&&!st.card}); else goHome(false,{how:'pop',y});});
