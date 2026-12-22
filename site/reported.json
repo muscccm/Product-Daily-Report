@@ -135,7 +135,7 @@
 {"name": "TriSpin 磁吸旋转分层托盘收纳盒", "brand": "TRISPIN", "date": "2026-12-19", "dates": ["2026-12-19"], "group": "C", "patents": []},
 {"name": "Presley Oldham 4 寸叠放托盘（Teal Blue）", "brand": "Presley Oldham", "date": "2026-12-19", "dates": ["2026-12-19"], "group": "T", "patents": []},
 {"name": "Fanttik Cafein 11 自加热便携意式咖啡机", "brand": "Fanttik", "date": "2026-12-20", "dates": ["2026-12-20"], "group": "B", "patents": []},
-{"name": "Lexon Flip 翻转闹钟", "brand": "Lexon", "date": "2026-12-20", "dates": ["2026-12-20", "2026-12-21", "2026-12-22"], "group": "B", "patents": []},
+{"name": "Lexon Flip 翻转闹钟", "brand": "Lexon", "date": "2026-12-20", "dates": ["2026-12-20", "2026-12-21"], "group": "B", "patents": []},
 {"name": "Eck Hammer 2.0 模块化钛柄小锤", "brand": "Eck Studio", "date": "2026-12-20", "dates": ["2026-12-20"], "group": "C", "patents": []},
 {"name": "Aureld 四合一露营灯", "brand": "Aureld", "date": "2026-12-20", "dates": ["2026-12-20"], "group": "C", "patents": []},
 {"name": "MultiPail 多功能 5 加仑桶", "brand": "Edge Concepts", "date": "2026-12-20", "dates": ["2026-12-20"], "group": "D", "patents": []},
@@ -155,6 +155,12 @@
 {"name": "Seeding Square 色码播种模板", "brand": "Seeding Square", "date": "2026-12-22", "dates": ["2026-12-22"], "group": "D", "patents": []},
 {"name": "Aqua Notes 淋浴防水便签本", "brand": "Aqua Notes", "date": "2026-12-22", "dates": ["2026-12-22"], "group": "D", "patents": []},
 {"name": "Olight Arkfeld Pro 扁平多光源 EDC 手电", "brand": "Olight", "date": "2026-12-22", "dates": ["2026-12-22"], "group": "D", "patents": []},
+{"name": "Joseph Joseph Flume 折叠沥水垫", "brand": "Joseph Joseph", "date": "2026-12-22", "dates": ["2026-12-22"], "group": "A", "patents": []},
+{"name": "Kodak SlideTag 墨水屏照片钥匙扣定位器", "brand": "RETO（柯达授权）", "date": "2026-12-22", "dates": ["2026-12-22"], "group": "C", "patents": []},
+{"name": "Insta360 Snap Inspo 手机背面自拍屏", "brand": "Insta360", "date": "2026-12-22", "dates": ["2026-12-22"], "group": "C", "patents": []},
+{"name": "Planora Room Planner 磁吸木质户型规划板", "brand": "Planora", "date": "2026-12-22", "dates": ["2026-12-22"], "group": "D", "patents": []},
+{"name": "PocketPress 按压式口袋胡椒磨", "brand": "日新精機（YD Select 售卖）", "date": "2026-12-22", "dates": ["2026-12-22"], "group": "D", "patents": []},
+{"name": "Airscape Classic 排气密封咖啡罐", "brand": "Planetary Design", "date": "2026-12-22", "dates": ["2026-12-22"], "group": "P", "patents": ["US7494025B2"]},
 {"name": "YANADMG 无线涡轮除尘吹风机", "brand": "YANADMG", "date": "2026-12-22", "dates": ["2026-12-22"], "group": "T", "patents": []},
 {"name": "Acebeam UC25 扁平多光源手电", "brand": "Acebeam", "date": "2026-12-22", "dates": ["2026-12-22"], "group": "T", "patents": []}
 ]
