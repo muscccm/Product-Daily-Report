@@ -128,6 +128,29 @@ def check_patent(c, cw, date, e):
         check_links_in_text(pt.get(k), cw + ".patent." + k, e)
 
 
+SCORE_KEYS = {"heat": "热度", "make": "易生产", "diff": "差异化", "risk": "低风险"}
+
+
+def score_notes(d):
+    """打分（kit/scoring-guide.md）只提醒，从不拦下日报：没有分数的卡片页面照常显示。"""
+    out = []
+    for g in d.get("groups") or []:
+        for c in g.get("cards") or []:
+            name, sc = c.get("name"), c.get("score")
+            if not isinstance(sc, dict):
+                out.append("「%s」没有打分" % name); continue
+            for k, label in SCORE_KEYS.items():
+                v = sc.get(k)
+                n = v.get("n") if isinstance(v, dict) else None
+                if isinstance(v, dict) and "n" in v and n is None:
+                    continue   # null = 没有依据，允许
+                if isinstance(n, bool) or not isinstance(n, int) or not 1 <= n <= 5:
+                    out.append("「%s」的%s（score.%s.n）要写 1 到 5 的整数或 null，现在页面会显示「无」" % (name, label, k))
+                elif not is_text(v.get("why")):
+                    out.append("「%s」的%s缺一句理由（score.%s.why）" % (name, label, k))
+    return out
+
+
 def validate(d, legacy=False):
     e = []
     if d.get("schema") != 1:
@@ -308,6 +331,8 @@ def main():
     errors = validate(d, a.legacy)
     if errors:
         fail(errors)
+    for n in score_notes(d):
+        print("提醒（不影响发布）：" + n, file=sys.stderr)
     date = d["date"]
     issue_dir = os.path.join(a.site, "issues", date)
     img_dir = os.path.join(issue_dir, "img")
