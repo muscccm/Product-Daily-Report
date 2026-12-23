@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23",
+"updated": "2026-12-24",
 "products": [
 {"name": "PUTARE 5 合 1 感应音箱手机支架", "brand": "PUTARE", "date": "2026-12-01", "dates": ["2026-12-01", "2026-12-02"], "group": "A", "patents": []},
 {"name": "Frost Buddy To-Go Buddy 外带杯保温套", "brand": "Frost Buddy", "date": "2026-12-01", "dates": ["2026-12-01", "2026-12-11", "2026-12-20"], "group": "A", "patents": []},
@@ -171,6 +171,19 @@
 {"name": "Obsidian Black 勺叉一体沙拉夹", "brand": "YD Select（Yanko Design）", "date": "2026-12-23", "dates": ["2026-12-23"], "group": "D", "patents": []},
 {"name": "Robert Welch Signature 盐/胡椒研磨器", "brand": "Robert Welch Designs", "date": "2026-12-23", "dates": ["2026-12-23"], "group": "P", "patents": ["USD652694S1"]},
 {"name": "PLAY METAL FIRE PLACE 平板拼装火盆", "brand": "Play Metal Product", "date": "2026-12-23", "dates": ["2026-12-23"], "group": "T", "patents": []},
-{"name": "Lei00 Silver Edition 蜡烛发电香薰扇", "brand": "Lei00（SOL style 设计，YD Select 售卖）", "date": "2026-12-23", "dates": ["2026-12-23"], "group": "T", "patents": []}
+{"name": "Lei00 Silver Edition 蜡烛发电香薰扇", "brand": "Lei00（SOL style 设计，YD Select 售卖）", "date": "2026-12-23", "dates": ["2026-12-23"], "group": "T", "patents": []},
+{"name": "Nest A 磁吸手持封口机（Compact Handheld Heat Sealer）", "brand": "Nest A", "date": "2026-12-24", "dates": ["2026-12-24"], "group": "A", "patents": []},
+{"name": "SleekEZ 去浮毛木柄刮梳（5 英寸）", "brand": "SleekEZ", "date": "2026-12-24", "dates": ["2026-12-24"], "group": "A", "patents": []},
+{"name": "Fanttik D2 Pocket 绿光自动调平激光水平仪", "brand": "Fanttik", "date": "2026-12-24", "dates": ["2026-12-24"], "group": "B", "patents": []},
+{"name": "Anyday Anydeli 硅胶熟食盒（6 件混合套装）", "brand": "Anyday", "date": "2026-12-24", "dates": ["2026-12-24"], "group": "B", "patents": []},
+{"name": "ORIBA Sakura 折纸式自立保冷袋", "brand": "ORIBA", "date": "2026-12-24", "dates": ["2026-12-24"], "group": "C", "patents": []},
+{"name": "JOULE T1 手摇应急灯（电容储电加 FM 收音机）", "brand": "Red Ant Intelligent", "date": "2026-12-24", "dates": ["2026-12-24"], "group": "C", "patents": []},
+{"name": "S.O.S. Bowl 三片铆接折叠不锈钢碗", "brand": "unit.d", "date": "2026-12-24", "dates": ["2026-12-24"], "group": "D", "patents": []},
+{"name": "LeftyCoil 不锈钢螺旋手冲咖啡架", "brand": "LeftyCoil", "date": "2026-12-24", "dates": ["2026-12-24"], "group": "D", "patents": []},
+{"name": "Kai AUGER PrecisionLever 转轴杠杆指甲钳", "brand": "Kai 贝印", "date": "2026-12-24", "dates": ["2026-12-24"], "group": "D", "patents": []},
+{"name": "Speks Crystal Pyramid Geode 磁吸三角片", "brand": "Speks", "date": "2026-12-24", "dates": ["2026-12-24"], "group": "D", "patents": []},
+{"name": "Dualfuel 水和能量胶双仓运动水壶", "brand": "Dualfuel", "date": "2026-12-24", "dates": ["2026-12-24"], "group": "D", "patents": []},
+{"name": "Hutzler Grapefruit Saver 半颗柚子保鲜盒", "brand": "Hutzler Manufacturing", "date": "2026-12-24", "dates": ["2026-12-24"], "group": "P", "patents": ["USD653505S1", "USD651863S1"]},
+{"name": "Pawlio 书架猫爬架", "brand": "Eureka Ergonomic", "date": "2026-12-24", "dates": ["2026-12-24"], "group": "T", "patents": []}
 ]
 }
