@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24",
+"updated": "2026-12-25",
 "products": [
 {"name": "PUTARE 5 合 1 感应音箱手机支架", "brand": "PUTARE", "date": "2026-12-01", "dates": ["2026-12-01", "2026-12-02"], "group": "A", "patents": []},
 {"name": "Frost Buddy To-Go Buddy 外带杯保温套", "brand": "Frost Buddy", "date": "2026-12-01", "dates": ["2026-12-01", "2026-12-11", "2026-12-20"], "group": "A", "patents": []},
@@ -184,6 +184,18 @@
 {"name": "Speks Crystal Pyramid Geode 磁吸三角片", "brand": "Speks", "date": "2026-12-24", "dates": ["2026-12-24"], "group": "D", "patents": []},
 {"name": "Dualfuel 水和能量胶双仓运动水壶", "brand": "Dualfuel", "date": "2026-12-24", "dates": ["2026-12-24"], "group": "D", "patents": []},
 {"name": "Hutzler Grapefruit Saver 半颗柚子保鲜盒", "brand": "Hutzler Manufacturing", "date": "2026-12-24", "dates": ["2026-12-24"], "group": "P", "patents": ["USD653505S1", "USD651863S1"]},
-{"name": "Pawlio 书架猫爬架", "brand": "Eureka Ergonomic", "date": "2026-12-24", "dates": ["2026-12-24"], "group": "T", "patents": []}
+{"name": "Pawlio 书架猫爬架", "brand": "Eureka Ergonomic", "date": "2026-12-24", "dates": ["2026-12-24"], "group": "T", "patents": []},
+{"name": "SOPAMI 360° 折叠刷头缝隙刷", "brand": "SOPAMI", "date": "2026-12-25", "dates": ["2026-12-25"], "group": "A", "patents": []},
+{"name": "ZapRim 钢针自适应万能套筒", "brand": "ZapRim", "date": "2026-12-25", "dates": ["2026-12-25"], "group": "A", "patents": []},
+{"name": "YouCopia MagicTrack 方形转盘", "brand": "YouCopia", "date": "2026-12-25", "dates": ["2026-12-25"], "group": "A", "patents": []},
+{"name": "Copco 水槽沥水篮加冰箱收纳盒", "brand": "Copco", "date": "2026-12-25", "dates": ["2026-12-25"], "group": "B", "patents": []},
+{"name": "Flair 2GO 折叠拉杆意式咖啡机", "brand": "Flair Espresso", "date": "2026-12-25", "dates": ["2026-12-25"], "group": "B", "patents": []},
+{"name": "Cardon X1 折叠美工刀多功能工具", "brand": "Cardon", "date": "2026-12-25", "dates": ["2026-12-25"], "group": "C", "patents": []},
+{"name": "Roxon Flex Go 可换件口袋钳", "brand": "Roxon", "date": "2026-12-25", "dates": ["2026-12-25"], "group": "C", "patents": []},
+{"name": "Raymay Fujii ZACCC 磁吸三合一剪刀", "brand": "Raymay Fujii", "date": "2026-12-25", "dates": ["2026-12-25"], "group": "D", "patents": []},
+{"name": "Goofball Perch Clock 双面侧挂钟", "brand": "Goofball", "date": "2026-12-25", "dates": ["2026-12-25"], "group": "D", "patents": []},
+{"name": "Pintoo 曲面拼图花瓶（Colorful Leaves）", "brand": "Pintoo", "date": "2026-12-25", "dates": ["2026-12-25"], "group": "D", "patents": []},
+{"name": "Pidät Stop 绳带圆锥门挡", "brand": "Pidät", "date": "2026-12-25", "dates": ["2026-12-25"], "group": "D", "patents": []},
+{"name": "Bodum Bistro 电动锥刀磨豆机", "brand": "Bodum", "date": "2026-12-25", "dates": ["2026-12-25"], "group": "P", "patents": ["USD653905S1"]}
 ]
 }
