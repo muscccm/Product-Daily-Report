@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25",
+"updated": "2026-12-26",
 "products": [
 {"name": "PUTARE 5 合 1 感应音箱手机支架", "brand": "PUTARE", "date": "2026-12-01", "dates": ["2026-12-01", "2026-12-02"], "group": "A", "patents": []},
 {"name": "Frost Buddy To-Go Buddy 外带杯保温套", "brand": "Frost Buddy", "date": "2026-12-01", "dates": ["2026-12-01", "2026-12-11", "2026-12-20"], "group": "A", "patents": []},
@@ -196,6 +196,17 @@
 {"name": "Goofball Perch Clock 双面侧挂钟", "brand": "Goofball", "date": "2026-12-25", "dates": ["2026-12-25"], "group": "D", "patents": []},
 {"name": "Pintoo 曲面拼图花瓶（Colorful Leaves）", "brand": "Pintoo", "date": "2026-12-25", "dates": ["2026-12-25"], "group": "D", "patents": []},
 {"name": "Pidät Stop 绳带圆锥门挡", "brand": "Pidät", "date": "2026-12-25", "dates": ["2026-12-25"], "group": "D", "patents": []},
-{"name": "Bodum Bistro 电动锥刀磨豆机", "brand": "Bodum", "date": "2026-12-25", "dates": ["2026-12-25"], "group": "P", "patents": ["USD653905S1"]}
+{"name": "Bodum Bistro 电动锥刀磨豆机", "brand": "Bodum", "date": "2026-12-25", "dates": ["2026-12-25"], "group": "P", "patents": ["USD653905S1"]},
+{"name": "Kraft Paper Kangaroo Notebook 口袋手账", "brand": "JoyBox story", "date": "2026-12-26", "dates": ["2026-12-26"], "group": "A", "patents": []},
+{"name": "UNbrush Pet Brush 宠物气垫梳", "brand": "FHI Heat", "date": "2026-12-26", "dates": ["2026-12-26"], "group": "A", "patents": []},
+{"name": "Golf Pong 高尔夫切杆投杯游戏", "brand": "Golf Pong Games", "date": "2026-12-26", "dates": ["2026-12-26"], "group": "A", "patents": []},
+{"name": "DOORWING 免钻免胶门锁兼防夹器", "brand": "DOORWING", "date": "2026-12-26", "dates": ["2026-12-26"], "group": "B", "patents": []},
+{"name": "Rail Cube 磁力积木单轨火车", "brand": "Rail Cube", "date": "2026-12-26", "dates": ["2026-12-26"], "group": "B", "patents": []},
+{"name": "Wild Republic Flipkins 翻身坐正小毛绒", "brand": "Wild Republic", "date": "2026-12-26", "dates": ["2026-12-26"], "group": "B", "patents": []},
+{"name": "Restrap Switch Rack 单梁快装后货架", "brand": "Restrap", "date": "2026-12-26", "dates": ["2026-12-26"], "group": "B", "patents": []},
+{"name": "POTR Helix 会长大的自浇水花盆", "brand": "POTR", "date": "2026-12-26", "dates": ["2026-12-26"], "group": "C", "patents": []},
+{"name": "Load Choker 捆扎带收紧扣", "brand": "Load Choker", "date": "2026-12-26", "dates": ["2026-12-26"], "group": "D", "patents": []},
+{"name": "Fred UNZIPPED 皱自封袋玻璃碗", "brand": "Fred（Genuine Fred）", "date": "2026-12-26", "dates": ["2026-12-26"], "group": "D", "patents": []},
+{"name": "Outward Hound Nina Ottosson Treat Maze 飞碟漏食盘", "brand": "Nina Ottosson by Outward Hound", "date": "2026-12-26", "dates": ["2026-12-26"], "group": "P", "patents": ["USD668007S1"]}
 ]
 }
