@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26",
+"updated": "2026-12-27",
 "products": [
 {"name": "PUTARE 5 合 1 感应音箱手机支架", "brand": "PUTARE", "date": "2026-12-01", "dates": ["2026-12-01", "2026-12-02"], "group": "A", "patents": []},
 {"name": "Frost Buddy To-Go Buddy 外带杯保温套", "brand": "Frost Buddy", "date": "2026-12-01", "dates": ["2026-12-01", "2026-12-11", "2026-12-20"], "group": "A", "patents": []},
@@ -207,6 +207,21 @@
 {"name": "POTR Helix 会长大的自浇水花盆", "brand": "POTR", "date": "2026-12-26", "dates": ["2026-12-26"], "group": "C", "patents": []},
 {"name": "Load Choker 捆扎带收紧扣", "brand": "Load Choker", "date": "2026-12-26", "dates": ["2026-12-26"], "group": "D", "patents": []},
 {"name": "Fred UNZIPPED 皱自封袋玻璃碗", "brand": "Fred（Genuine Fred）", "date": "2026-12-26", "dates": ["2026-12-26"], "group": "D", "patents": []},
-{"name": "Outward Hound Nina Ottosson Treat Maze 飞碟漏食盘", "brand": "Nina Ottosson by Outward Hound", "date": "2026-12-26", "dates": ["2026-12-26"], "group": "P", "patents": ["USD668007S1"]}
+{"name": "Outward Hound Nina Ottosson Treat Maze 飞碟漏食盘", "brand": "Nina Ottosson by Outward Hound", "date": "2026-12-26", "dates": ["2026-12-26"], "group": "P", "patents": ["USD668007S1"]},
+{"name": "TOSEERY 伸缩不锈钢灶台缝盖", "brand": "TOSEERY", "date": "2026-12-27", "dates": ["2026-12-27"], "group": "A", "patents": []},
+{"name": "Dr.Isla 防掉手套式牙胶", "brand": "Dr.Isla", "date": "2026-12-27", "dates": ["2026-12-27"], "group": "A", "patents": []},
+{"name": "Minky Flexi Edge 刮片扫把", "brand": "Minky", "date": "2026-12-27", "dates": ["2026-12-27"], "group": "A", "patents": []},
+{"name": "Yookidoo Spray N Roll Magic Bath Book 遇水显色折页书", "brand": "Yookidoo", "date": "2026-12-27", "dates": ["2026-12-27"], "group": "A", "patents": []},
+{"name": "Tub Topper 浴缸边防溅玩具台", "brand": "Tub Topper", "date": "2026-12-27", "dates": ["2026-12-27"], "group": "B", "patents": []},
+{"name": "Strucket 互锁沥水浸泡桶", "brand": "Strucket", "date": "2026-12-27", "dates": ["2026-12-27"], "group": "B", "patents": []},
+{"name": "Hide & Scratch 猫抓盒", "brand": "Hide & Scratch", "date": "2026-12-27", "dates": ["2026-12-27"], "group": "B", "patents": []},
+{"name": "Flat 2 Fast Card Racers 平片弹射变车", "brand": "Luki Lab", "date": "2026-12-27", "dates": ["2026-12-27"], "group": "B", "patents": []},
+{"name": "Knog Oi Prima 环形车铃", "brand": "Knog", "date": "2026-12-27", "dates": ["2026-12-27"], "group": "B", "patents": []},
+{"name": "HUNT NANO 3 厘米钛手电加撬片", "brand": "septem studio", "date": "2026-12-27", "dates": ["2026-12-27"], "group": "C", "patents": []},
+{"name": "Nitecore UTL19 手电加美工刀", "brand": "Nitecore（奈特科尔）", "date": "2026-12-27", "dates": ["2026-12-27"], "group": "C", "patents": []},
+{"name": "Kuhn Rikon 棘轮研磨器", "brand": "Kuhn Rikon", "date": "2026-12-27", "dates": ["2026-12-27"], "group": "D", "patents": []},
+{"name": "LOGGOS 斜切木块平衡积木", "brand": "LOGGOS", "date": "2026-12-27", "dates": ["2026-12-27"], "group": "D", "patents": []},
+{"name": "OXO Good Grips 3-in-1 Avocado Slicer 牛油果三合一刀", "brand": "OXO", "date": "2026-12-27", "dates": ["2026-12-27"], "group": "P", "patents": ["USD675488S1"]},
+{"name": "Joseph Joseph Stretch 伸缩隔热垫", "brand": "Joseph Joseph", "date": "2026-12-27", "dates": ["2026-12-27"], "group": "P", "patents": ["USD675055S1"]}
 ]
 }
