@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27",
+"updated": "2026-12-28",
 "products": [
 {"name": "PUTARE 5 合 1 感应音箱手机支架", "brand": "PUTARE", "date": "2026-12-01", "dates": ["2026-12-01", "2026-12-02"], "group": "A", "patents": []},
 {"name": "Frost Buddy To-Go Buddy 外带杯保温套", "brand": "Frost Buddy", "date": "2026-12-01", "dates": ["2026-12-01", "2026-12-11", "2026-12-20"], "group": "A", "patents": []},
@@ -222,6 +222,22 @@
 {"name": "Kuhn Rikon 棘轮研磨器", "brand": "Kuhn Rikon", "date": "2026-12-27", "dates": ["2026-12-27"], "group": "D", "patents": []},
 {"name": "LOGGOS 斜切木块平衡积木", "brand": "LOGGOS", "date": "2026-12-27", "dates": ["2026-12-27"], "group": "D", "patents": []},
 {"name": "OXO Good Grips 3-in-1 Avocado Slicer 牛油果三合一刀", "brand": "OXO", "date": "2026-12-27", "dates": ["2026-12-27"], "group": "P", "patents": ["USD675488S1"]},
-{"name": "Joseph Joseph Stretch 伸缩隔热垫", "brand": "Joseph Joseph", "date": "2026-12-27", "dates": ["2026-12-27"], "group": "P", "patents": ["USD675055S1"]}
+{"name": "Joseph Joseph Stretch 伸缩隔热垫", "brand": "Joseph Joseph", "date": "2026-12-27", "dates": ["2026-12-27"], "group": "P", "patents": ["USD675055S1"]},
+{"name": "HAPAW 免滤芯猫饮水机", "brand": "HAPAW", "date": "2026-12-28", "dates": ["2026-12-28"], "group": "A", "patents": []},
+{"name": "Keep H 形弹簧握力器（带机械计数）", "brand": "Keep", "date": "2026-12-28", "dates": ["2026-12-28"], "group": "A", "patents": []},
+{"name": "TCOCOS 去核器加削皮刀二合一", "brand": "TCOCOS", "date": "2026-12-28", "dates": ["2026-12-28"], "group": "A", "patents": []},
+{"name": "Ripple Rug 猫活动毯", "brand": "SnugglyCat", "date": "2026-12-28", "dates": ["2026-12-28"], "group": "A", "patents": []},
+{"name": "Meow Manor 小屋造型室内猫门", "brand": "Purrfect Portal", "date": "2026-12-28", "dates": ["2026-12-28"], "group": "B", "patents": []},
+{"name": "Wad-Free 床单防缠片", "brand": "Wad-Free", "date": "2026-12-28", "dates": ["2026-12-28"], "group": "B", "patents": []},
+{"name": "WRISTBuddy 手形瑜伽砖", "brand": "WRISTBuddy", "date": "2026-12-28", "dates": ["2026-12-28"], "group": "B", "patents": []},
+{"name": "Grampa’s Weeder 站立式除草器", "brand": "Grampa’s Gardenware Co.", "date": "2026-12-28", "dates": ["2026-12-28"], "group": "B", "patents": []},
+{"name": "SPINN SWIFT-LOCK GO 相机底部快拆扣", "brand": "SPINN Design", "date": "2026-12-28", "dates": ["2026-12-28"], "group": "C", "patents": []},
+{"name": "Through Everything 磁吸成环太阳镜", "brand": "Sweet’n Savoury Studio", "date": "2026-12-28", "dates": ["2026-12-28"], "group": "C", "patents": []},
+{"name": "VOLLYC MAX VACUUM 换头吸尘压缩机", "brand": "VOLLYC", "date": "2026-12-28", "dates": ["2026-12-28"], "group": "C", "patents": []},
+{"name": "Umbra Stax 金属线四子棋", "brand": "Umbra", "date": "2026-12-28", "dates": ["2026-12-28"], "group": "D", "patents": []},
+{"name": "Cloudnola Flipping Out 文字翻页钟", "brand": "Cloudnola", "date": "2026-12-28", "dates": ["2026-12-28"], "group": "D", "patents": []},
+{"name": "Key Holder Wakka 磁吸带声钥匙圈", "brand": "Timbre", "date": "2026-12-28", "dates": ["2026-12-28"], "group": "D", "patents": []},
+{"name": "Umbra Tub 提篮式沥水架", "brand": "Umbra", "date": "2026-12-28", "dates": ["2026-12-28"], "group": "P", "patents": ["USD677443S1"]},
+{"name": "FURemover Duo 双面橡胶除毛刷", "brand": "FURemover（Evriholder）", "date": "2026-12-28", "dates": ["2026-12-28"], "group": "P", "patents": ["USD675026S1"]}
 ]
 }
