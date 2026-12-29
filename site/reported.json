@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28",
+"updated": "2026-12-29",
 "products": [
 {"name": "PUTARE 5 合 1 感应音箱手机支架", "brand": "PUTARE", "date": "2026-12-01", "dates": ["2026-12-01", "2026-12-02"], "group": "A", "patents": []},
 {"name": "Frost Buddy To-Go Buddy 外带杯保温套", "brand": "Frost Buddy", "date": "2026-12-01", "dates": ["2026-12-01", "2026-12-11", "2026-12-20"], "group": "A", "patents": []},
@@ -238,6 +238,22 @@
 {"name": "Cloudnola Flipping Out 文字翻页钟", "brand": "Cloudnola", "date": "2026-12-28", "dates": ["2026-12-28"], "group": "D", "patents": []},
 {"name": "Key Holder Wakka 磁吸带声钥匙圈", "brand": "Timbre", "date": "2026-12-28", "dates": ["2026-12-28"], "group": "D", "patents": []},
 {"name": "Umbra Tub 提篮式沥水架", "brand": "Umbra", "date": "2026-12-28", "dates": ["2026-12-28"], "group": "P", "patents": ["USD677443S1"]},
-{"name": "FURemover Duo 双面橡胶除毛刷", "brand": "FURemover（Evriholder）", "date": "2026-12-28", "dates": ["2026-12-28"], "group": "P", "patents": ["USD675026S1"]}
+{"name": "FURemover Duo 双面橡胶除毛刷", "brand": "FURemover（Evriholder）", "date": "2026-12-28", "dates": ["2026-12-28"], "group": "P", "patents": ["USD675026S1"]},
+{"name": "SEESE 24 合 1 棘轮螺丝刀套装", "brand": "SEESE", "date": "2026-12-29", "dates": ["2026-12-29"], "group": "A", "patents": []},
+{"name": "Sealegend 烘干机排风管清灰套装", "brand": "Sealegend", "date": "2026-12-29", "dates": ["2026-12-29"], "group": "A", "patents": []},
+{"name": "Take2 Clack 落球开蛋器", "brand": "Take2", "date": "2026-12-29", "dates": ["2026-12-29"], "group": "A", "patents": []},
+{"name": "Tubfix 手摇挤管器", "brand": "Tubfix", "date": "2026-12-29", "dates": ["2026-12-29"], "group": "A", "patents": []},
+{"name": "Clixo Rainbow 磁力软片拼搭（60 片）", "brand": "Clixo", "date": "2026-12-29", "dates": ["2026-12-29"], "group": "A", "patents": []},
+{"name": "Thames & Kosmos SolarFlower 太阳能机械花（Ruby Ripple）", "brand": "Thames & Kosmos", "date": "2026-12-29", "dates": ["2026-12-29"], "group": "B", "patents": []},
+{"name": "The Fuzzies 毛球叠塔游戏", "brand": "CMYK", "date": "2026-12-29", "dates": ["2026-12-29"], "group": "B", "patents": []},
+{"name": "PLIAVO 折叠钢琴（60 键 / 84 键）", "brand": "PLIAVO", "date": "2026-12-29", "dates": ["2026-12-29"], "group": "C", "patents": []},
+{"name": "VOA 钛合金拉栓荧光笔", "brand": "TiTrek", "date": "2026-12-29", "dates": ["2026-12-29"], "group": "C", "patents": []},
+{"name": "LAIR S2 摊开式模块斜挎包", "brand": "LAIR", "date": "2026-12-29", "dates": ["2026-12-29"], "group": "C", "patents": []},
+{"name": "Leitz 挂桌提手收纳篮", "brand": "Leitz", "date": "2026-12-29", "dates": ["2026-12-29"], "group": "D", "patents": []},
+{"name": "Pedestal Cable Bagel 硅胶绕线圈", "brand": "Pedestal", "date": "2026-12-29", "dates": ["2026-12-29"], "group": "D", "patents": []},
+{"name": "AwesomePré 贴页透明阅读灯", "brand": "MEMSLUX", "date": "2026-12-29", "dates": ["2026-12-29"], "group": "D", "patents": []},
+{"name": "Titan Straps 可重复用捆扎带", "brand": "Titan Straps", "date": "2026-12-29", "dates": ["2026-12-29"], "group": "D", "patents": []},
+{"name": "Pop-up Book Vase 翻开就是花瓶的书", "brand": "MECLI（YD Select 售卖）", "date": "2026-12-29", "dates": ["2026-12-29"], "group": "D", "patents": []},
+{"name": "Klean Kanteen 儿童吸嘴杯盖（Classic Kid Sippy Cap）", "brand": "Klean Kanteen", "date": "2026-12-29", "dates": ["2026-12-29"], "group": "P", "patents": ["USD669733S1", "USD669732S1"]}
 ]
 }
