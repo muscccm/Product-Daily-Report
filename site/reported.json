@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29",
+"updated": "2026-12-30",
 "products": [
 {"name": "PUTARE 5 合 1 感应音箱手机支架", "brand": "PUTARE", "date": "2026-12-01", "dates": ["2026-12-01", "2026-12-02"], "group": "A", "patents": []},
 {"name": "Frost Buddy To-Go Buddy 外带杯保温套", "brand": "Frost Buddy", "date": "2026-12-01", "dates": ["2026-12-01", "2026-12-11", "2026-12-20"], "group": "A", "patents": []},
@@ -254,6 +254,24 @@
 {"name": "AwesomePré 贴页透明阅读灯", "brand": "MEMSLUX", "date": "2026-12-29", "dates": ["2026-12-29"], "group": "D", "patents": []},
 {"name": "Titan Straps 可重复用捆扎带", "brand": "Titan Straps", "date": "2026-12-29", "dates": ["2026-12-29"], "group": "D", "patents": []},
 {"name": "Pop-up Book Vase 翻开就是花瓶的书", "brand": "MECLI（YD Select 售卖）", "date": "2026-12-29", "dates": ["2026-12-29"], "group": "D", "patents": []},
-{"name": "Klean Kanteen 儿童吸嘴杯盖（Classic Kid Sippy Cap）", "brand": "Klean Kanteen", "date": "2026-12-29", "dates": ["2026-12-29"], "group": "P", "patents": ["USD669733S1", "USD669732S1"]}
+{"name": "Klean Kanteen 儿童吸嘴杯盖（Classic Kid Sippy Cap）", "brand": "Klean Kanteen", "date": "2026-12-29", "dates": ["2026-12-29"], "group": "P", "patents": ["USD669733S1", "USD669732S1"]},
+{"name": "Shark StainForce 无线便携去渍机", "brand": "Shark", "date": "2026-12-30", "dates": ["2026-12-30"], "group": "A", "patents": []},
+{"name": "Baby Trend PROtect 二合一折叠增高座椅", "brand": "Baby Trend", "date": "2026-12-30", "dates": ["2026-12-30"], "group": "A", "patents": []},
+{"name": "TROIKA Mini Trolley 飞机餐车笔筒", "brand": "TROIKA", "date": "2026-12-30", "dates": ["2026-12-30"], "group": "A", "patents": []},
+{"name": "SILCA Mattone BOA 旋钮尾包", "brand": "SILCA", "date": "2026-12-30", "dates": ["2026-12-30"], "group": "A", "patents": []},
+{"name": "Runbell Torch Ring 指环手电", "brand": "Runbell", "date": "2026-12-30", "dates": ["2026-12-30"], "group": "B", "patents": []},
+{"name": "Daggerfish 枫木手线钓竿", "brand": "Daggerfish", "date": "2026-12-30", "dates": ["2026-12-30"], "group": "B", "patents": []},
+{"name": "Gilhoolie 齿条夹爪开罐器", "brand": "Gilhoolie", "date": "2026-12-30", "dates": ["2026-12-30"], "group": "B", "patents": []},
+{"name": "Kokuyo 压书镇纸（Book Weight）", "brand": "Kokuyo", "date": "2026-12-30", "dates": ["2026-12-30"], "group": "B", "patents": []},
+{"name": "MetMo Precision Grip 锁定镊子", "brand": "MetMo", "date": "2026-12-30", "dates": ["2026-12-30"], "group": "C", "patents": []},
+{"name": "BOBO G10 球头棘轮螺丝刀套装", "brand": "BOBO", "date": "2026-12-30", "dates": ["2026-12-30"], "group": "C", "patents": []},
+{"name": "Eclipse Grip 单手拉力握把（Porter Physed × Fringe Sport）", "brand": "Fringe Sport × Porter PhysEd", "date": "2026-12-30", "dates": ["2026-12-30"], "group": "C", "patents": []},
+{"name": "CremaLoop Dechaffer 咖啡银皮分离器", "brand": "CremaLoop", "date": "2026-12-30", "dates": ["2026-12-30"], "group": "C", "patents": []},
+{"name": "Yaxell 酱料包三段剪刀", "brand": "Yaxell", "date": "2026-12-30", "dates": ["2026-12-30"], "group": "D", "patents": []},
+{"name": "Kovea Container Stove 盒式卡式炉", "brand": "Kovea", "date": "2026-12-30", "dates": ["2026-12-30"], "group": "D", "patents": []},
+{"name": "PaperLock 透明无针订书机", "brand": "YD Select（Kokuyo Harinacs 机构）", "date": "2026-12-30", "dates": ["2026-12-30"], "group": "D", "patents": []},
+{"name": "Trivet Necklace 铸铁珠环隔热垫", "brand": "Apartamento × BD Barcelona", "date": "2026-12-30", "dates": ["2026-12-30"], "group": "D", "patents": []},
+{"name": "Kikkerland Penguin 企鹅机械计时器", "brand": "Kikkerland", "date": "2026-12-30", "dates": ["2026-12-30"], "group": "P", "patents": ["USD669798S1"]},
+{"name": "Bodum Travel Press 随行法压杯", "brand": "Bodum", "date": "2026-12-30", "dates": ["2026-12-30"], "group": "P", "patents": ["USD662354S1"]}
 ]
 }
