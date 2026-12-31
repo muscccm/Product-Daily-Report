@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30",
+"updated": "2026-12-31",
 "products": [
 {"name": "PUTARE 5 合 1 感应音箱手机支架", "brand": "PUTARE", "date": "2026-12-01", "dates": ["2026-12-01", "2026-12-02"], "group": "A", "patents": []},
 {"name": "Frost Buddy To-Go Buddy 外带杯保温套", "brand": "Frost Buddy", "date": "2026-12-01", "dates": ["2026-12-01", "2026-12-11", "2026-12-20"], "group": "A", "patents": []},
@@ -272,6 +272,25 @@
 {"name": "PaperLock 透明无针订书机", "brand": "YD Select（Kokuyo Harinacs 机构）", "date": "2026-12-30", "dates": ["2026-12-30"], "group": "D", "patents": []},
 {"name": "Trivet Necklace 铸铁珠环隔热垫", "brand": "Apartamento × BD Barcelona", "date": "2026-12-30", "dates": ["2026-12-30"], "group": "D", "patents": []},
 {"name": "Kikkerland Penguin 企鹅机械计时器", "brand": "Kikkerland", "date": "2026-12-30", "dates": ["2026-12-30"], "group": "P", "patents": ["USD669798S1"]},
-{"name": "Bodum Travel Press 随行法压杯", "brand": "Bodum", "date": "2026-12-30", "dates": ["2026-12-30"], "group": "P", "patents": ["USD662354S1"]}
+{"name": "Bodum Travel Press 随行法压杯", "brand": "Bodum", "date": "2026-12-30", "dates": ["2026-12-30"], "group": "P", "patents": ["USD662354S1"]},
+{"name": "环扣伞柄自动折叠伞", "brand": "无品牌（Sunny umbrella 店铺）", "date": "2026-12-31", "dates": ["2026-12-31"], "group": "A", "patents": []},
+{"name": "Perfectii 会跳会叫的鸭子狗玩具", "brand": "Perfectii", "date": "2026-12-31", "dates": ["2026-12-31"], "group": "A", "patents": []},
+{"name": "Torvane Goods 免拆窗扇滑窗滚轮", "brand": "Torvane Goods", "date": "2026-12-31", "dates": ["2026-12-31"], "group": "A", "patents": []},
+{"name": "ClearChoiceVP A6 密码锁存钱活页本", "brand": "ClearChoiceVP", "date": "2026-12-31", "dates": ["2026-12-31"], "group": "A", "patents": []},
+{"name": "Hachiman Garden Beetle 宽槽喷壶", "brand": "Hachiman（八幡化成）", "date": "2026-12-31", "dates": ["2026-12-31"], "group": "A", "patents": []},
+{"name": "Rotoshovel 手持电动螺旋铲", "brand": "Rotoshovel", "date": "2026-12-31", "dates": ["2026-12-31"], "group": "B", "patents": []},
+{"name": "World’s Coolest Rain Gauge 铜制浮筒雨量计", "brand": "World’s Coolest Rain Gauge", "date": "2026-12-31", "dates": ["2026-12-31"], "group": "B", "patents": []},
+{"name": "DomeDock 壁挂帽架", "brand": "DomeDock", "date": "2026-12-31", "dates": ["2026-12-31"], "group": "B", "patents": []},
+{"name": "Titaner Trident 三级钛拉链锁", "brand": "Titaner", "date": "2026-12-31", "dates": ["2026-12-31"], "group": "C", "patents": []},
+{"name": "Wuben G6 Spark 钥匙扣手电加小刀", "brand": "Wuben", "date": "2026-12-31", "dates": ["2026-12-31"], "group": "C", "patents": []},
+{"name": "Ant Design Apex V2 折臂螺丝刀", "brand": "Ant Design（ANTDESIGN LLC）", "date": "2026-12-31", "dates": ["2026-12-31"], "group": "C", "patents": []},
+{"name": "3 Peters Morph 模块钛手电", "brand": "3 Peters（ThreePeters）", "date": "2026-12-31", "dates": ["2026-12-31"], "group": "C", "patents": []},
+{"name": "DateStack 三段叠转万年历", "brand": "WADA hikimono", "date": "2026-12-31", "dates": ["2026-12-31"], "group": "D", "patents": []},
+{"name": "The Book Seat 豆袋书架", "brand": "The Book Seat", "date": "2026-12-31", "dates": ["2026-12-31"], "group": "D", "patents": []},
+{"name": "Rock Me Archimedes 跷跷板弹珠棋", "brand": "Marbles（Spin Master）", "date": "2026-12-31", "dates": ["2026-12-31"], "group": "D", "patents": []},
+{"name": "Alki Dilindan 实木挂钩", "brand": "Alki", "date": "2026-12-31", "dates": ["2026-12-31"], "group": "D", "patents": []},
+{"name": "Midori Multi Tape Cutter 夹式胶带切割器", "brand": "Midori", "date": "2026-12-31", "dates": ["2026-12-31"], "group": "T", "patents": []},
+{"name": "The Plugger 嫁接钻头", "brand": "Lee Valley", "date": "2026-12-31", "dates": ["2026-12-31"], "group": "T", "patents": []},
+{"name": "Umbra Tipsy 平衡鸟开瓶器", "brand": "Umbra", "date": "2026-12-31", "dates": ["2026-12-31"], "group": "T", "patents": []}
 ]
 }
