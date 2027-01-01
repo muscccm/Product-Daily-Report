@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31",
+"updated": "2027-01-01",
 "products": [
 {"name": "PUTARE 5 合 1 感应音箱手机支架", "brand": "PUTARE", "date": "2026-12-01", "dates": ["2026-12-01", "2026-12-02"], "group": "A", "patents": []},
 {"name": "Frost Buddy To-Go Buddy 外带杯保温套", "brand": "Frost Buddy", "date": "2026-12-01", "dates": ["2026-12-01", "2026-12-11", "2026-12-20"], "group": "A", "patents": []},
@@ -291,6 +291,22 @@
 {"name": "Alki Dilindan 实木挂钩", "brand": "Alki", "date": "2026-12-31", "dates": ["2026-12-31"], "group": "D", "patents": []},
 {"name": "Midori Multi Tape Cutter 夹式胶带切割器", "brand": "Midori", "date": "2026-12-31", "dates": ["2026-12-31"], "group": "T", "patents": []},
 {"name": "The Plugger 嫁接钻头", "brand": "Lee Valley", "date": "2026-12-31", "dates": ["2026-12-31"], "group": "T", "patents": []},
-{"name": "Umbra Tipsy 平衡鸟开瓶器", "brand": "Umbra", "date": "2026-12-31", "dates": ["2026-12-31"], "group": "T", "patents": []}
+{"name": "Umbra Tipsy 平衡鸟开瓶器", "brand": "Umbra", "date": "2026-12-31", "dates": ["2026-12-31"], "group": "T", "patents": []},
+{"name": "LOZLIN 自锁棘轮钳", "brand": "LOZLIN", "date": "2027-01-01", "dates": ["2027-01-01"], "group": "A", "patents": []},
+{"name": "Dr.Isla 双饮口学饮杯", "brand": "Dr.Isla", "date": "2027-01-01", "dates": ["2027-01-01"], "group": "A", "patents": []},
+{"name": "Marker Parker 夹盖马克笔座", "brand": "Big Bee Little Bee", "date": "2027-01-01", "dates": ["2027-01-01"], "group": "B", "patents": []},
+{"name": "Constructive Eating 工程车餐具餐盘套装", "brand": "Constructive Eating", "date": "2027-01-01", "dates": ["2027-01-01"], "group": "B", "patents": []},
+{"name": "Work Sharp Pivot Plus 口袋磨刀器", "brand": "Work Sharp", "date": "2027-01-01", "dates": ["2027-01-01"], "group": "B", "patents": []},
+{"name": "Titaner Ratchet Card 棘轮螺丝刀卡片", "brand": "Titaner", "date": "2027-01-01", "dates": ["2027-01-01"], "group": "C", "patents": []},
+{"name": "Joseph Joseph UltraClean 净污分离拖把桶", "brand": "Joseph Joseph", "date": "2027-01-01", "dates": ["2027-01-01"], "group": "D", "patents": []},
+{"name": "MangaGuardian MG Raiser 双排漫画架", "brand": "MangaGuardian", "date": "2027-01-01", "dates": ["2027-01-01"], "group": "D", "patents": []},
+{"name": "MODL ScrewStuds 系绳桩螺丝", "brand": "MODL", "date": "2027-01-01", "dates": ["2027-01-01"], "group": "D", "patents": []},
+{"name": "Dreamfarm Spina 水槽甩水沥篮", "brand": "Dreamfarm", "date": "2027-01-01", "dates": ["2027-01-01"], "group": "D", "patents": []},
+{"name": "Kikkerland Katita 发条跳舞玩具", "brand": "Kikkerland", "date": "2027-01-01", "dates": ["2027-01-01"], "group": "D", "patents": []},
+{"name": "Folkmanis Box Turtle 缩头龟手偶", "brand": "Folkmanis", "date": "2027-01-01", "dates": ["2027-01-01"], "group": "D", "patents": []},
+{"name": "Cloud b Twilight Turtle Classic 星空龟夜灯", "brand": "Cloud b", "date": "2027-01-01", "dates": ["2027-01-01"], "group": "P", "patents": ["USD674447S1"]},
+{"name": "Bright Starts Giggables 滚滚球", "brand": "Bright Starts", "date": "2027-01-01", "dates": ["2027-01-01"], "group": "P", "patents": ["USD675679S1"]},
+{"name": "IKEA DOFSTRIPS 浇水壶和植物支架", "brand": "IKEA", "date": "2027-01-01", "dates": ["2027-01-01"], "group": "T", "patents": []},
+{"name": "IKEA BREDÅSEN 玄关系列", "brand": "IKEA", "date": "2027-01-01", "dates": ["2027-01-01"], "group": "T", "patents": []}
 ]
 }
