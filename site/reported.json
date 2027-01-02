@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01",
+"updated": "2027-01-02",
 "products": [
 {"name": "PUTARE 5 合 1 感应音箱手机支架", "brand": "PUTARE", "date": "2026-12-01", "dates": ["2026-12-01", "2026-12-02"], "group": "A", "patents": []},
 {"name": "Frost Buddy To-Go Buddy 外带杯保温套", "brand": "Frost Buddy", "date": "2026-12-01", "dates": ["2026-12-01", "2026-12-11", "2026-12-20"], "group": "A", "patents": []},
@@ -307,6 +307,25 @@
 {"name": "Cloud b Twilight Turtle Classic 星空龟夜灯", "brand": "Cloud b", "date": "2027-01-01", "dates": ["2027-01-01"], "group": "P", "patents": ["USD674447S1"]},
 {"name": "Bright Starts Giggables 滚滚球", "brand": "Bright Starts", "date": "2027-01-01", "dates": ["2027-01-01"], "group": "P", "patents": ["USD675679S1"]},
 {"name": "IKEA DOFSTRIPS 浇水壶和植物支架", "brand": "IKEA", "date": "2027-01-01", "dates": ["2027-01-01"], "group": "T", "patents": []},
-{"name": "IKEA BREDÅSEN 玄关系列", "brand": "IKEA", "date": "2027-01-01", "dates": ["2027-01-01"], "group": "T", "patents": []}
+{"name": "IKEA BREDÅSEN 玄关系列", "brand": "IKEA", "date": "2027-01-01", "dates": ["2027-01-01"], "group": "T", "patents": []},
+{"name": "AddWin R10 Mini 穿带按摩环", "brand": "AddWin", "date": "2027-01-02", "dates": ["2027-01-02"], "group": "A", "patents": []},
+{"name": "Jar Melo TwistJoy 旋转粗蜡笔", "brand": "Jar Melo", "date": "2027-01-02", "dates": ["2027-01-02"], "group": "A", "patents": []},
+{"name": "BinClaw 垃圾桶盖锁", "brand": "BinClaw", "date": "2027-01-02", "dates": ["2027-01-02"], "group": "B", "patents": []},
+{"name": "Wave Tape 找得到头的封箱胶带", "brand": "Wave Tape", "date": "2027-01-02", "dates": ["2027-01-02"], "group": "B", "patents": []},
+{"name": "KwicKan 卷起来的垃圾袋撑板", "brand": "KwicKan", "date": "2027-01-02", "dates": ["2027-01-02"], "group": "B", "patents": []},
+{"name": "Fat Brain Toys SortAgain 自动分色滚珠塔", "brand": "Fat Brain Toys", "date": "2027-01-02", "dates": ["2027-01-02"], "group": "B", "patents": []},
+{"name": "StitchLeash 能挂东西的牵引绳", "brand": "StitchLeash", "date": "2027-01-02", "dates": ["2027-01-02"], "group": "B", "patents": []},
+{"name": "GripNGo Pro 钛合金伸缩棘轮螺丝刀", "brand": "TiMate", "date": "2027-01-02", "dates": ["2027-01-02"], "group": "C", "patents": []},
+{"name": "Tristal Pen 装 BIC 笔芯的钛笔", "brand": "Glabs（GeekyLabs）", "date": "2027-01-02", "dates": ["2027-01-02"], "group": "C", "patents": []},
+{"name": "Rezip-E 自带小泵的旅行压缩袋", "brand": "Aerogogo", "date": "2027-01-02", "dates": ["2027-01-02"], "group": "C", "patents": []},
+{"name": "SONEVIN M1 正反两面 CD 磁带机", "brand": "SONEVIN", "date": "2027-01-02", "dates": ["2027-01-02"], "group": "C", "patents": []},
+{"name": "Masking Master 留缝贴胶带器", "brand": "Masking Master", "date": "2027-01-02", "dates": ["2027-01-02"], "group": "D", "patents": []},
+{"name": "Tyton Pro-Trac 双层量角器", "brand": "Swan Tool Group", "date": "2027-01-02", "dates": ["2027-01-02"], "group": "D", "patents": []},
+{"name": "POLYGONS 折纸量勺", "brand": "POLYGONS", "date": "2027-01-02", "dates": ["2027-01-02"], "group": "D", "patents": []},
+{"name": "Waytoplay Arches 拱片积木", "brand": "Waytoplay", "date": "2027-01-02", "dates": ["2027-01-02"], "group": "D", "patents": []},
+{"name": "Hamilton Beach 三合一双区电烤盘", "brand": "Hamilton Beach", "date": "2027-01-02", "dates": ["2027-01-02"], "group": "P", "patents": ["USD669303S1"]},
+{"name": "Ubbi 钢制尿布桶", "brand": "Ubbi", "date": "2027-01-02", "dates": ["2027-01-02"], "group": "P", "patents": ["USD674571S1"]},
+{"name": "Corkway Contour 显示器软木板", "brand": "Corkway", "date": "2027-01-02", "dates": ["2027-01-02"], "group": "T", "patents": []},
+{"name": "Tansu no Gen 后沿藏线书桌", "brand": "Tansu no Gen", "date": "2027-01-02", "dates": ["2027-01-02"], "group": "T", "patents": []}
 ]
 }
